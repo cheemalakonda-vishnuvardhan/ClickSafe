@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You list an item for sale online. A buyer says they want to pay immediately via UPI and sends you a QR code, instructing you to 'scan it to receive the payment.' What happens if you scan it?",
+        "options": [
+            "The money will be instantly credited to your bank account",
+            "Scanning a QR code and entering your PIN will send money FROM your account",
+            "The QR code will verify the buyer's identity securely",
+            "The UPI app will automatically generate an invoice for the buyer"
+        ],
+        "correct": "Scanning a QR code and entering your PIN will send money FROM your account",
+        "explanation": "You never need to scan a QR code or enter your UPI PIN to *receive* money. Doing so authorizes a payment to the scammer."
+    },
+    {
+        "question": "You receive an SMS from 'BANK-ALERT' stating your account KYC is suspended. The message contains a link to 'update KYC via UPI'. What should you do?",
+        "options": [
+            "Click the link and quickly verify your details to avoid account suspension",
+            "Reply to the SMS with your UPI ID to confirm your identity",
+            "Ignore the SMS; banks do not update KYC through random web links or UPI",
+            "Forward the message to your friends to warn them about the suspension"
+        ],
+        "correct": "Ignore the SMS; banks do not update KYC through random web links or UPI",
+        "explanation": "This is a phishing attempt. Scammers use fear of account suspension to trick you into clicking links and revealing your UPI PIN or banking details."
+    },
+    {
+        "question": "A customer care executive calls regarding a refund you requested. They ask you to open your UPI app and approve a 'collect request' to process the refund. Is this legitimate?",
+        "options": [
+            "Yes, approving a collect request is the standard method for processing refunds",
+            "No, approving a collect request deducts money from your account, it does not refund you",
+            "Yes, but only if the executive provides a valid employee identification number",
+            "No, refunds must be processed in physical cash at a local bank branch"
+        ],
+        "correct": "No, approving a collect request deducts money from your account, it does not refund you",
+        "explanation": "A 'collect request' is a request for you to pay someone. Entering your PIN to approve it means you are sending money to the scammer."
+    },
+    {
+        "question": "What is the primary function of your UPI PIN?",
+        "options": [
+            "To unlock the UPI application on your smartphone",
+            "To authorize the deduction of money from your linked bank account",
+            "To verify your identity when calling customer support",
+            "To check your bank account balance at an ATM"
+        ],
+        "correct": "To authorize the deduction of money from your linked bank account",
+        "explanation": "The UPI PIN is the final authorization step. You must only enter it when you intend to send money to someone else or check your own balance."
+    },
+    {
+        "question": "You mistakenly transfer money to the wrong UPI ID. What is the most effective first step to try and recover the funds?",
+        "options": [
+            "Post the transaction details publicly on social media and tag the bank",
+            "Immediately report the transaction as a dispute within your UPI app and contact your bank",
+            "Send another small payment to the same ID with a message asking for a refund",
+            "Call the police and file a criminal complaint for financial fraud"
+        ],
+        "correct": "Immediately report the transaction as a dispute within your UPI app and contact your bank",
+        "explanation": "While recovery is not guaranteed, the fastest route is using the in-app dispute resolution mechanism and contacting your bank's fraud department."
+    },
+    {
+        "question": "A caller says you've won a lottery. They ask you to download a screen-sharing app (like AnyDesk or TeamViewer) so they can 'guide you' through the prize claiming process. What is the risk?",
+        "options": [
+            "The app will consume massive amounts of cellular data",
+            "The scammer will see your screen, including your OTPs and UPI PIN as you type them",
+            "The app will permanently lock your phone until you pay a fee",
+            "The app is illegal and downloading it will alert law enforcement"
+        ],
+        "correct": "The scammer will see your screen, including your OTPs and UPI PIN as you type them",
+        "explanation": "Screen-sharing apps allow attackers to watch everything you do. They use this to steal One-Time Passwords (OTPs) and view your PIN."
+    },
+    {
+        "question": "You see a social media post offering a massive discount on electronics, but they only accept payment via direct UPI transfer, not through a secure payment gateway. Why is this risky?",
+        "options": [
+            "Direct UPI transfers do not offer buyer protection or easy chargebacks if the seller is a fraud",
+            "The UPI network charges heavy hidden fees for social media purchases",
+            "Direct transfers take several days to process, delaying your shipment",
+            "The seller will automatically gain access to your bank account balance"
+        ],
+        "correct": "Direct UPI transfers do not offer buyer protection or easy chargebacks if the seller is a fraud",
+        "explanation": "Unlike credit cards, UPI transfers are instant and mostly irreversible. If you pay a scammer directly, the money is gone."
+    },
+    {
+        "question": "You are at a local shop and want to pay via UPI. Instead of scanning their QR code, the shopkeeper asks you to read aloud the OTP you just received. Should you?",
+        "options": [
+            "Yes, it is a faster way to process transactions in crowded shops",
+            "No, never share an OTP. Legitimate merchant payments are done by scanning a QR code or entering a UPI ID",
+            "Yes, but only if the shopkeeper shows you their merchant ID card",
+            "No, because reading it aloud allows other customers to hear your PIN"
+        ],
+        "correct": "No, never share an OTP. Legitimate merchant payments are done by scanning a QR code or entering a UPI ID",
+        "explanation": "An OTP is a security key. If someone asks for it, they are trying to log into your account or authorize a transaction on your behalf."
+    },
+    {
+        "question": "What is 'Vishing' in the context of UPI fraud?",
+        "options": [
+            "Using a fake Wi-Fi network to intercept UPI transaction data",
+            "A voice phishing phone call where a scammer impersonates a bank official to steal your PIN",
+            "A virus that corrupts the UPI application on your smartphone",
+            "A method of visually inspecting your phone screen to steal credentials"
+        ],
+        "correct": "A voice phishing phone call where a scammer impersonates a bank official to steal your PIN",
+        "explanation": "Vishing involves attackers calling victims and using social engineering tactics (like fear or urgency) to extract sensitive information like UPI PINs or OTPs."
+    },
+    {
+        "question": "You want to set a daily transaction limit on your UPI app. Why is this a good security practice?",
+        "options": [
+            "It increases the speed at which your transactions are processed by the bank",
+            "It minimizes your financial loss if your phone is stolen or your account is compromised",
+            "It prevents the bank from charging you monthly maintenance fees",
+            "It automatically upgrades your account to a premium merchant status"
+        ],
+        "correct": "It minimizes your financial loss if your phone is stolen or your account is compromised",
+        "explanation": "Setting strict limits ensures that even if an attacker gains access, they can only steal a limited amount before the system blocks them."
+    },
+    {
+        "question": "You search online for your bank's customer care number and call the first result. The person asks you to verify your identity by initiating a 1 Rupee transaction. What is happening?",
+        "options": [
+            "This is a standard procedure to link your phone number with the support ticket",
+            "The 'customer care' number is fake, and the 1 Rupee transaction is a trick to capture your UPI PIN",
+            "The bank is verifying that your UPI application is updated to the latest version",
+            "The representative is attempting to refund a previous failed transaction"
+        ],
+        "correct": "The 'customer care' number is fake, and the 1 Rupee transaction is a trick to capture your UPI PIN",
+        "explanation": "Scammers manipulate search results to show fake support numbers. The 'test transaction' is designed to make you enter your PIN, authorizing a much larger theft."
+    },
+    {
+        "question": "When checking your account balance on a UPI app, do you need to enter your UPI PIN?",
+        "options": [
+            "Yes, entering the PIN is required to authorize the app to fetch your balance securely",
+            "No, the balance is automatically displayed when you open the application",
+            "Yes, but only if you are checking the balance while connected to public Wi-Fi",
+            "No, you only need to enter your phone's screen lock password"
+        ],
+        "correct": "Yes, entering the PIN is required to authorize the app to fetch your balance securely",
+        "explanation": "Checking your balance is the ONLY time you should enter your PIN other than when you are actively sending money."
+    },
+    {
+        "question": "A friend messages you urgently on WhatsApp asking for money via UPI because they are stranded. How should you verify this request?",
+        "options": [
+            "Send the money immediately to the UPI ID provided in the message",
+            "Ask a personal question in the chat that only your real friend would know",
+            "Call your friend on their phone number to verbally confirm the situation",
+            "Send a small test amount first to see if they acknowledge receiving it"
+        ],
+        "correct": "Call your friend on their phone number to verbally confirm the situation",
+        "explanation": "WhatsApp accounts are frequently hacked. The attacker messages all contacts asking for money. A quick phone call verifies if the request is genuine."
+    },
+    {
+        "question": "What should you do if you lose the smartphone that has your UPI app installed?",
+        "options": [
+            "Wait a few days to see if someone returns the phone before taking action",
+            "Immediately contact your bank to block your account and deactivate the UPI ID",
+            "Log into your UPI account from a friend's phone to change the PIN",
+            "Post a message on social media offering a reward for the phone's return"
+        ],
+        "correct": "Immediately contact your bank to block your account and deactivate the UPI ID",
+        "explanation": "If your phone is lost or stolen, an attacker might bypass the screen lock. Blocking the UPI ID prevents them from accessing your funds."
+    },
+    {
+        "question": "You receive a 'Collect Request' notification on your UPI app from an unknown ID for Rs. 5000 with the note 'Cashback Reward'. What should you do?",
+        "options": [
+            "Approve the request quickly to claim your cashback reward",
+            "Decline the request and report or block the unknown UPI ID",
+            "Accept the request but change the amount to Rs. 0 before confirming",
+            "Forward the request to your bank for verification"
+        ],
+        "correct": "Decline the request and report or block the unknown UPI ID",
+        "explanation": "Scammers send deceptive collect requests hoping you will mistakenly approve them. Remember: You never approve a collect request to *receive* money."
+    },
+    {
+        "question": "Why is it dangerous to use a simple, easily guessable UPI PIN like '1234' or '1111'?",
+        "options": [
+            "The bank will automatically reject these PINs during setup",
+            "If someone steals your phone, they will guess the PIN immediately and empty your account",
+            "Simple PINs cause the UPI application to crash frequently",
+            "The UPI network charges higher transaction fees for insecure PINs"
+        ],
+        "correct": "If someone steals your phone, they will guess the PIN immediately and empty your account",
+        "explanation": "A stolen phone is useless to a thief without the UPI PIN. Using a predictable PIN guarantees they will gain access to your money."
+    },
+    {
+        "question": "Can an attacker drain your bank account simply by knowing your UPI ID (e.g., yourname@bank)?",
+        "options": [
+            "Yes, the UPI ID acts as both a username and a password",
+            "No, they also need your physical device and your secret UPI PIN",
+            "Yes, but only if they also know your email address",
+            "No, but they can use it to view your complete transaction history"
+        ],
+        "correct": "No, they also need your physical device and your secret UPI PIN",
+        "explanation": "Your UPI ID is like an email address; it's safe to share so people can pay you. It cannot be used to steal money without your PIN."
+    },
+    {
+        "question": "You get an email appearing to be from your UPI app provider, asking you to click a link to 'verify your device' due to unusual activity. The link takes you to a webpage asking for your debit card details and ATM PIN. Is this safe?",
+        "options": [
+            "Yes, entering debit card details is required to verify device ownership",
+            "No, official apps verify devices internally, never via external web links asking for card details",
+            "Yes, but only if the webpage has a padlock icon in the browser",
+            "No, you should only provide your UPI PIN, not your ATM PIN"
+        ],
+        "correct": "No, official apps verify devices internally, never via external web links asking for card details",
+        "explanation": "This is a phishing attack. Scammers need your debit card details and OTP to set up a new UPI PIN on their own device and steal your money."
+    },
+    {
+        "question": "What is the primary risk of downloading unverified 'loan apps' or 'cashback apps' outside of the official app store?",
+        "options": [
+            "They will consume too much battery power in the background",
+            "They may contain malware designed to read your SMS messages and steal banking OTPs",
+            "They will automatically upgrade your phone's operating system",
+            "They charge a monthly subscription fee directly to your mobile carrier"
+        ],
+        "correct": "They may contain malware designed to read your SMS messages and steal banking OTPs",
+        "explanation": "Malicious apps often request SMS permissions. Once granted, they can silently intercept OTPs sent by your bank and authorize fraudulent transactions."
+    },
+    {
+        "question": "You notice multiple small deductions (e.g., Rs. 10) from your account via UPI that you did not authorize. What is the most appropriate action?",
+        "options": [
+            "Ignore them, as the amounts are too small to worry about",
+            "Contact your bank immediately to block the account and report the unauthorized activity",
+            "Wait until the end of the month to see if the bank refunds the money automatically",
+            "Delete the UPI app from your phone and reinstall it"
+        ],
+        "correct": "Contact your bank immediately to block the account and report the unauthorized activity",
+        "explanation": "Attackers often make small 'test' transactions to see if an account is active and if the victim notices, before stealing a much larger amount."
+    }
+]

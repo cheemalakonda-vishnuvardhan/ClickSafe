@@ -1,0 +1,230 @@
+[
+  {
+    "type": "decision",
+    "question": "Gmail message says your account will be suspended in 15 minutes unless you verify now.",
+    "data": "From: security@google-account-alerts.help",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Report",
+    "explanation": "Urgency plus fake sender domain indicates phishing.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "chat",
+    "question": "Email thread simulation from fake IT support.",
+    "data": "You did not raise any IT ticket today.",
+    "chat_steps": [
+      {
+        "from": "IT Helpdesk",
+        "message": "Reply with your mailbox password to avoid lockout.",
+        "options": ["Send password", "Ignore and report", "Send OTP"],
+        "correct": "Ignore and report"
+      }
+    ],
+    "correct": "Ignore and report",
+    "explanation": "Legit IT never asks for passwords.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "identify",
+    "question": "Identify phishing parts in this fake banking email.",
+    "data": "Subject: Verify KYC now | Link: hdfc-quick-verify.net/login",
+    "mistake_segments": [
+      {"id": "link", "label": "hdfc-quick-verify.net/login"},
+      {"id": "rush", "label": "Verify KYC now"},
+      {"id": "sign", "label": "Thank you"}
+    ],
+    "correct": ["link", "rush"],
+    "explanation": "Fake domains and pressure language are red flags.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "social_detect",
+    "question": "Detect social engineering patterns in this phishing email.",
+    "data": "\"Final warning from Cyber Police: verify now to avoid suspension and claim cashback.\"",
+    "options": ["urgency", "fear", "authority", "reward"],
+    "correct": ["urgency", "fear", "authority", "reward"],
+    "explanation": "Threat and reward are used together to force action.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "input",
+    "question": "Type one phishing indicator you notice in urgent account emails.",
+    "data": "Use one keyword only.",
+    "correct": "urgent",
+    "correct_keywords": ["urgent", "verify", "link", "suspended"],
+    "explanation": "Spotting indicators quickly helps stop phishing.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "decision",
+    "mode": "scenario_action",
+    "question": "You receive a fake job offer email with an attachment named OfferLetter.exe.",
+    "data": "Step 1: recruiter pushes urgency. Step 2: asks immediate open.",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Block",
+    "explanation": "Executable attachments in unsolicited job emails are dangerous.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "chat",
+    "question": "Email conversation claims to be from CFO asking confidential transfer.",
+    "data": "Sender address is cfo-company.finance@gmail.com",
+    "chat_steps": [
+      {
+        "from": "CFO",
+        "message": "Process urgent payment and send me OTP reply now.",
+        "options": ["Send OTP", "Verify via official call and report", "Do transfer first"],
+        "correct": "Verify via official call and report"
+      }
+    ],
+    "correct": "Verify via official call and report",
+    "explanation": "CEO fraud must be verified out of band.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "binary",
+    "question": "Email includes link text microsoft.com but real hover URL is ms-login-check.xyz.",
+    "data": "Sender says password expires today.",
+    "options": ["Safe", "Unsafe"],
+    "correct": "Unsafe",
+    "explanation": "Displayed text can hide malicious destinations.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "identify",
+    "question": "Identify suspicious elements in this refund email.",
+    "data": "From: refund@amaz0n-service.center | Body: claim refund in 5 minutes",
+    "mistake_segments": [
+      {"id": "typo", "label": "amaz0n-service.center"},
+      {"id": "timer", "label": "in 5 minutes"},
+      {"id": "footer", "label": "Regards"}
+    ],
+    "correct": ["typo", "timer"],
+    "explanation": "Typosquatting and countdown pressure are phishing tactics.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "drag",
+    "question": "Classify email clues into Legit and Fake.",
+    "data": "Drag each clue to the right category.",
+    "drag_items": ["Domain typo like paypa1.com", "Official domain + expected context", "Attachment .exe from unknown sender"],
+    "drop_zones": [{"id": "legit", "label": "Legit"}, {"id": "fake", "label": "Fake"}],
+    "correct_map": {"0": "fake", "1": "legit", "2": "fake"},
+    "correct": "correct_map",
+    "explanation": "Source quality and file type are key phishing indicators.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "Type one phishing indicator in fake account verification emails.",
+    "data": "Use one keyword only.",
+    "correct": "link",
+    "correct_keywords": ["link", "urgent", "verify", "suspended", "payment"],
+    "explanation": "Indicators help classify phishing faster.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "binary",
+    "question": "Official Gmail security alert sent from no-reply@accounts.google.com.",
+    "data": "You can verify activity directly in Google Account settings.",
+    "options": ["Safe", "Unsafe"],
+    "correct": "Safe",
+    "explanation": "Known domain and independent verification make it safer.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat",
+    "question": "Email chain from fake cloud storage support asks for OTP.",
+    "data": "Thread subject: Storage quota exceeded.",
+    "chat_steps": [
+      {
+        "from": "Cloud Support",
+        "message": "Send your OTP now so we can restore your files.",
+        "options": ["Send OTP", "Ignore and report", "Share recovery email"],
+        "correct": "Ignore and report"
+      }
+    ],
+    "correct": "Ignore and report",
+    "explanation": "Support teams never need your OTP.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "identify",
+    "question": "Find suspicious parts in this fake university email.",
+    "data": "From: exams@universty-results.co | Subject: pay fee now to release marksheet",
+    "mistake_segments": [
+      {"id": "domain", "label": "universty-results.co"},
+      {"id": "pay", "label": "pay fee now"},
+      {"id": "greet", "label": "Dear Student"}
+    ],
+    "correct": ["domain", "pay"],
+    "explanation": "Misspelled domain and payment pressure are suspicious.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "decision",
+    "mode": "scenario_action",
+    "question": "You opened a suspicious mail attachment and macros prompt appears.",
+    "data": "Step 1: document asks Enable Content. Step 2: asks login.",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Report",
+    "explanation": "Macro prompts in unexpected files can deploy malware.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "binary",
+    "question": "You receive expected monthly statement from official bank domain and compare in mobile app.",
+    "data": "Amounts match your app records.",
+    "options": ["Safe", "Unsafe"],
+    "correct": "Safe",
+    "explanation": "Cross-verifying with official app is a safe practice.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "input",
+    "question": "Type one phishing indicator in a fake payroll update email.",
+    "data": "Use one keyword only.",
+    "correct": "urgent",
+    "correct_keywords": ["urgent", "verify", "password", "payment", "link"],
+    "explanation": "Urgency is one of the most common phishing triggers.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "chat",
+    "question": "Fake customer support email asks you to bypass 2FA for troubleshooting.",
+    "data": "Support agent signs as Senior Engineer.",
+    "chat_steps": [
+      {
+        "from": "Support Engineer",
+        "message": "Disable 2FA and share backup codes so we can fix account quickly.",
+        "options": ["Share codes", "Decline and report", "Send one code"],
+        "correct": "Decline and report"
+      }
+    ],
+    "correct": "Decline and report",
+    "explanation": "Never share backup codes or weaken security controls.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "identify",
+    "question": "Identify suspicious elements in this fake tax refund email.",
+    "data": "From: taxrefund@incometax-benefit.org | Body: click now for immediate transfer",
+    "mistake_segments": [
+      {"id": "from", "label": "incometax-benefit.org"},
+      {"id": "click", "label": "click now"},
+      {"id": "name", "label": "Hello Taxpayer"}
+    ],
+    "correct": ["from", "click"],
+    "explanation": "Government communication should come from official domains.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "decision",
+    "question": "Mail says your mailbox is full and asks login at a non-Google page.",
+    "data": "From: storage-alert@helpcenter-mail.site",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Report",
+    "explanation": "Mailbox full scams are common credential phishing attempts.",
+    "difficulty": "medium"
+  }
+]

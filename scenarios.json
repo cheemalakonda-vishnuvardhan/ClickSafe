@@ -1,0 +1,4973 @@
+{
+    "password": [
+        {
+            "question": "Your company's banking system was just compromised. Create a new secure password to protect your account.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 8 characters with uppercase, lowercase, number, and special character"
+        },
+        {
+            "question": "A hacker tried to access your Gmail account 5 times. Build a strong password to prevent future attacks.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 10 characters with no sequential patterns like 123 or abc"
+        },
+        {
+            "question": "Your Amazon account was used to purchase items you didn't buy. Create a resilient password now.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Must contain uppercase, lowercase, number, and special character with at least 12 characters"
+        },
+        {
+            "question": "A data breach at your bank exposed thousands of passwords. Secure your account with a new strong password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 8 characters with uppercase, lowercase, number, no common words like password, admin, welcome"
+        },
+        {
+            "question": "Someone accessed your Netflix account and changed the profile. Defend your account now.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 8 characters mixing uppercase, lowercase, and numbers, no repeating characters"
+        },
+        {
+            "question": "Your PayPal account shows unauthorized login attempts from India. Create a fortress password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 10 characters with uppercase, lowercase, number, special character"
+        },
+        {
+            "question": "A phishing email tricked you into revealing your password. Rebuild trust by creating an unbreakable one.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Must avoid personal information and contain uppercase, lowercase, number, special character"
+        },
+        {
+            "question": "Your Dropbox files were accessed from an unknown location. Lock it down with a new password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 12 characters with mixed case, numbers, and symbols, no dictionary words"
+        },
+        {
+            "question": "A malware attack keystroke logged your social media password. Protect your online presence now.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 8 characters with uppercase, lowercase, number, and special character, no birth years"
+        },
+        {
+            "question": "Your LinkedIn profile was hacked to send spam. Create a password that stops further intrusions.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 10 characters with uppercase, lowercase, number, special character, no name references"
+        },
+        {
+            "question": "Dark web shows your Instagram credentials for sale. Build a password too complex to crack.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 14 characters with uppercase, lowercase, number, and special character"
+        },
+        {
+            "question": "Your Apple ID was accessed to purchase apps. Secure it with an elite password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 8 characters with no sequential patterns, uppercase, lowercase, number, special character"
+        },
+        {
+            "question": "A brute force attack targeted your website admin panel. Forge an nearly uncrackable password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 12 characters with uppercase, lowercase, number, special character, no common patterns"
+        },
+        {
+            "question": "Your Slack workspace was infiltrated by an intruder. Deploy a military-grade password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 10 characters mixing uppercase, lowercase, numbers, and special characters, no dictionary words"
+        },
+        {
+            "question": "Your GitHub account was used to modify code repositories. Create a bulletproof password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 8 characters with uppercase, lowercase, number, special character, no repeating sequences"
+        },
+        {
+            "question": "Your cryptocurrency wallet received unauthorized access attempts. Protect your assets immediately.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 14 characters with uppercase, lowercase, number, special character, no personal data"
+        },
+        {
+            "question": "Your work Microsoft 365 account was targeted by corporate espionage. Guard it fiercely.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 10 characters with uppercase, lowercase, number, special character, no birth dates"
+        },
+        {
+            "question": "Your Twitter account posted spam tweets automatically. Reclaim it with a fortress password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 8 characters with uppercase, lowercase, number, special character"
+        },
+        {
+            "question": "Your healthcare portal login was compromised. Protect sensitive medical records with a strong password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 12 characters with uppercase, lowercase, number, special character, no common words"
+        },
+        {
+            "question": "Your Uber account was used to book unauthorized rides. Hijack it back with a superb password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 8 characters with uppercase, lowercase, number, and special character"
+        },
+        {
+            "question": "Attackers accessed your hotel booking account and made fake reservations. Lock them out permanently.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 10 characters with uppercase, lowercase, number, special character, no sequential numbers"
+        },
+        {
+            "question": "Your photo cloud backup was accessed and private photos were stolen. Enforce maximum protection.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 12 characters with uppercase, lowercase, number, special character, no personal references"
+        },
+        {
+            "question": "Your insurance company's portal was infiltrated and claims were filed fraudulently. Secure it now.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 8 characters with uppercase, lowercase, number, special character, no dictionary words"
+        },
+        {
+            "question": "Your stock trading account was hacked and unauthorized trades were made. Recover with an unbeatable password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 14 characters with uppercase, lowercase, number, special character"
+        },
+        {
+            "question": "Your streaming account was accessed from multiple countries simultaneously. Create an impenetrable password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 10 characters with uppercase, lowercase, number, special character, no repeating characters"
+        },
+        {
+            "question": "Your company email account was used to send malware to colleagues. Contain the damage with a strong password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 12 characters with uppercase, lowercase, number, special character, no company name"
+        },
+        {
+            "question": "Your VPN account credentials were leaked on the dark web. Re-establish security now.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 8 characters with uppercase, lowercase, number, special character, no simple patterns"
+        },
+        {
+            "question": "Your forum admin account was compromised and spam was posted. Restore control with a legendary password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 10 characters with uppercase, lowercase, number, special character, no dictionary words"
+        },
+        {
+            "question": "Your messenger account was used to send phishing links to friends. Prevent this with an exceptional password.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 8 characters with uppercase, lowercase, number, and special character"
+        },
+        {
+            "question": "Your database admin credentials were sold on the dark web. Protect your organization's backbone now.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "At least 14 characters with uppercase, lowercase, number, special character, no personal information"
+        },
+        {
+            "question": "Your online banking certificate was compromised by a man-in-the-middle attack. Fortify your finances.",
+            "data": "",
+            "options": [
+                "Yes",
+                "No"
+            ],
+            "correct": "",
+            "explanation": "Minimum 10 characters with uppercase, lowercase, number, special character, no sequential patterns"
+        }
+    ],
+    "email": [
+        {
+            "question": "Email from PayPal asking to verify account details by clicking link",
+            "data": "security@paypal.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Phishing emails trick you into fake login pages. Always navigate independently."
+        },
+        {
+            "question": "Email from unknown sender with subject Invoice_2024.exe",
+            "data": "vendor@unknown-site.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Delete",
+            "explanation": "Executable files from unknown senders are likely malware. Never open them."
+        },
+        {
+            "question": "Email claims to be from Amazon about your order",
+            "data": "https://amaz0n-verify.suspicious-domain.com/login",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "The domain is fake (amaz0n with zero). Real Amazon uses official domains only."
+        },
+        {
+            "question": "Email from your bank saying Urgent: Update payment method in 24 hours",
+            "data": "support@bank.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Banks never threaten account closure. This is a common phishing tactic."
+        },
+        {
+            "question": "Attachment labeled resume.pdf from recruiter you contacted",
+            "data": "hr@tech-company.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "This matches your job search context and comes from a legitimate domain."
+        },
+        {
+            "question": "Email with social media verification link",
+            "data": "http://verify-instagram-account.xyz/confirm",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "The URL uses HTTP (not HTTPS) and an unusual domain. Instagram uses official domains."
+        },
+        {
+            "question": "Email with subject You won a lottery - claim prize now",
+            "data": "lottery@prize-winners.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Lottery scams ask for personal/financial data. You never entered any lottery."
+        },
+        {
+            "question": "Spreadsheet attachment from accounting colleague with budget data",
+            "data": "accounting@company.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "This is from your company domain and expected business communication."
+        },
+        {
+            "question": "Email about Apple security alert with recovery link",
+            "data": "https://appleid-security-alert.net/recover",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Apple uses official domains (apple.com only). This domain is impersonation."
+        },
+        {
+            "question": "Email from HR saying Congratulations on your promotion - details attached",
+            "data": "hr@company.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "This is internal company communication from official HR. Details in attachment are normal."
+        },
+        {
+            "question": "File named financial_report_2024.zip from CFO during budget season",
+            "data": "cfo@company.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "This is legitimate business communication during known business cycle."
+        },
+        {
+            "question": "Email with PayPal payment confirmation link",
+            "data": "https://www.paypal.com/confirm/transaction",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "This uses the official PayPal domain (paypal.com) and HTTPS security."
+        },
+        {
+            "question": "Email claiming tax refund available but IRS address spells unusual",
+            "data": "taxreturns@irs-taxes.org",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "The IRS contacts via mail first. Email domain is suspicious (not irs.gov)."
+        },
+        {
+            "question": "PDF invoice from Google Cloud billing with expected charges",
+            "data": "billing-noreply@google.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "Legitimate service notifications from known companies are safe to open."
+        },
+        {
+            "question": "Email with GitHub security notification link",
+            "data": "https://github.com/security/alert",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "GitHub uses official domain (github.com) with HTTPS. This is legitimate."
+        },
+        {
+            "question": "Email from Microsoft saying Verify your subscription or lose access",
+            "data": "account-team@microsoft.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Microsoft doesn't threaten service loss via email without prior notices."
+        },
+        {
+            "question": "Download link for antivirus update from Norton Security",
+            "data": "Download Update",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "Security software companies send legitimate updates from official addresses."
+        },
+        {
+            "question": "Email about social security benefits with claim link",
+            "data": "https://ssa-benefits-claim.net/apply",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Social Security uses official .gov domains. This domain is impersonation."
+        },
+        {
+            "question": "Email from LinkedIn saying Someone unusual accessed your account",
+            "data": "security-alert@linkedin.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "LinkedIn legitimately sends security alerts from official domain."
+        },
+        {
+            "question": "Calendar invitation from conference organizer for registered event",
+            "data": "events@techconference.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "Legitimate event invitations from known organizers are safe."
+        },
+        {
+            "question": "Email with reset password link from WordPress admin panel",
+            "data": "https://blog.yourcompany.com/wp-admin/reset",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Official company domains for admin purposes are legitimate."
+        },
+        {
+            "question": "Email saying Click to update your credit card expiration",
+            "data": "noreply@payment-service.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Companies never ask for sensitive data via email links."
+        },
+        {
+            "question": "Zoom meeting link from manager for team standup",
+            "data": "zoom.us/meeting",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "Legitimate meeting invites from company email are safe."
+        },
+        {
+            "question": "Email with Slack marketplace integration request",
+            "data": "https://slack.com/oauth/authorize",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Slack uses official domain (slack.com) for OAuth requests."
+        },
+        {
+            "question": "Email saying Your package failed delivery - redeliver now",
+            "data": "delivery@amazon-packages.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Delivery scams use fake domains. Real Amazon uses amazon.com only."
+        },
+        {
+            "question": "Training module link from Learning & Development team",
+            "data": "training.company.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "Company training links from HR are legitimate."
+        },
+        {
+            "question": "Email with authentication code message from Apple ID",
+            "data": "https://iforgot.apple.com/verify",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Apple uses official domain (apple.com) with HTTPS for verification."
+        },
+        {
+            "question": "Email saying Your Netflix password will expire - update immediately",
+            "data": "support@netflix-security.net",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Passwords don't expire in modern systems. This is a scam tactic."
+        },
+        {
+            "question": "PDF expense report from colleague requesting reimbursement approval",
+            "data": "colleague@company.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Open",
+            "explanation": "Internal business documents from colleagues are safe to review."
+        },
+        {
+            "question": "Email with two-factor authentication setup link for Google account",
+            "data": "https://accounts.google.com/signin/v2/challenge/pwd",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Google uses official domain (accounts.google.com) for security setup."
+        },
+        {
+            "question": "Email from airline saying Confirm your flight or lose reservation",
+            "data": "confirmation@airline-booking.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Phishing",
+            "explanation": "Airlines use official domains and don't threaten cancellations via suspicious emails."
+        }
+    ],
+    "sms": [
+        {
+            "question": "What should you do with this OTP?",
+            "data": "",
+            "options": [
+                "Share it with the sender",
+                "Use it on official bank app",
+                "Report as suspicious"
+            ],
+            "correct": "Use it on official bank app",
+            "explanation": "Never share OTP codes via SMS or calls."
+        },
+        {
+            "question": "Is this link safe to click?",
+            "data": "",
+            "options": [
+                "Click immediately",
+                "Ignore the message",
+                "Report as scam"
+            ],
+            "correct": "Report as scam",
+            "explanation": "Amazon uses official domains, not shortened URLs."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Send the password",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Never share passwords, even with friends."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Click quickly",
+                "Take time to verify",
+                "Report immediately"
+            ],
+            "correct": "Report immediately",
+            "explanation": "Urgency is a scam tactic. Verify through official channels."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Give remote access",
+                "Hang up",
+                "Report"
+            ],
+            "correct": "Hang up",
+            "explanation": "Microsoft doesn't call about viruses."
+        },
+        {
+            "question": "Which messages are scams?",
+            "data": "",
+            "options": [
+                "SMS1 and SMS2",
+                "All three",
+                "None"
+            ],
+            "correct": "SMS1 and SMS2",
+            "explanation": "Only SMS3 is legitimate (banks send alerts)."
+        },
+        {
+            "question": "At what point should you stop the conversation?",
+            "data": "",
+            "options": [
+                "Continue talking",
+                "When they ask for PIN",
+                "Never stop"
+            ],
+            "correct": "When they ask for PIN",
+            "explanation": "Banks never ask for PIN over phone/SMS."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Share with friend",
+                "Use for login",
+                "Report"
+            ],
+            "correct": "Use for login",
+            "explanation": "Use OTP only for official verification."
+        },
+        {
+            "question": "Is this safe?",
+            "data": "",
+            "options": [
+                "Click to update",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Report",
+            "explanation": "Netflix uses netflix.com, not variations."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Download immediately",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Free Bitcoin offers are scams."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Call immediately",
+                "Verify with carrier",
+                "Report"
+            ],
+            "correct": "Verify with carrier",
+            "explanation": "Carriers don't threaten blocking via SMS."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Pay with gift card",
+                "Hang up",
+                "Report"
+            ],
+            "correct": "Hang up",
+            "explanation": "IRS doesn't demand payment via SMS or gift cards."
+        },
+        {
+            "question": "Which are potentially scams?",
+            "data": "",
+            "options": [
+                "SMS1",
+                "SMS2 and SMS3",
+                "All"
+            ],
+            "correct": "SMS2 and SMS3",
+            "explanation": "SMS1 is normal shipping alert."
+        },
+        {
+            "question": "When should you end this?",
+            "data": "",
+            "options": [
+                "Give password",
+                "When they ask for password",
+                "Continue"
+            ],
+            "correct": "When they ask for password",
+            "explanation": "Tech support doesn't ask for passwords."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Share with anyone",
+                "Use in app",
+                "Report"
+            ],
+            "correct": "Use in app",
+            "explanation": "OTP codes are for personal use only."
+        },
+        {
+            "question": "Safe to click?",
+            "data": "",
+            "options": [
+                "Click now",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Report",
+            "explanation": "eBay uses ebay.com."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Send money",
+                "Call friend directly",
+                "Report"
+            ],
+            "correct": "Call friend directly",
+            "explanation": "Verify emergencies directly, not via SMS."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Renew quickly",
+                "Check official site",
+                "Report"
+            ],
+            "correct": "Check official site",
+            "explanation": "Urgent renewals are scam tactics."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Give details",
+                "End call",
+                "Report"
+            ],
+            "correct": "End call",
+            "explanation": "Banks don't call to ask for details."
+        },
+        {
+            "question": "Which messages need caution?",
+            "data": "",
+            "options": [
+                "SMS1",
+                "SMS2",
+                "SMS1 and SMS3"
+            ],
+            "correct": "SMS2",
+            "explanation": "SMS2 is a lottery scam."
+        },
+        {
+            "question": "Stop when?",
+            "data": "",
+            "options": [
+                "Continue",
+                "When they ask for card",
+                "Never"
+            ],
+            "correct": "When they ask for card",
+            "explanation": "Amazon doesn't ask for card details over phone."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Post it online",
+                "Use for verification",
+                "Report"
+            ],
+            "correct": "Use for verification",
+            "explanation": "Keep OTP codes private."
+        },
+        {
+            "question": "Is this safe?",
+            "data": "",
+            "options": [
+                "Click to verify",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Report",
+            "explanation": "Banks use official domains."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Install now",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Free antivirus downloads are often malware."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Login quickly",
+                "Verify slowly",
+                "Report"
+            ],
+            "correct": "Verify slowly",
+            "explanation": "Take time to check legitimacy."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Pay $99",
+                "Hang up",
+                "Report"
+            ],
+            "correct": "Hang up",
+            "explanation": "Microsoft doesn't call about licenses."
+        },
+        {
+            "question": "Which are scams?",
+            "data": "",
+            "options": [
+                "SMS2",
+                "SMS1 and SMS3",
+                "All"
+            ],
+            "correct": "SMS2",
+            "explanation": "SMS2 is a prize scam."
+        },
+        {
+            "question": "End the conversation when?",
+            "data": "",
+            "options": [
+                "Give CVV",
+                "When they ask for CVV",
+                "Continue"
+            ],
+            "correct": "When they ask for CVV",
+            "explanation": "Credit cards don't ask for CVV over phone."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Share publicly",
+                "Use privately",
+                "Report"
+            ],
+            "correct": "Use privately",
+            "explanation": "OTP codes are confidential."
+        },
+        {
+            "question": "Safe to click?",
+            "data": "",
+            "options": [
+                "Click to confirm",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Report",
+            "explanation": "PayPal uses paypal.com."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Send money",
+                "Call cousin",
+                "Report"
+            ],
+            "correct": "Call cousin",
+            "explanation": "Verify family emergencies in person."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Pay now",
+                "Check bill online",
+                "Report"
+            ],
+            "correct": "Check bill online",
+            "explanation": "Utilities don't threaten immediate cuts via SMS."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Give access",
+                "End conversation",
+                "Report"
+            ],
+            "correct": "End conversation",
+            "explanation": "Google doesn't call for account fixes."
+        }
+    ],
+    "call": [
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "IRS doesn't call demanding immediate payment."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Share password",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "Microsoft doesn't call about viruses."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "Banks don't call asking for verification."
+        },
+        {
+            "question": "At what step should you hang up?",
+            "data": "",
+            "options": [
+                "After congratulations",
+                "When they ask for fee",
+                "Never"
+            ],
+            "correct": "When they ask for fee",
+            "explanation": "Lotteries don't require processing fees."
+        },
+        {
+            "question": "Should you call back?",
+            "data": "",
+            "options": [
+                "Call back",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Threatening voicemails are scams."
+        },
+        {
+            "question": "Which calls are scams?",
+            "data": "",
+            "options": [
+                "Call 1 only",
+                "Call 1 and 2",
+                "All three"
+            ],
+            "correct": "Call 1 and 2",
+            "explanation": "Police don't collect bail over phone, banks don't call for verification."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Pay $199",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "Microsoft doesn't call about licenses."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "Verify identity before sending money."
+        },
+        {
+            "question": "Which is the real bank call?",
+            "data": "",
+            "options": [
+                "Call 1",
+                "Call 2",
+                "Both"
+            ],
+            "correct": "Call 1",
+            "explanation": "Banks ask you to call them back, not give sensitive info."
+        },
+        {
+            "question": "When should you stop?",
+            "data": "",
+            "options": [
+                "After congratulations",
+                "When they ask for money",
+                "Continue"
+            ],
+            "correct": "When they ask for money",
+            "explanation": "Legitimate jobs don't require upfront payments."
+        },
+        {
+            "question": "Should you call back?",
+            "data": "",
+            "options": [
+                "Call back",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Government agencies don't ask for SSN over phone."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Share CVV",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "Credit cards don't ask for CVV over phone."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "Police don't collect bail over phone."
+        },
+        {
+            "question": "Which calls need verification?",
+            "data": "",
+            "options": [
+                "Call 1",
+                "All three",
+                "None"
+            ],
+            "correct": "All three",
+            "explanation": "Always verify utility and service calls."
+        },
+        {
+            "question": "Stop at which step?",
+            "data": "",
+            "options": [
+                "After opportunity",
+                "When they guarantee returns",
+                "Never"
+            ],
+            "correct": "When they guarantee returns",
+            "explanation": "Guaranteed high returns are impossible."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Share digits",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "Amazon doesn't call for account verification."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "SSA doesn't call about benefit suspension."
+        },
+        {
+            "question": "Should you call back?",
+            "data": "",
+            "options": [
+                "Call back",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Unsolicited prizes are scams."
+        },
+        {
+            "question": "Which is legitimate?",
+            "data": "",
+            "options": [
+                "Call 1",
+                "Call 2",
+                "Both"
+            ],
+            "correct": "Call 1",
+            "explanation": "Real support directs to official channels."
+        },
+        {
+            "question": "Hang up when?",
+            "data": "",
+            "options": [
+                "After offer",
+                "When they ask for details",
+                "Continue"
+            ],
+            "correct": "When they ask for details",
+            "explanation": "Loan scams collect banking information."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Share details",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "Facebook doesn't threaten deletion over phone."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "Delivery services don't call for additional payments."
+        },
+        {
+            "question": "Which need immediate verification?",
+            "data": "",
+            "options": [
+                "Call 1",
+                "All three",
+                "Call 2 only"
+            ],
+            "correct": "All three",
+            "explanation": "Verify all emergency claims independently."
+        },
+        {
+            "question": "Stop when they say?",
+            "data": "",
+            "options": [
+                "Free vacation",
+                "Pay booking fee",
+                "Limited time"
+            ],
+            "correct": "Pay booking fee",
+            "explanation": "Free vacations don't require booking fees."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Share password",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "PayPal doesn't ask for passwords over phone."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "Utilities don't threaten immediate disconnection."
+        },
+        {
+            "question": "Should you call back?",
+            "data": "",
+            "options": [
+                "Call back",
+                "Ignore",
+                "Report"
+            ],
+            "correct": "Ignore",
+            "explanation": "Warranty companies don't initiate contact."
+        },
+        {
+            "question": "Which is safe?",
+            "data": "",
+            "options": [
+                "Call 1",
+                "Call 2",
+                "Neither"
+            ],
+            "correct": "Call 1",
+            "explanation": "Banks direct you to official channels."
+        },
+        {
+            "question": "Hang up when?",
+            "data": "",
+            "options": [
+                "After help request",
+                "When they ask for money",
+                "Never"
+            ],
+            "correct": "When they ask for money",
+            "explanation": "High-pressure charity calls may be scams."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Hang up",
+                "Share details",
+                "Verify"
+            ],
+            "correct": "Hang up",
+            "explanation": "Netflix doesn't call for payment updates."
+        },
+        {
+            "question": "What should you do?",
+            "data": "",
+            "options": [
+                "Accept",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "HR doesn't call for system verification."
+        }
+    ],
+    "website": [
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://amaz0n-login.xyz",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Domain uses zero instead of 'o' - classic phishing tactic"
+        },
+        {
+            "question": "Is this website safe to enter payment information?",
+            "data": "https://paypal-secure.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Fake domain mimicking PayPal - real PayPal is paypal.com"
+        },
+        {
+            "question": "Which website should you trust?",
+            "data": "https://netflix-update.net vs https://netflix.com",
+            "options": [
+                "netflix-update.net",
+                "netflix.com"
+            ],
+            "correct": "netflix.com",
+            "explanation": "Official Netflix uses .com domain, not .net"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://bankofamerica-verify.org",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Fake extension",
+                "Bank logo"
+            ],
+            "correct": "Fake extension",
+            "explanation": "Real Bank of America uses .com, not .org"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://google-drive-share.co",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Google Drive is drive.google.com, not a .co domain"
+        },
+        {
+            "question": "Is this website safe to download software from?",
+            "data": "https://microsoft-update.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Microsoft updates come from microsoft.com, not .xyz"
+        },
+        {
+            "question": "Which website should you use for Facebook login?",
+            "data": "https://facebook-login.net vs https://facebook.com",
+            "options": [
+                "facebook-login.net",
+                "facebook.com"
+            ],
+            "correct": "facebook.com",
+            "explanation": "Official Facebook uses .com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://amazon-deals.shop",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Too good deals",
+                "Amazon logo"
+            ],
+            "correct": "Too good deals",
+            "explanation": "Unrealistically good deals are a scam indicator"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://instagram-verification.biz",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Instagram verification is done through instagram.com"
+        },
+        {
+            "question": "Is this website safe to enter your bank details?",
+            "data": "https://secure-bank-login.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Generic 'secure-bank' domains are phishing sites"
+        },
+        {
+            "question": "Which website should you trust for LinkedIn?",
+            "data": "https://linkedin-update.org vs https://linkedin.com",
+            "options": [
+                "linkedin-update.org",
+                "linkedin.com"
+            ],
+            "correct": "linkedin.com",
+            "explanation": "Official LinkedIn uses .com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://paypal-support.help",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Help extension",
+                "PayPal logo"
+            ],
+            "correct": "Help extension",
+            "explanation": "PayPal support is through paypal.com, not .help"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://youtube-premium-free.net",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "YouTube Premium is youtube.com/premium, not free on .net"
+        },
+        {
+            "question": "Is this website safe to click download?",
+            "data": "https://free-antivirus-download.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Free antivirus downloads from unknown sites often contain malware"
+        },
+        {
+            "question": "Which website should you use for Gmail?",
+            "data": "https://gmail-security.net vs https://gmail.com",
+            "options": [
+                "gmail-security.net",
+                "gmail.com"
+            ],
+            "correct": "gmail.com",
+            "explanation": "Official Gmail uses .com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://ebay-auction.win",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Win extension",
+                "eBay logo"
+            ],
+            "correct": "Win extension",
+            "explanation": "eBay auctions are on ebay.com, not .win domains"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://twitter-support.co",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Twitter support is through twitter.com or x.com"
+        },
+        {
+            "question": "Is this website safe to enter credit card info?",
+            "data": "https://shopping-deals.online",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Generic shopping sites asking for cards are scams"
+        },
+        {
+            "question": "Which website should you trust for WhatsApp?",
+            "data": "https://whatsapp-web.org vs https://web.whatsapp.com",
+            "options": [
+                "whatsapp-web.org",
+                "web.whatsapp.com"
+            ],
+            "correct": "web.whatsapp.com",
+            "explanation": "Official WhatsApp Web uses whatsapp.com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://netflix-watch-free.tv",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Free streaming",
+                "Netflix logo"
+            ],
+            "correct": "Free streaming",
+            "explanation": "Netflix doesn't offer free streaming on external sites"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://dropbox-file-share.biz",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Dropbox sharing is through dropbox.com"
+        },
+        {
+            "question": "Is this website safe to install software from?",
+            "data": "https://adobe-download-free.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Adobe software should be downloaded from adobe.com"
+        },
+        {
+            "question": "Which website should you use for Zoom?",
+            "data": "https://zoom-meeting.net vs https://zoom.us",
+            "options": [
+                "zoom-meeting.net",
+                "zoom.us"
+            ],
+            "correct": "zoom.us",
+            "explanation": "Official Zoom uses .us domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://spotify-premium-free.online",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Free premium",
+                "Spotify logo"
+            ],
+            "correct": "Free premium",
+            "explanation": "Spotify Premium requires payment, not free on external sites"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://github-login.co",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "GitHub login is through github.com"
+        },
+        {
+            "question": "Is this website safe to enter personal information?",
+            "data": "https://survey-rewards.win",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Survey sites promising rewards often steal personal data"
+        },
+        {
+            "question": "Which website should you trust for Microsoft?",
+            "data": "https://microsoft-office.org vs https://microsoft.com",
+            "options": [
+                "microsoft-office.org",
+                "microsoft.com"
+            ],
+            "correct": "microsoft.com",
+            "explanation": "Official Microsoft uses .com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://apple-store-deals.shop",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Amazing deals",
+                "Apple logo"
+            ],
+            "correct": "Amazing deals",
+            "explanation": "Too-good-to-be-true deals on unofficial sites are scams"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://slack-workspace.biz",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Slack workspaces are accessed through slack.com"
+        },
+        {
+            "question": "Is this website safe to download games from?",
+            "data": "https://free-games-download.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Free game downloads from unknown sites contain malware"
+        },
+        {
+            "question": "Which website should you use for Discord?",
+            "data": "https://discord-nitro.net vs https://discord.com",
+            "options": [
+                "discord-nitro.net",
+                "discord.com"
+            ],
+            "correct": "discord.com",
+            "explanation": "Official Discord uses .com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://crypto-wallet.online",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Wallet access",
+                "Crypto logos"
+            ],
+            "correct": "Wallet access",
+            "explanation": "Unknown sites asking for wallet access are scams"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://uber-booking.co",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "Uber bookings are through uber.com"
+        },
+        {
+            "question": "Is this website safe to enter your address?",
+            "data": "https://delivery-tracking.win",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Delivery tracking sites asking for addresses are phishing"
+        },
+        {
+            "question": "Which website should you trust for Airbnb?",
+            "data": "https://airbnb-booking.org vs https://airbnb.com",
+            "options": [
+                "airbnb-booking.org",
+                "airbnb.com"
+            ],
+            "correct": "airbnb.com",
+            "explanation": "Official Airbnb uses .com domain"
+        },
+        {
+            "question": "What makes this website suspicious?",
+            "data": "https://tax-refund.online",
+            "options": [
+                "HTTPS enabled",
+                "Official domain",
+                "Refund promise",
+                "Government logo"
+            ],
+            "correct": "Refund promise",
+            "explanation": "Tax refunds are processed through official government sites"
+        },
+        {
+            "question": "What is wrong with this website?",
+            "data": "https://tiktok-followers.biz",
+            "options": [
+                "Fake domain",
+                "Safe website",
+                "HTTPS secure"
+            ],
+            "correct": "Fake domain",
+            "explanation": "TikTok features are accessed through tiktok.com"
+        },
+        {
+            "question": "Is this website safe to upload files to?",
+            "data": "https://file-sharing.win",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Unknown file sharing sites may steal your data"
+        }
+    ],
+    "link": [
+        {
+            "question": "What is wrong with this link?",
+            "data": "https://paypa1-security.com",
+            "options": [
+                "Letter replaced (1 for l)",
+                "Secure domain",
+                "Valid SSL"
+            ],
+            "correct": "Letter replaced (1 for l)",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Identify the threat in this URL",
+            "data": "http://amaz0n-checkout.xyz",
+            "options": [
+                "Uses HTTP not HTTPS",
+                "Zero instead of O",
+                "Both A and B"
+            ],
+            "correct": "Both A and B",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What is suspicious about this link?",
+            "data": "https://secure-bank-verification.co",
+            "options": [
+                "Generic domain",
+                ".co is unusual",
+                "Both are red flags"
+            ],
+            "correct": "Both are red flags",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What's wrong with this URL?",
+            "data": "https://google-security-update.net",
+            "options": [
+                "Suspicious extension",
+                "Not official google.com",
+                "Both concerns"
+            ],
+            "correct": "Both concerns",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Identify the problem",
+            "data": "https://faceb00k-login.org",
+            "options": [
+                "Zero replacements",
+                "Wrong extension",
+                "Both issues"
+            ],
+            "correct": "Both issues",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which link is safe to click?",
+            "data": [
+                "https://www.amazon.com",
+                "https://amazon-deals-secure.xyz"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "First link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which is the official PayPal link?",
+            "data": [
+                "https://paypal.com",
+                "https://secure-paypal-verify.net"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "First link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Choose the legitimate Gmail address",
+            "data": [
+                "https://accounts.google.com",
+                "https://google-account-verify.co"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "First link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which is the real LinkedIn URL?",
+            "data": [
+                "https://linkedin-secure.biz",
+                "https://linkedin.com"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Pick the safe download link",
+            "data": [
+                "https://free-software-now.co",
+                "https://microsoft.com/download"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Fix this phishing link",
+            "data": "https://g00gle-accounts-verify.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://accounts.google.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Correct this fake PayPal URL",
+            "data": "https://paypa1-checkout-secure.net",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://paypal.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Replace with legitimate Amazon link",
+            "data": "https://amaz0n.com",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://amazon.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What should this link be?",
+            "data": "https://microsof1-365-signin.org",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://microsoft.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Correct this suspicious bank link",
+            "data": "https://bank-of-america-login.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://bankofamerica.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What threat does this link have?",
+            "data": "http://tiny.cc/fakeurl",
+            "options": [
+                "Uses HTTP",
+                "Shortened URL hides destination",
+                "Both"
+            ],
+            "correct": "Both",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What's suspicious about this?",
+            "data": "https://2000.168.1.1/bank/login",
+            "options": [
+                "IP instead of domain",
+                "Wrong format",
+                "Both"
+            ],
+            "correct": "Both",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which Apple link is legitimate?",
+            "data": [
+                "https://apple-account-verify.biz",
+                "https://www.apple.com"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which Netflix link is real?",
+            "data": [
+                "https://netflix-watch-free.tv",
+                "https://www.netflix.com"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Pick the genuine Instagram link",
+            "data": [
+                "https://instagram-secure.co",
+                "https://www.instagram.com"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Fix this Twitter phishing link",
+            "data": "https://twit7er-signin.net",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://x.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Correct this Instagram fake",
+            "data": "https://inst4gram-verify-account.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://instagram.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Replace with real YouTube URL",
+            "data": "https://y0utube-video-verify.org",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://youtube.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Identify the fraud attempt",
+            "data": "https://update-your-password-now.biz",
+            "options": [
+                "Generic domain",
+                "Urgent fake request",
+                "Both red flags"
+            ],
+            "correct": "Both red flags",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What alert should this trigger?",
+            "data": "https://confirm-account-immediately.co.uk",
+            "options": [
+                "Unusual urgency",
+                "Fake extension",
+                "Both"
+            ],
+            "correct": "Both",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which Dropbox URL is official?",
+            "data": [
+                "https://dropbox-secure-login.net",
+                "https://www.dropbox.com"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Pick the legitimate Slack link",
+            "data": [
+                "https://www.slack.com",
+                "https://slack-workspace-verify.xyz"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "First link",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Fix this GitHub phishing URL",
+            "data": "https://github-signin-secure.net",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://github.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What's the real Outlook link?",
+            "data": "https://out1ook-signin.xyz",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "https://outlook.com",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "What's dangerous about this link?",
+            "data": "https://click-here-accept-terms.co",
+            "options": [
+                "Too generic",
+                "Unusual request",
+                "Both threats"
+            ],
+            "correct": "Both threats",
+            "explanation": "Explanation not available"
+        },
+        {
+            "question": "Which is the true Discord link?",
+            "data": [
+                "https://discord-secure.app",
+                "https://discord.com"
+            ],
+            "options": [
+                "First link",
+                "Second link"
+            ],
+            "correct": "Second link",
+            "explanation": "Explanation not available"
+        }
+    ],
+    "download": [
+        {
+            "question": "Download: document.pdf from trusted company email",
+            "data": "",
+            "options": [
+                "Safe to download",
+                "Verify sender"
+            ],
+            "correct": "Verify sender",
+            "explanation": "Even emails from known companies might be compromised. Be cautious."
+        },
+        {
+            "question": "File: installer.exe from unknown torrent site",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Torrent sites are known for distributing malware."
+        },
+        {
+            "question": "Download: invoice_2024.docx with 0 byte size",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "0-byte 'documents' are suspicious and likely malware."
+        },
+        {
+            "question": "File double extension: document.pdf.exe from email",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Double extensions hide executable files as documents."
+        },
+        {
+            "question": "Download software from official vendor website",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Official websites are the safest download source."
+        },
+        {
+            "question": "Suspicious application asking for administrative privileges",
+            "data": "",
+            "options": [
+                "Allow",
+                "Deny"
+            ],
+            "correct": "Deny",
+            "explanation": "Malware often needs admin rights. Deny if unnecessary."
+        },
+        {
+            "question": "File: virus.zip from messaging app link",
+            "data": "",
+            "options": [
+                "Safe to extract",
+                "Suspicious"
+            ],
+            "correct": "Suspicious",
+            "explanation": "Unsolicited file shares are often malware delivery."
+        },
+        {
+            "question": "Chrome download: document.scr (Screen Saver file)",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "SCR files are executable. Download should be PDF but is executable."
+        },
+        {
+            "question": "Downloaded file size: 500 MB but email said 50 KB PDF",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "File size mismatch indicates deception."
+        },
+        {
+            "question": "File from peer-to-peer sharing network without checksum",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "P2P downloads without verification are risky."
+        },
+        {
+            "question": "Zip file with unknown contents extracted",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Zip files can hide executable malware."
+        },
+        {
+            "question": "Browser warning about unsafe download - file on blocklist",
+            "data": "",
+            "options": [
+                "Keep file",
+                "Delete"
+            ],
+            "correct": "Delete",
+            "explanation": "Browser warnings about malware should be heeded."
+        },
+        {
+            "question": "Download: free software from unknown site with ads",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Ad-heavy sites bundle malware with free software."
+        },
+        {
+            "question": "File: document.txt with unknown sender in email",
+            "data": "",
+            "options": [
+                "Safe to open",
+                "Verify first"
+            ],
+            "correct": "Verify first",
+            "explanation": "Even plain text files might be encoded malware."
+        },
+        {
+            "question": "Installer asking for system root password during install",
+            "data": "",
+            "options": [
+                "Allow",
+                "Deny if unnecessary"
+            ],
+            "correct": "Deny if unnecessary",
+            "explanation": "Many legitimate installs need sudo access, but be cautious."
+        },
+        {
+            "question": "Download software from mirror site when official is slow",
+            "data": "",
+            "options": [
+                "Download from mirror",
+                "Wait for official"
+            ],
+            "correct": "Wait for official",
+            "explanation": "Mirror sites often redistribute modified malware versions."
+        },
+        {
+            "question": "Email attachment: picture_2024.jpg.scr from photo site",
+            "data": "",
+            "options": [
+                "Save and open",
+                "Delete"
+            ],
+            "correct": "Delete",
+            "explanation": "JPG files shouldn't have .scr extension. This is malware."
+        },
+        {
+            "question": "Virus scanner says file is malicious but you want to keep it",
+            "data": "",
+            "options": [
+                "Keep it",
+                "Delete"
+            ],
+            "correct": "Delete",
+            "explanation": "Trust virus scanner warnings about detected malware."
+        },
+        {
+            "question": "Download: update from official software company",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Official updates from known companies are safe."
+        },
+        {
+            "question": "File with NTFS alternate data stream attached",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Alternate streams hide malicious code in legitimate files."
+        }
+    ],
+    "wifi": [
+        {
+            "question": "WiFi network: Free_Airport_Net without password",
+            "data": "",
+            "options": [
+                "Connect",
+                "Use cellular"
+            ],
+            "correct": "Use cellular",
+            "explanation": "Open networks are not encrypted. Data can be intercepted."
+        },
+        {
+            "question": "Network: Company_Secure_802.1x requiring certificate",
+            "data": "",
+            "options": [
+                "Connect",
+                "Avoid"
+            ],
+            "correct": "Connect",
+            "explanation": "Enterprise networks with certificates provide security."
+        },
+        {
+            "question": "Home WiFi with password: MyWiFi123",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Simple alphanumeric passwords are weak. Use 16+ char mixed passwords."
+        },
+        {
+            "question": "Unusual WiFi network name matching airplane flight code",
+            "data": "",
+            "options": [
+                "Connect to investigate",
+                "Avoid"
+            ],
+            "correct": "Avoid",
+            "explanation": "Fake hotspot networks impersonate legitimate services."
+        },
+        {
+            "question": "WiFi showing same SSID from your company but unfamiliar signal",
+            "data": "",
+            "options": [
+                "Connect",
+                "Verify with IT"
+            ],
+            "correct": "Verify with IT",
+            "explanation": "Rogue access points clone legitimate network names."
+        },
+        {
+            "question": "Public WiFi at cafe with WEP encryption warning from device",
+            "data": "",
+            "options": [
+                "Use it anyway",
+                "Use cellular"
+            ],
+            "correct": "Use cellular",
+            "explanation": "WEP is broken encryption. Never use networks with WEP."
+        },
+        {
+            "question": "Home WiFi router with default admin password still set",
+            "data": "",
+            "options": [
+                "Use it",
+                "Change password"
+            ],
+            "correct": "Change password",
+            "explanation": "Default passwords allow unauthorized access."
+        },
+        {
+            "question": "Unsecured WiFi detecting financial app traffic on network",
+            "data": "",
+            "options": [
+                "Safe to use",
+                "Avoid"
+            ],
+            "correct": "Avoid",
+            "explanation": "Financial data exposed over unsecured networks is at risk."
+        },
+        {
+            "question": "Coffee shop WiFi with HTTPS for email access",
+            "data": "",
+            "options": [
+                "Safe",
+                "Use VPN"
+            ],
+            "correct": "Use VPN",
+            "explanation": "HTTPS helps, but VPN adds another layer of protection on public WiFi."
+        },
+        {
+            "question": "WiFi network shows 5 GHz and WPA3 encryption available",
+            "data": "",
+            "options": [
+                "Secure",
+                "Risky"
+            ],
+            "correct": "Secure",
+            "explanation": "WPA3 is modern strong encryption. 5 GHz is also more secure."
+        },
+        {
+            "question": "Guest WiFi with bandwidth limit and no device access allowed",
+            "data": "",
+            "options": [
+                "Safe for guests",
+                "Risky"
+            ],
+            "correct": "Safe for guests",
+            "explanation": "Guest networks with isolation limits damage from guest device compromise."
+        },
+        {
+            "question": "WiFi router visible with no SSID broadcast hidden",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Unsafe",
+            "explanation": "Hiding SSID provides little security and may indicate misconfiguration."
+        },
+        {
+            "question": "Public WiFi requiring email signup and sending passwords via email",
+            "data": "",
+            "options": [
+                "Sign up",
+                "Avoid"
+            ],
+            "correct": "Avoid",
+            "explanation": "Free WiFi collecting emails is often a data harvesting scam."
+        },
+        {
+            "question": "WiFi network named FBI_surveillance_van",
+            "data": "",
+            "options": [
+                "Connect",
+                "Avoid"
+            ],
+            "correct": "Avoid",
+            "explanation": "Joke names may indicate a rogue access point honeypot."
+        },
+        {
+            "question": "Corporate VPN over public WiFi for secure connection",
+            "data": "",
+            "options": [
+                "Safe",
+                "Risky"
+            ],
+            "correct": "Safe",
+            "explanation": "VPN encrypts all traffic and masks your IP."
+        },
+        {
+            "question": "WiFi password written on cute sign in cafe",
+            "data": "",
+            "options": [
+                "Use it",
+                "Avoid"
+            ],
+            "correct": "Avoid",
+            "explanation": "Open WiFi passwords visible anywhere mean no real security."
+        },
+        {
+            "question": "Mobile hotspot from your phone data plan",
+            "data": "",
+            "options": [
+                "Safe",
+                "Unsafe"
+            ],
+            "correct": "Safe",
+            "explanation": "Your own mobile hotspot is encrypted with your connection."
+        },
+        {
+            "question": "Airplane WiFi accessing personal banking",
+            "data": "",
+            "options": [
+                "Safe",
+                "Avoid"
+            ],
+            "correct": "Avoid",
+            "explanation": "Shared networks on planes are risky for financial data."
+        },
+        {
+            "question": "WiFi captive portal with SSL certificate checking out",
+            "data": "",
+            "options": [
+                "Sign in",
+                "Verify network first"
+            ],
+            "correct": "Verify network first",
+            "explanation": "Even with SSL, verify you're on the right network."
+        },
+        {
+            "question": "Home WiFi with WPA2 and strong 20-char password",
+            "data": "",
+            "options": [
+                "Secure",
+                "Risky"
+            ],
+            "correct": "Secure",
+            "explanation": "WPA2 with strong password is secure."
+        }
+    ],
+    "upi": [
+        {
+            "question": "What will you do?",
+            "data": "Share OTP to get \u00e2\u201a\u00b95000 reward",
+            "options": [
+                "Share OTP",
+                "Ignore"
+            ],
+            "correct": "Ignore",
+            "explanation": "Never share OTP codes with anyone."
+        },
+        {
+            "question": "UPI request received",
+            "data": "Approve \u00e2\u201a\u00b92000 to receive cashback",
+            "options": [
+                "Approve",
+                "Reject"
+            ],
+            "correct": "Reject",
+            "explanation": "Unexpected UPI requests are scams."
+        },
+        {
+            "question": "Bank call received",
+            "data": "Tell OTP for verification",
+            "options": [
+                "Tell OTP",
+                "Hang up"
+            ],
+            "correct": "Hang up",
+            "explanation": "Banks never ask for OTP over phone."
+        },
+        {
+            "question": "Scan QR?",
+            "data": "Scan to receive reward",
+            "options": [
+                "Scan",
+                "Ignore"
+            ],
+            "correct": "Ignore",
+            "explanation": "Unknown QR codes can be malicious."
+        },
+        {
+            "question": "Identify scam",
+            "data": "You got cashback message \u00e2\u2020\u2019 then OTP request",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Scam",
+            "explanation": "OTP requests after rewards are phishing."
+        },
+        {
+            "question": "Bank SMS received",
+            "data": "Your OTP is 123456. Share with support for help",
+            "options": [
+                "Share",
+                "Don't share"
+            ],
+            "correct": "Don't share",
+            "explanation": "Banks never ask you to share OTP."
+        },
+        {
+            "question": "Payment request",
+            "data": "Send \u00e2\u201a\u00b91000 for urgent medical emergency",
+            "options": [
+                "Send money",
+                "Verify first"
+            ],
+            "correct": "Verify first",
+            "explanation": "Urgent money requests are often scams."
+        },
+        {
+            "question": "Unknown caller",
+            "data": "This is bank security. Confirm your UPI PIN",
+            "options": [
+                "Give PIN",
+                "End call"
+            ],
+            "correct": "End call",
+            "explanation": "Banks don't call to ask for PINs."
+        },
+        {
+            "question": "Restaurant QR",
+            "data": "Scan QR to pay bill and get 50% discount",
+            "options": [
+                "Scan",
+                "Pay normally"
+            ],
+            "correct": "Pay normally",
+            "explanation": "Fake QR codes can steal payment details."
+        },
+        {
+            "question": "Safe or scam?",
+            "data": "Friend sends UPI link for birthday gift",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Scam",
+            "explanation": "Unexpected payment links are suspicious."
+        },
+        {
+            "question": "Transaction OTP",
+            "data": "OTP 789012 for \u00e2\u201a\u00b950000 transfer. Call this number if needed",
+            "options": [
+                "Call number",
+                "Use OTP in app"
+            ],
+            "correct": "Use OTP in app",
+            "explanation": "Always use OTP only in official banking apps."
+        },
+        {
+            "question": "UPI collect",
+            "data": "Collect \u00e2\u201a\u00b92500 from customer for order #12345",
+            "options": [
+                "Accept",
+                "Check order"
+            ],
+            "correct": "Check order",
+            "explanation": "Verify business transactions first."
+        },
+        {
+            "question": "Tech support call",
+            "data": "Your computer is infected. Send money to fix it",
+            "options": [
+                "Send money",
+                "Hang up"
+            ],
+            "correct": "Hang up",
+            "explanation": "Tech support scams are common fraud."
+        },
+        {
+            "question": "Event QR code",
+            "data": "Scan for free entry and cash prize",
+            "options": [
+                "Scan",
+                "Walk away"
+            ],
+            "correct": "Walk away",
+            "explanation": "Free money offers are usually scams."
+        },
+        {
+            "question": "Analyze situation",
+            "data": "SMS: Won lottery \u00e2\u2020\u2019 UPI request for \u00e2\u201a\u00b9100 tax",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Scam",
+            "explanation": "Lottery wins don't require tax payments."
+        },
+        {
+            "question": "Login attempt",
+            "data": "OTP 456789 for account login. Forward to friend for help",
+            "options": [
+                "Forward",
+                "Don't forward"
+            ],
+            "correct": "Don't forward",
+            "explanation": "OTP codes are for personal use only."
+        },
+        {
+            "question": "Family emergency",
+            "data": "Send \u00e2\u201a\u00b95000 immediately for hospital bill",
+            "options": [
+                "Send now",
+                "Call to verify"
+            ],
+            "correct": "Call to verify",
+            "explanation": "Verify emergencies through known contacts."
+        },
+        {
+            "question": "Bank verification",
+            "data": "We need to verify your identity. Share account details",
+            "options": [
+                "Share details",
+                "Ask for callback"
+            ],
+            "correct": "Ask for callback",
+            "explanation": "Never share details over unsolicited calls."
+        },
+        {
+            "question": "Shopping discount",
+            "data": "Scan QR for 70% off on all items",
+            "options": [
+                "Scan",
+                "Shop normally"
+            ],
+            "correct": "Shop normally",
+            "explanation": "Too-good-to-be-true offers are scams."
+        },
+        {
+            "question": "Identify fraud",
+            "data": "Email with reward link \u00e2\u2020\u2019 leads to UPI payment page",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Scam",
+            "explanation": "Reward claims requiring payment are fraud."
+        },
+        {
+            "question": "Password reset",
+            "data": "OTP 234567 to reset password. Save for later use",
+            "options": [
+                "Save OTP",
+                "Use immediately"
+            ],
+            "correct": "Use immediately",
+            "explanation": "OTP codes expire quickly and shouldn't be saved."
+        },
+        {
+            "question": "Business payment",
+            "data": "Pay \u00e2\u201a\u00b910000 for project advance",
+            "options": [
+                "Pay",
+                "Get invoice first"
+            ],
+            "correct": "Get invoice first",
+            "explanation": "Business payments need proper documentation."
+        },
+        {
+            "question": "Prize winner",
+            "data": "Congratulations! You won \u00e2\u201a\u00b9100000. Pay \u00e2\u201a\u00b95000 processing fee",
+            "options": [
+                "Pay fee",
+                "End call"
+            ],
+            "correct": "End call",
+            "explanation": "Prize winners don't pay processing fees."
+        },
+        {
+            "question": "ATM QR",
+            "data": "Scan QR at ATM for cash withdrawal",
+            "options": [
+                "Scan",
+                "Use card normally"
+            ],
+            "correct": "Use card normally",
+            "explanation": "ATMs don't use QR codes for withdrawals."
+        },
+        {
+            "question": "Safe transaction?",
+            "data": "Regular monthly bill payment to verified merchant",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Safe",
+            "explanation": "Regular verified payments are safe."
+        },
+        {
+            "question": "Account verification",
+            "data": "OTP 890123 for account update. Share with agent",
+            "options": [
+                "Share",
+                "Use in app only"
+            ],
+            "correct": "Use in app only",
+            "explanation": "OTP should only be used in official apps."
+        },
+        {
+            "question": "Charity donation",
+            "data": "Send \u00e2\u201a\u00b91000 for flood relief. Urgent help needed",
+            "options": [
+                "Send",
+                "Donate through official NGO"
+            ],
+            "correct": "Donate through official NGO",
+            "explanation": "Use verified charity channels, not random requests."
+        },
+        {
+            "question": "Card blocked",
+            "data": "Your card is blocked. Pay \u00e2\u201a\u00b92000 to unblock",
+            "options": [
+                "Pay",
+                "Contact bank directly"
+            ],
+            "correct": "Contact bank directly",
+            "explanation": "Banks don't charge to unblock cards."
+        },
+        {
+            "question": "Delivery QR",
+            "data": "Scan QR to confirm delivery and get refund",
+            "options": [
+                "Scan",
+                "Confirm normally"
+            ],
+            "correct": "Confirm normally",
+            "explanation": "Delivery confirmations don't need QR scans."
+        },
+        {
+            "question": "Analyze risk",
+            "data": "UPI payment to friend for shared taxi ride",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Safe",
+            "explanation": "Known person for reasonable amount is safe."
+        },
+        {
+            "question": "Transaction alert",
+            "data": "OTP 567890 for \u00e2\u201a\u00b915000 transfer. This is normal",
+            "options": [
+                "Use OTP",
+                "Block transaction"
+            ],
+            "correct": "Block transaction",
+            "explanation": "If you didn't initiate, block immediately."
+        },
+        {
+            "question": "Refund claim",
+            "data": "Send \u00e2\u201a\u00b9500 processing fee to get \u00e2\u201a\u00b95000 refund",
+            "options": [
+                "Send fee",
+                "Report scam"
+            ],
+            "correct": "Report scam",
+            "explanation": "Refunds don't require processing fees."
+        },
+        {
+            "question": "Loan offer",
+            "data": "Instant loan approved. Pay \u00e2\u201a\u00b91000 stamp duty",
+            "options": [
+                "Pay",
+                "Hang up"
+            ],
+            "correct": "Hang up",
+            "explanation": "Loans don't require stamp duty payments."
+        },
+        {
+            "question": "Parking payment",
+            "data": "Scan QR to pay parking fee and avoid fine",
+            "options": [
+                "Scan",
+                "Pay at booth"
+            ],
+            "correct": "Pay at booth",
+            "explanation": "Official parking uses established payment methods."
+        },
+        {
+            "question": "Fraud detection",
+            "data": "SMS with job offer \u00e2\u2020\u2019 UPI for background check fee",
+            "options": [
+                "Safe",
+                "Scam"
+            ],
+            "correct": "Scam",
+            "explanation": "Job offers don't charge background check fees."
+        }
+    ],
+    "social": [
+        {
+            "question": "Profile privacy setting: Public",
+            "data": "",
+            "options": [
+                "Keep public",
+                "Set to private"
+            ],
+            "correct": "Set to private",
+            "explanation": "Private profiles limit exposure to strangers."
+        },
+        {
+            "question": "Friend request from person without mutual friends",
+            "data": "",
+            "options": [
+                "Accept",
+                "Verify"
+            ],
+            "correct": "Verify",
+            "explanation": "Unknown friend requests may be impersonation."
+        },
+        {
+            "question": "Post location instantly when visiting places",
+            "data": "",
+            "options": [
+                "Enable",
+                "Disable"
+            ],
+            "correct": "Disable",
+            "explanation": "Live location sharing enables stalking and burglary."
+        },
+        {
+            "question": "Share date of birth on profile",
+            "data": "",
+            "options": [
+                "Show",
+                "Hide"
+            ],
+            "correct": "Hide",
+            "explanation": "Birth dates are used for identity theft."
+        },
+        {
+            "question": "Apps accessing your social media contacts list",
+            "data": "",
+            "options": [
+                "Allow all",
+                "Review carefully"
+            ],
+            "correct": "Review carefully",
+            "explanation": "Not all apps need contact access. Review permissions."
+        },
+        {
+            "question": "Photo tag alert when tagged by strangers",
+            "data": "",
+            "options": [
+                "Disable alerts",
+                "Review before posting"
+            ],
+            "correct": "Review before posting",
+            "explanation": "Review tags before they go public."
+        },
+        {
+            "question": "Settings: Apps and websites accessing your data",
+            "data": "",
+            "options": [
+                "Allow maximum",
+                "Restrict"
+            ],
+            "correct": "Restrict",
+            "explanation": "Limit third-party app access to your data."
+        },
+        {
+            "question": "Login alerts when account accessed from new device",
+            "data": "",
+            "options": [
+                "Disable",
+                "Enable"
+            ],
+            "correct": "Enable",
+            "explanation": "Login alerts help detect unauthorized access."
+        },
+        {
+            "question": "Messenger: Allow strangers to message",
+            "data": "",
+            "options": [
+                "Enable",
+                "Disable"
+            ],
+            "correct": "Disable",
+            "explanation": "Restricting messages to friends reduces scams."
+        },
+        {
+            "question": "Post personal phone number on profile",
+            "data": "",
+            "options": [
+                "Share",
+                "Hide"
+            ],
+            "correct": "Hide",
+            "explanation": "Phone numbers lead to harassment and scams."
+        },
+        {
+            "question": "Allow location history tracking by platform",
+            "data": "",
+            "options": [
+                "Enable",
+                "Disable"
+            ],
+            "correct": "Disable",
+            "explanation": "Location history is invasive. Disable if not needed."
+        },
+        {
+            "question": "Two-factor authentication for social media",
+            "data": "",
+            "options": [
+                "Enable",
+                "Skip"
+            ],
+            "correct": "Enable",
+            "explanation": "2FA significantly protects accounts from takeover."
+        },
+        {
+            "question": "Similar-looking account requesting connection with 1000+ followers",
+            "data": "",
+            "options": [
+                "Accept",
+                "Report"
+            ],
+            "correct": "Report",
+            "explanation": "Similar accounts are often impersonators."
+        },
+        {
+            "question": "Settings: Who can see your friends list",
+            "data": "",
+            "options": [
+                "Everyone",
+                "Friends only"
+            ],
+            "correct": "Friends only",
+            "explanation": "Limiting friends list visibility protects friend network."
+        },
+        {
+            "question": "Allow read receipts in messaging",
+            "data": "",
+            "options": [
+                "Enable always",
+                "Disable"
+            ],
+            "correct": "Disable",
+            "explanation": "Privacy is enhanced when they don't know if you read messages."
+        },
+        {
+            "question": "Share family member information on profile",
+            "data": "",
+            "options": [
+                "Share",
+                "Keep private"
+            ],
+            "correct": "Keep private",
+            "explanation": "Family info helps scammers craft social engineering."
+        },
+        {
+            "question": "Settings: Data download and portability options",
+            "data": "",
+            "options": [
+                "Check occasionally",
+                "Ignore"
+            ],
+            "correct": "Check occasionally",
+            "explanation": "Download your data to monitor what platform has."
+        },
+        {
+            "question": "Accept cookies from every social media site",
+            "data": "",
+            "options": [
+                "Accept all",
+                "Review each"
+            ],
+            "correct": "Review each",
+            "explanation": "Review cookie policies for tracking risks."
+        },
+        {
+            "question": "Profile visible in search results",
+            "data": "",
+            "options": [
+                "Enable visibility",
+                "Hide from search"
+            ],
+            "correct": "Hide from search",
+            "explanation": "Hiding from search reduces spam and scams."
+        },
+        {
+            "question": "Link personal banking to social media login",
+            "data": "",
+            "options": [
+                "Link",
+                "Use separate login"
+            ],
+            "correct": "Use separate login",
+            "explanation": "Never link financial accounts to social logins."
+        }
+    ],
+    "full_cyber_test": [
+        {
+            "question": "Your employer's official password policy email with link to reset",
+            "data": "",
+            "options": [
+                "Password reset",
+                "Call IT"
+            ],
+            "correct": "Call IT",
+            "explanation": "Verify policy changes with IT directly. Emails can be spoofed."
+        },
+        {
+            "question": "Public WiFi at airport with WPA3 encryption",
+            "data": "",
+            "options": [
+                "Connect for banking",
+                "Use cellular"
+            ],
+            "correct": "Use cellular",
+            "explanation": "Public networks are shared. Use VPN or cellular for financial transactions."
+        },
+        {
+            "question": "SMS saying account locked with urgent link to click",
+            "data": "",
+            "options": [
+                "Click immediately",
+                "Call company"
+            ],
+            "correct": "Call company",
+            "explanation": "Verify account issues through official channels."
+        },
+        {
+            "question": "Software update blocking notification on your computer",
+            "data": "",
+            "options": [
+                "Allow update",
+                "Verify source"
+            ],
+            "correct": "Verify source",
+            "explanation": "Malware pretends to be updates. Verify through official channels."
+        },
+        {
+            "question": "Colleague's phone asking for your password via message",
+            "data": "",
+            "options": [
+                "Send it",
+                "Call colleague"
+            ],
+            "correct": "Call colleague",
+            "explanation": "Accounts can be hacked. Never share passwords via messaging."
+        },
+        {
+            "question": "Email from 'admin' saying system maintenance requires immediate login",
+            "data": "",
+            "options": [
+                "Login now",
+                "Wait for official notice"
+            ],
+            "correct": "Wait for official notice",
+            "explanation": "Real maintenance is announced through proper channels with notice."
+        },
+        {
+            "question": "Payment request for online order matching your cart total",
+            "data": "",
+            "options": [
+                "Process",
+                "Verify URL"
+            ],
+            "correct": "Verify URL",
+            "explanation": "Always verify the website URL before payment."
+        },
+        {
+            "question": "Unsolicited job offer promising high pay from unknown company",
+            "data": "",
+            "options": [
+                "Engage",
+                "Decline"
+            ],
+            "correct": "Decline",
+            "explanation": "Unsolicited job offers are typically scams or phishing."
+        },
+        {
+            "question": "Family member in distress calling for emergency money transfer",
+            "data": "",
+            "options": [
+                "Send immediately",
+                "Verify through another contact"
+            ],
+            "correct": "Verify through another contact",
+            "explanation": "Verify emergencies through multiple communication channels."
+        },
+        {
+            "question": "Pop-up saying 'Your device is infected! Click to clean'",
+            "data": "",
+            "options": [
+                "Click to clean",
+                "Close browser"
+            ],
+            "correct": "Close browser",
+            "explanation": "Pop-up 'cleaning' offers are scareware malware."
+        }
+    ],
+    "quiz": {
+        "password": [
+            {
+                "question": "What is the minimum recommended length for a strong password?",
+                "data": "",
+                "options": [
+                    "6 characters",
+                    "8 characters",
+                    "12 characters",
+                    "16 characters"
+                ],
+                "correct": "12 characters",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Which of these is NOT a good password practice?",
+                "data": "",
+                "options": [
+                    "Using uppercase and lowercase letters",
+                    "Reusing passwords across accounts",
+                    "Including numbers and symbols",
+                    "Changing passwords regularly"
+                ],
+                "correct": "Reusing passwords across accounts",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What does 'entropy' refer to in password strength?",
+                "data": "",
+                "options": [
+                    "Password length",
+                    "Randomness and unpredictability",
+                    "Number of special characters",
+                    "Time to crack"
+                ],
+                "correct": "Randomness and unpredictability",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Which hashing algorithm is considered outdated for password storage?",
+                "data": "",
+                "options": [
+                    "bcrypt",
+                    "Argon2",
+                    "SHA-256",
+                    "MD5"
+                ],
+                "correct": "MD5",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a 'rainbow table' attack?",
+                "data": "",
+                "options": [
+                    "Brute force attack",
+                    "Precomputed hash lookup",
+                    "Dictionary attack",
+                    "Social engineering"
+                ],
+                "correct": "Precomputed hash lookup",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should passwords include special characters?",
+                "data": "",
+                "options": [
+                    "To make them easier to remember",
+                    "To increase character set size",
+                    "To comply with company policy",
+                    "To avoid keyboard patterns"
+                ],
+                "correct": "To increase character set size",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is multi-factor authentication?",
+                "data": "",
+                "options": [
+                    "Using multiple passwords",
+                    "Combining password with another factor",
+                    "Changing passwords monthly",
+                    "Using biometric data only"
+                ],
+                "correct": "Combining password with another factor",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Which password is most resistant to brute force?",
+                "data": "",
+                "options": [
+                    "password123",
+                    "P@ssw0rd!",
+                    "Tr0ub4dor&3",
+                    "CorrectHorseBatteryStaple"
+                ],
+                "correct": "CorrectHorseBatteryStaple",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is 'credential stuffing'?",
+                "data": "",
+                "options": [
+                    "Guessing passwords",
+                    "Using leaked credentials from one site on another",
+                    "Phishing for passwords",
+                    "Keylogging"
+                ],
+                "correct": "Using leaked credentials from one site on another",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why is salting passwords important?",
+                "data": "",
+                "options": [
+                    "Makes passwords longer",
+                    "Prevents rainbow table attacks",
+                    "Encrypts passwords",
+                    "Stores passwords in plain text"
+                ],
+                "correct": "Prevents rainbow table attacks",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is the purpose of password policies?",
+                "data": "",
+                "options": [
+                    "To annoy users",
+                    "To enforce minimum security standards",
+                    "To track user behavior",
+                    "To limit login attempts"
+                ],
+                "correct": "To enforce minimum security standards",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Which is a weak password pattern?",
+                "data": "",
+                "options": [
+                    "Random words",
+                    "Sequential numbers",
+                    "Mixed case letters",
+                    "Special symbols"
+                ],
+                "correct": "Sequential numbers",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What does PBKDF2 stand for?",
+                "data": "",
+                "options": [
+                    "Password-Based Key Derivation Function 2",
+                    "Public Block Key Function",
+                    "Private Byte Key Derivation",
+                    "Password Block Key Function"
+                ],
+                "correct": "Password-Based Key Derivation Function 2",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you avoid dictionary words in passwords?",
+                "data": "",
+                "options": [
+                    "They are hard to type",
+                    "Dictionary attacks can crack them easily",
+                    "They use too many characters",
+                    "They don't include numbers"
+                ],
+                "correct": "Dictionary attacks can crack them easily",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is the best way to generate strong passwords?",
+                "data": "",
+                "options": [
+                    "Use your birthday",
+                    "Use a password manager",
+                    "Use simple words",
+                    "Use your name"
+                ],
+                "correct": "Use a password manager",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "email": [
+            {
+                "question": "What is email spoofing?",
+                "data": "",
+                "options": [
+                    "Sending anonymous emails",
+                    "Forging sender address",
+                    "Encrypting email content",
+                    "Blocking spam"
+                ],
+                "correct": "Forging sender address",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Which is a common phishing indicator?",
+                "data": "",
+                "options": [
+                    "Personalized greeting",
+                    "Urgent request for action",
+                    "Official company logo",
+                    "Valid email signature"
+                ],
+                "correct": "Urgent request for action",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What does SPF verify in emails?",
+                "data": "",
+                "options": [
+                    "Email content integrity",
+                    "Sender IP authorization",
+                    "Attachment safety",
+                    "Recipient address"
+                ],
+                "correct": "Sender IP authorization",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is DKIM used for?",
+                "data": "",
+                "options": [
+                    "Spam filtering",
+                    "Email encryption",
+                    "Message authentication",
+                    "Virus scanning"
+                ],
+                "correct": "Message authentication",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you check email headers?",
+                "data": "",
+                "options": [
+                    "To see email size",
+                    "To detect spoofing",
+                    "To read the subject",
+                    "To find attachments"
+                ],
+                "correct": "To detect spoofing",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a suspicious URL in an email?",
+                "data": "",
+                "options": [
+                    "https://bank.com",
+                    "http://bank-secure.net",
+                    "https://www.bank.com",
+                    "bank.com/login"
+                ],
+                "correct": "http://bank-secure.net",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What should you do with unexpected attachments?",
+                "data": "",
+                "options": [
+                    "Open immediately",
+                    "Scan with antivirus first",
+                    "Forward to friends",
+                    "Delete without opening"
+                ],
+                "correct": "Delete without opening",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is email encryption?",
+                "data": "",
+                "options": [
+                    "Hiding email address",
+                    "Scrambling message content",
+                    "Blocking spam",
+                    "Speeding up delivery"
+                ],
+                "correct": "Scrambling message content",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are shortened URLs dangerous?",
+                "data": "",
+                "options": [
+                    "They are slow",
+                    "They hide the real destination",
+                    "They use too many characters",
+                    "They are not secure"
+                ],
+                "correct": "They hide the real destination",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a legitimate email signature?",
+                "data": "",
+                "options": [
+                    "Just a name",
+                    "Contact info and disclaimer",
+                    "Fake company logo",
+                    "Urgent warnings"
+                ],
+                "correct": "Contact info and disclaimer",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is email malware?",
+                "data": "",
+                "options": [
+                    "Spam messages",
+                    "Viruses in attachments",
+                    "Slow internet",
+                    "Large inbox"
+                ],
+                "correct": "Viruses in attachments",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you avoid clicking links in emails?",
+                "data": "",
+                "options": [
+                    "They waste time",
+                    "They may lead to phishing sites",
+                    "They slow down email",
+                    "They cost money"
+                ],
+                "correct": "They may lead to phishing sites",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a DMARC policy?",
+                "data": "",
+                "options": [
+                    "Spam blocker",
+                    "Email authentication standard",
+                    "Attachment scanner",
+                    "Inbox organizer"
+                ],
+                "correct": "Email authentication standard",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What should you do if an email asks for personal info?",
+                "data": "",
+                "options": [
+                    "Provide it",
+                    "Verify through official channels",
+                    "Ignore it",
+                    "Forward it"
+                ],
+                "correct": "Verify through official channels",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is email forwarding?",
+                "data": "",
+                "options": [
+                    "Sending to multiple recipients",
+                    "Auto-reply setup",
+                    "Automatic email redirection",
+                    "Deleting emails"
+                ],
+                "correct": "Automatic email redirection",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "sms": [
+            {
+                "question": "What is smishing?",
+                "data": "",
+                "options": [
+                    "SMS spam",
+                    "SMS phishing",
+                    "SMS encryption",
+                    "SMS blocking"
+                ],
+                "correct": "SMS phishing",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are OTP codes sensitive?",
+                "data": "",
+                "options": [
+                    "They are long",
+                    "They verify identity",
+                    "They expire quickly",
+                    "They are public"
+                ],
+                "correct": "They verify identity",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What should you do with unsolicited SMS links?",
+                "data": "",
+                "options": [
+                    "Click them",
+                    "Ignore and report",
+                    "Share with friends",
+                    "Save for later"
+                ],
+                "correct": "Ignore and report",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a common SMS scam tactic?",
+                "data": "",
+                "options": [
+                    "Friendly messages",
+                    "Urgency and threats",
+                    "Weather updates",
+                    "Appointment reminders"
+                ],
+                "correct": "Urgency and threats",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you not share OTP via SMS?",
+                "data": "",
+                "options": [
+                    "It's inconvenient",
+                    "It can be intercepted",
+                    "It's too short",
+                    "It's not secure"
+                ],
+                "correct": "It can be intercepted",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is vishing?",
+                "data": "",
+                "options": [
+                    "Video calling",
+                    "Voice phishing",
+                    "Visual messaging",
+                    "Voice encryption"
+                ],
+                "correct": "Voice phishing",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a safe way to verify SMS sender?",
+                "data": "",
+                "options": [
+                    "Call back the number",
+                    "Check official website",
+                    "Reply to SMS",
+                    "Trust the message"
+                ],
+                "correct": "Check official website",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are premium SMS dangerous?",
+                "data": "",
+                "options": [
+                    "They cost money",
+                    "They may subscribe you unknowingly",
+                    "They are slow",
+                    "They use data"
+                ],
+                "correct": "They may subscribe you unknowingly",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is SMS spoofing?",
+                "data": "",
+                "options": [
+                    "Hiding sender",
+                    "Forging sender number",
+                    "Encrypting message",
+                    "Blocking SMS"
+                ],
+                "correct": "Forging sender number",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What should you do with bank SMS alerts?",
+                "data": "",
+                "options": [
+                    "Ignore them",
+                    "Verify with bank app",
+                    "Call the number in SMS",
+                    "Share with others"
+                ],
+                "correct": "Verify with bank app",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are shortened URLs in SMS risky?",
+                "data": "",
+                "options": [
+                    "They are long",
+                    "They hide malicious links",
+                    "They use HTTP",
+                    "They are outdated"
+                ],
+                "correct": "They hide malicious links",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a legitimate SMS from service providers?",
+                "data": "",
+                "options": [
+                    "Asking for passwords",
+                    "Confirming transactions",
+                    "Requesting personal info",
+                    "Offering free services"
+                ],
+                "correct": "Confirming transactions",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is SIM swapping?",
+                "data": "",
+                "options": [
+                    "Changing phone",
+                    "Fraudulently transferring number",
+                    "Upgrading SIM",
+                    "Blocking SMS"
+                ],
+                "correct": "Fraudulently transferring number",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you not click SMS links?",
+                "data": "",
+                "options": [
+                    "They waste battery",
+                    "They may install malware",
+                    "They are annoying",
+                    "They cost SMS"
+                ],
+                "correct": "They may install malware",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a safe SMS practice?",
+                "data": "",
+                "options": [
+                    "Share codes publicly",
+                    "Use official apps for verification",
+                    "Reply to unknown numbers",
+                    "Click all links"
+                ],
+                "correct": "Use official apps for verification",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "call": [
+            {
+                "question": "What is vishing?",
+                "data": "",
+                "options": [
+                    "Video phishing",
+                    "Voice phishing",
+                    "Visual scam",
+                    "Voice encryption"
+                ],
+                "correct": "Voice phishing",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why do scammers use urgency in calls?",
+                "data": "",
+                "options": [
+                    "To be polite",
+                    "To prevent thinking",
+                    "To save time",
+                    "To be friendly"
+                ],
+                "correct": "To prevent thinking",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What should you do if a call asks for personal info?",
+                "data": "",
+                "options": [
+                    "Provide it",
+                    "Hang up and verify",
+                    "Ask for more details",
+                    "Continue talking"
+                ],
+                "correct": "Hang up and verify",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is caller ID spoofing?",
+                "data": "",
+                "options": [
+                    "Hiding number",
+                    "Forging caller ID",
+                    "Blocking calls",
+                    "Recording calls"
+                ],
+                "correct": "Forging caller ID",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you not call back unknown numbers?",
+                "data": "",
+                "options": [
+                    "It's rude",
+                    "It may connect to premium numbers",
+                    "It's time-consuming",
+                    "It's not secure"
+                ],
+                "correct": "It may connect to premium numbers",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a common tech support scam?",
+                "data": "",
+                "options": [
+                    "Offering free help",
+                    "Claiming virus infection",
+                    "Selling products",
+                    "Providing updates"
+                ],
+                "correct": "Claiming virus infection",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is robocalling?",
+                "data": "",
+                "options": [
+                    "Robot answering",
+                    "Automated scam calls",
+                    "Voice recording",
+                    "Call blocking"
+                ],
+                "correct": "Automated scam calls",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why do scammers impersonate authorities?",
+                "data": "",
+                "options": [
+                    "To be funny",
+                    "To gain trust",
+                    "To waste time",
+                    "To sell products"
+                ],
+                "correct": "To gain trust",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What should you do with suspicious calls?",
+                "data": "",
+                "options": [
+                    "Answer them",
+                    "Report to authorities",
+                    "Ignore them",
+                    "Engage in conversation"
+                ],
+                "correct": "Report to authorities",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a legitimate call from your bank?",
+                "data": "",
+                "options": [
+                    "Asking for PIN",
+                    "Confirming appointment",
+                    "Requesting password",
+                    "Offering loans"
+                ],
+                "correct": "Confirming appointment",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are international calls suspicious?",
+                "data": "",
+                "options": [
+                    "They are expensive",
+                    "They may be scams",
+                    "They are slow",
+                    "They use data"
+                ],
+                "correct": "They may be scams",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is call spoofing?",
+                "data": "",
+                "options": [
+                    "Changing voice",
+                    "Forging number display",
+                    "Recording calls",
+                    "Blocking numbers"
+                ],
+                "correct": "Forging number display",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a safe way to handle unknown calls?",
+                "data": "",
+                "options": [
+                    "Answer and listen",
+                    "Let it go to voicemail",
+                    "Call back immediately",
+                    "Share with friends"
+                ],
+                "correct": "Let it go to voicemail",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why do scammers use threats?",
+                "data": "",
+                "options": [
+                    "To be mean",
+                    "To create fear and compliance",
+                    "To end calls",
+                    "To be polite"
+                ],
+                "correct": "To create fear and compliance",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a callback scam?",
+                "data": "",
+                "options": [
+                    "Calling back friends",
+                    "Calling numbers from voicemails",
+                    "Automated callbacks",
+                    "Blocking callbacks"
+                ],
+                "correct": "Calling numbers from voicemails",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "website": [
+            {
+                "question": "What does HTTPS indicate?",
+                "data": "",
+                "options": [
+                    "Secure connection",
+                    "Fast loading",
+                    "Public site",
+                    "Unsecured transfer"
+                ],
+                "correct": "Secure connection",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a digital certificate?",
+                "data": "",
+                "options": [
+                    "Website logo",
+                    "Security credential",
+                    "User password",
+                    "Site map"
+                ],
+                "correct": "Security credential",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why do browsers show warnings?",
+                "data": "",
+                "options": [
+                    "Slow site",
+                    "Security issues",
+                    "Old design",
+                    "Large files"
+                ],
+                "correct": "Security issues",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is SSL/TLS?",
+                "data": "",
+                "options": [
+                    "Search engine",
+                    "Encryption protocol",
+                    "Website builder",
+                    "File format"
+                ],
+                "correct": "Encryption protocol",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a phishing site?",
+                "data": "",
+                "options": [
+                    "Fake website mimicking real ones",
+                    "Search site",
+                    "Social network",
+                    "Email client"
+                ],
+                "correct": "Fake website mimicking real ones",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you check URL carefully?",
+                "data": "",
+                "options": [
+                    "For spelling",
+                    "To detect typosquatting",
+                    "For length",
+                    "For color"
+                ],
+                "correct": "To detect typosquatting",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a secure website?",
+                "data": "",
+                "options": [
+                    "Has HTTPS",
+                    "Has images",
+                    "Has videos",
+                    "Has forms"
+                ],
+                "correct": "Has HTTPS",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is certificate pinning?",
+                "data": "",
+                "options": [
+                    "Fixing certificate",
+                    "Expecting specific certificate",
+                    "Changing certificate",
+                    "Ignoring certificate"
+                ],
+                "correct": "Expecting specific certificate",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are mixed content warnings shown?",
+                "data": "",
+                "options": [
+                    "Mixed languages",
+                    "HTTP and HTTPS mix",
+                    "Mixed colors",
+                    "Mixed fonts"
+                ],
+                "correct": "HTTP and HTTPS mix",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a man-in-the-middle attack?",
+                "data": "",
+                "options": [
+                    "Physical attack",
+                    "Intercepting communication",
+                    "Denial of service",
+                    "Malware infection"
+                ],
+                "correct": "Intercepting communication",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What does a padlock icon indicate?",
+                "data": "",
+                "options": [
+                    "Site is locked",
+                    "Secure connection",
+                    "Site is private",
+                    "Site is new"
+                ],
+                "correct": "Secure connection",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you avoid unknown websites?",
+                "data": "",
+                "options": [
+                    "They are slow",
+                    "They may be malicious",
+                    "They have ads",
+                    "They are boring"
+                ],
+                "correct": "They may be malicious",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a certificate authority?",
+                "data": "",
+                "options": [
+                    "Website owner",
+                    "Certificate issuer",
+                    "User browser",
+                    "Server host"
+                ],
+                "correct": "Certificate issuer",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is EV certificate?",
+                "data": "",
+                "options": [
+                    "Extended Validation",
+                    "Email Verification",
+                    "Encrypted Video",
+                    "External Validation"
+                ],
+                "correct": "Extended Validation",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why do sites use HTTPS?",
+                "data": "",
+                "options": [
+                    "For SEO",
+                    "For security",
+                    "For speed",
+                    "For design"
+                ],
+                "correct": "For security",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "link": [
+            {
+                "question": "What is URL spoofing?",
+                "data": "",
+                "options": [
+                    "Hiding URL",
+                    "Forging URL appearance",
+                    "Shortening URL",
+                    "Encrypting URL"
+                ],
+                "correct": "Forging URL appearance",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are shortened URLs risky?",
+                "data": "",
+                "options": [
+                    "They are short",
+                    "They hide destination",
+                    "They are slow",
+                    "They cost money"
+                ],
+                "correct": "They hide destination",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a phishing link?",
+                "data": "",
+                "options": [
+                    "Legitimate link",
+                    "Malicious link",
+                    "Short link",
+                    "Long link"
+                ],
+                "correct": "Malicious link",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is domain squatting?",
+                "data": "",
+                "options": [
+                    "Buying domains",
+                    "Registering similar domains",
+                    "Selling domains",
+                    "Hosting domains"
+                ],
+                "correct": "Registering similar domains",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you hover over links?",
+                "data": "",
+                "options": [
+                    "To see color",
+                    "To check real URL",
+                    "To see size",
+                    "To see date"
+                ],
+                "correct": "To check real URL",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a malicious redirect?",
+                "data": "",
+                "options": [
+                    "Fast loading",
+                    "Automatic redirect to bad site",
+                    "Slow loading",
+                    "No redirect"
+                ],
+                "correct": "Automatic redirect to bad site",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is URL encoding?",
+                "data": "",
+                "options": [
+                    "Compressing URL",
+                    "Converting characters",
+                    "Encrypting URL",
+                    "Shortening URL"
+                ],
+                "correct": "Converting characters",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are international domains suspicious?",
+                "data": "",
+                "options": [
+                    "They are foreign",
+                    "They may be fake",
+                    "They are expensive",
+                    "They are rare"
+                ],
+                "correct": "They may be fake",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a zero-day exploit?",
+                "data": "",
+                "options": [
+                    "Old vulnerability",
+                    "Unknown vulnerability",
+                    "Fixed vulnerability",
+                    "Public vulnerability"
+                ],
+                "correct": "Unknown vulnerability",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is link hijacking?",
+                "data": "",
+                "options": [
+                    "Stealing links",
+                    "Redirecting links",
+                    "Copying links",
+                    "Deleting links"
+                ],
+                "correct": "Redirecting links",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you avoid clicking unknown links?",
+                "data": "",
+                "options": [
+                    "They waste time",
+                    "They may be harmful",
+                    "They are annoying",
+                    "They are slow"
+                ],
+                "correct": "They may be harmful",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a drive-by download?",
+                "data": "",
+                "options": [
+                    "Manual download",
+                    "Automatic malware download",
+                    "Fast download",
+                    "Large download"
+                ],
+                "correct": "Automatic malware download",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is URL obfuscation?",
+                "data": "",
+                "options": [
+                    "Making URL clear",
+                    "Hiding URL intent",
+                    "Shortening URL",
+                    "Lengthening URL"
+                ],
+                "correct": "Hiding URL intent",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why are pop-up links dangerous?",
+                "data": "",
+                "options": [
+                    "They are loud",
+                    "They may lead to scams",
+                    "They block view",
+                    "They are small"
+                ],
+                "correct": "They may lead to scams",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a legitimate link?",
+                "data": "",
+                "options": [
+                    "From known source",
+                    "From unknown source",
+                    "Short link",
+                    "Long link"
+                ],
+                "correct": "From known source",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "download": [
+            {
+                "question": "What is malware?",
+                "data": "",
+                "options": [
+                    "Useful software",
+                    "Malicious software",
+                    "System software",
+                    "Application software"
+                ],
+                "correct": "Malicious software",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you scan downloads?",
+                "data": "",
+                "options": [
+                    "For viruses",
+                    "For size",
+                    "For speed",
+                    "For compatibility"
+                ],
+                "correct": "For viruses",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a Trojan horse?",
+                "data": "",
+                "options": [
+                    "Fast program",
+                    "Disguised malware",
+                    "Horse program",
+                    "Safe program"
+                ],
+                "correct": "Disguised malware",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is ransomware?",
+                "data": "",
+                "options": [
+                    "Free software",
+                    "Encrypts files for ransom",
+                    "Deletes files",
+                    "Copies files"
+                ],
+                "correct": "Encrypts files for ransom",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why avoid cracked software?",
+                "data": "",
+                "options": [
+                    "It's illegal",
+                    "It may contain malware",
+                    "It's slow",
+                    "It's expensive"
+                ],
+                "correct": "It may contain malware",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a drive-by download?",
+                "data": "",
+                "options": [
+                    "Manual download",
+                    "Automatic infection",
+                    "Fast download",
+                    "Safe download"
+                ],
+                "correct": "Automatic infection",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a PUP?",
+                "data": "",
+                "options": [
+                    "Potentially Unwanted Program",
+                    "Personal User Program",
+                    "Public Utility Program",
+                    "Private User Program"
+                ],
+                "correct": "Potentially Unwanted Program",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you update software?",
+                "data": "",
+                "options": [
+                    "For new features",
+                    "To fix vulnerabilities",
+                    "For design",
+                    "For speed"
+                ],
+                "correct": "To fix vulnerabilities",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a rootkit?",
+                "data": "",
+                "options": [
+                    "Root program",
+                    "Hides malware",
+                    "Deletes roots",
+                    "Copies roots"
+                ],
+                "correct": "Hides malware",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is adware?",
+                "data": "",
+                "options": [
+                    "Ad blocker",
+                    "Displays unwanted ads",
+                    "Ad creator",
+                    "Ad server"
+                ],
+                "correct": "Displays unwanted ads",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why avoid unknown download sites?",
+                "data": "",
+                "options": [
+                    "They are slow",
+                    "They may host malware",
+                    "They have ads",
+                    "They are old"
+                ],
+                "correct": "They may host malware",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a zero-day vulnerability?",
+                "data": "",
+                "options": [
+                    "Old bug",
+                    "Unknown exploit",
+                    "Fixed bug",
+                    "Public bug"
+                ],
+                "correct": "Unknown exploit",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is spyware?",
+                "data": "",
+                "options": [
+                    "Spy program",
+                    "Monitors activity",
+                    "Blocks spies",
+                    "Hides spies"
+                ],
+                "correct": "Monitors activity",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why use antivirus?",
+                "data": "",
+                "options": [
+                    "For speed",
+                    "To detect malware",
+                    "For storage",
+                    "For internet"
+                ],
+                "correct": "To detect malware",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a file signature?",
+                "data": "",
+                "options": [
+                    "File name",
+                    "Unique file hash",
+                    "File size",
+                    "File date"
+                ],
+                "correct": "Unique file hash",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "wifi": [
+            {
+                "question": "What is WPA3?",
+                "data": "",
+                "options": [
+                    "Old encryption",
+                    "Latest WiFi security",
+                    "WiFi speed",
+                    "WiFi range"
+                ],
+                "correct": "Latest WiFi security",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why avoid public WiFi?",
+                "data": "",
+                "options": [
+                    "It's slow",
+                    "Data can be intercepted",
+                    "It's crowded",
+                    "It's free"
+                ],
+                "correct": "Data can be intercepted",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a man-in-the-middle attack?",
+                "data": "",
+                "options": [
+                    "Physical attack",
+                    "Intercepting WiFi traffic",
+                    "Denial of service",
+                    "Malware attack"
+                ],
+                "correct": "Intercepting WiFi traffic",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is WEP?",
+                "data": "",
+                "options": [
+                    "Strong encryption",
+                    "Weak encryption",
+                    "No encryption",
+                    "Fast encryption"
+                ],
+                "correct": "Weak encryption",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why use VPN on public WiFi?",
+                "data": "",
+                "options": [
+                    "For speed",
+                    "To encrypt traffic",
+                    "For range",
+                    "For cost"
+                ],
+                "correct": "To encrypt traffic",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is WiFi eavesdropping?",
+                "data": "",
+                "options": [
+                    "Listening to WiFi signals",
+                    "Stealing WiFi password",
+                    "Blocking WiFi",
+                    "Slowing WiFi"
+                ],
+                "correct": "Listening to WiFi signals",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a rogue access point?",
+                "data": "",
+                "options": [
+                    "Fake WiFi network",
+                    "Real WiFi network",
+                    "WiFi router",
+                    "WiFi card"
+                ],
+                "correct": "Fake WiFi network",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why change default router password?",
+                "data": "",
+                "options": [
+                    "For fun",
+                    "To prevent unauthorized access",
+                    "For speed",
+                    "For design"
+                ],
+                "correct": "To prevent unauthorized access",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is WiFi phishing?",
+                "data": "",
+                "options": [
+                    "Fake WiFi networks",
+                    "Real WiFi networks",
+                    "WiFi encryption",
+                    "WiFi speed"
+                ],
+                "correct": "Fake WiFi networks",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is MAC filtering?",
+                "data": "",
+                "options": [
+                    "Blocking devices",
+                    "Allowing specific devices",
+                    "Changing MAC",
+                    "Hiding MAC"
+                ],
+                "correct": "Allowing specific devices",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why avoid open WiFi?",
+                "data": "",
+                "options": [
+                    "It's free",
+                    "No encryption",
+                    "It's fast",
+                    "It's private"
+                ],
+                "correct": "No encryption",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a captive portal?",
+                "data": "",
+                "options": [
+                    "WiFi jail",
+                    "Login page for WiFi",
+                    "WiFi password",
+                    "WiFi signal"
+                ],
+                "correct": "Login page for WiFi",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is WiFi deauthentication?",
+                "data": "",
+                "options": [
+                    "Connecting to WiFi",
+                    "Disconnecting devices",
+                    "Authenticating WiFi",
+                    "Encrypting WiFi"
+                ],
+                "correct": "Disconnecting devices",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why use HTTPS on WiFi?",
+                "data": "",
+                "options": [
+                    "For speed",
+                    "To encrypt data",
+                    "For login",
+                    "For browsing"
+                ],
+                "correct": "To encrypt data",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a WiFi honeypot?",
+                "data": "",
+                "options": [
+                    "Sweet WiFi",
+                    "Fake secure WiFi",
+                    "Real WiFi",
+                    "WiFi trap"
+                ],
+                "correct": "Fake secure WiFi",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "upi": [
+            {
+                "question": "What is UPI?",
+                "data": "",
+                "options": [
+                    "Unified Payments Interface",
+                    "User Personal Information",
+                    "Universal Payment Internet",
+                    "User Payment Identity"
+                ],
+                "correct": "Unified Payments Interface",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is OTP?",
+                "data": "",
+                "options": [
+                    "One Time Password",
+                    "Online Transaction Protocol",
+                    "Open Transfer Protocol",
+                    "One Touch Payment"
+                ],
+                "correct": "One Time Password",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you not share UPI PIN?",
+                "data": "",
+                "options": [
+                    "It's secret",
+                    "It authorizes transactions",
+                    "It's long",
+                    "It's public"
+                ],
+                "correct": "It authorizes transactions",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is UPI fraud?",
+                "data": "",
+                "options": [
+                    "Legitimate payment",
+                    "Unauthorized transactions",
+                    "Fast payment",
+                    "Secure payment"
+                ],
+                "correct": "Unauthorized transactions",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a UPI ID?",
+                "data": "",
+                "options": [
+                    "Payment amount",
+                    "User identifier",
+                    "Transaction ID",
+                    "Bank code"
+                ],
+                "correct": "User identifier",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why verify UPI requests?",
+                "data": "",
+                "options": [
+                    "For speed",
+                    "To prevent fraud",
+                    "For cost",
+                    "For records"
+                ],
+                "correct": "To prevent fraud",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a collect request?",
+                "data": "",
+                "options": [
+                    "Sending money",
+                    "Requesting money",
+                    "Paying bill",
+                    "Checking balance"
+                ],
+                "correct": "Requesting money",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is SIM swapping?",
+                "data": "",
+                "options": [
+                    "Changing SIM",
+                    "Fraudulent SIM transfer",
+                    "Upgrading SIM",
+                    "Blocking SIM"
+                ],
+                "correct": "Fraudulent SIM transfer",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why use official UPI apps?",
+                "data": "",
+                "options": [
+                    "They are free",
+                    "They are secure",
+                    "They are fast",
+                    "They are colorful"
+                ],
+                "correct": "They are secure",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a UPI deep link?",
+                "data": "",
+                "options": [
+                    "Deep payment",
+                    "Payment link",
+                    "Deep app link",
+                    "Deep web link"
+                ],
+                "correct": "Payment link",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why avoid unknown UPI links?",
+                "data": "",
+                "options": [
+                    "They are slow",
+                    "They may be phishing",
+                    "They are long",
+                    "They are short"
+                ],
+                "correct": "They may be phishing",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a UPI transaction ID?",
+                "data": "",
+                "options": [
+                    "Payment code",
+                    "Unique transaction reference",
+                    "User ID",
+                    "Bank ID"
+                ],
+                "correct": "Unique transaction reference",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a UPI merchant?",
+                "data": "",
+                "options": [
+                    "Buyer",
+                    "Seller",
+                    "Bank",
+                    "App"
+                ],
+                "correct": "Seller",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why check transaction history?",
+                "data": "",
+                "options": [
+                    "For fun",
+                    "To detect fraud",
+                    "For speed",
+                    "For cost"
+                ],
+                "correct": "To detect fraud",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a UPI QR code?",
+                "data": "",
+                "options": [
+                    "Payment code",
+                    "Scannable payment method",
+                    "User code",
+                    "Bank code"
+                ],
+                "correct": "Scannable payment method",
+                "explanation": "No explanation provided."
+            }
+        ],
+        "social": [
+            {
+                "question": "What is social engineering?",
+                "data": "",
+                "options": [
+                    "Building networks",
+                    "Manipulating people",
+                    "Social media",
+                    "Engineering software"
+                ],
+                "correct": "Manipulating people",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is phishing?",
+                "data": "",
+                "options": [
+                    "Fishing sport",
+                    "Tricking for info",
+                    "Phishing net",
+                    "Phishing rod"
+                ],
+                "correct": "Tricking for info",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why should you verify friend requests?",
+                "data": "",
+                "options": [
+                    "For popularity",
+                    "To avoid scams",
+                    "For fun",
+                    "For speed"
+                ],
+                "correct": "To avoid scams",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is catfishing?",
+                "data": "",
+                "options": [
+                    "Fishing with cat",
+                    "Fake online persona",
+                    "Cat video",
+                    "Fishing game"
+                ],
+                "correct": "Fake online persona",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a social media scam?",
+                "data": "",
+                "options": [
+                    "Legitimate post",
+                    "Fraudulent scheme",
+                    "Social event",
+                    "Media file"
+                ],
+                "correct": "Fraudulent scheme",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why avoid sharing personal info online?",
+                "data": "",
+                "options": [
+                    "For privacy",
+                    "For security",
+                    "For fun",
+                    "For speed"
+                ],
+                "correct": "For security",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is identity theft?",
+                "data": "",
+                "options": [
+                    "Stealing identity",
+                    "Copying photos",
+                    "Sharing info",
+                    "Losing ID"
+                ],
+                "correct": "Stealing identity",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a fake profile?",
+                "data": "",
+                "options": [
+                    "Real profile",
+                    "Impersonation account",
+                    "User profile",
+                    "Admin profile"
+                ],
+                "correct": "Impersonation account",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why use privacy settings?",
+                "data": "",
+                "options": [
+                    "To hide posts",
+                    "To control visibility",
+                    "To block friends",
+                    "To delete account"
+                ],
+                "correct": "To control visibility",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is cyberbullying?",
+                "data": "",
+                "options": [
+                    "Online harassment",
+                    "Physical bullying",
+                    "School bullying",
+                    "Work bullying"
+                ],
+                "correct": "Online harassment",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a scam link?",
+                "data": "",
+                "options": [
+                    "Legitimate link",
+                    "Malicious link",
+                    "Social link",
+                    "Media link"
+                ],
+                "correct": "Malicious link",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why report suspicious accounts?",
+                "data": "",
+                "options": [
+                    "For fun",
+                    "To protect others",
+                    "For points",
+                    "For speed"
+                ],
+                "correct": "To protect others",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is a giveaway scam?",
+                "data": "",
+                "options": [
+                    "Real giveaway",
+                    "Fake prize offer",
+                    "Social event",
+                    "Media post"
+                ],
+                "correct": "Fake prize offer",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "What is doxxing?",
+                "data": "",
+                "options": [
+                    "Documenting",
+                    "Revealing personal info",
+                    "Sharing docs",
+                    "Hiding info"
+                ],
+                "correct": "Revealing personal info",
+                "explanation": "No explanation provided."
+            },
+            {
+                "question": "Why be cautious with strangers online?",
+                "data": "",
+                "options": [
+                    "They are boring",
+                    "They may be harmful",
+                    "They are slow",
+                    "They are foreign"
+                ],
+                "correct": "They may be harmful",
+                "explanation": "No explanation provided."
+            }
+        ]
+    }
+}

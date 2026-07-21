@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You receive a text message claiming to be from your bank, stating your debit card is temporarily blocked. It includes a link to verify your identity. What should you do?",
+        "options": [
+            "Click the link and quickly enter your details to unblock the card",
+            "Ignore the text and call the official number on the back of your card",
+            "Reply to the text message asking for the representative's name",
+            "Forward the message to your friends to warn them about the block"
+        ],
+        "correct": "Ignore the text and call the official number on the back of your card",
+        "explanation": "Smishing attacks spoof bank alerts. Never click links in unexpected SMS messages; verify directly via official channels."
+    },
+    {
+        "question": "A message arrives from an unknown number saying 'Hey, is this still your number? We need to talk about the project.' How should you handle this?",
+        "options": [
+            "Reply 'Who is this?' to figure out if it is a legitimate contact",
+            "Ignore the message completely, as it is likely a reconnaissance tactic",
+            "Call the number immediately to clear up any misunderstanding",
+            "Save the number to your contacts just in case it is important"
+        ],
+        "correct": "Ignore the message completely, as it is likely a reconnaissance tactic",
+        "explanation": "Replying confirms your number is active, leading to more spam or targeted social engineering. Ignore unknown ambiguous texts."
+    },
+    {
+        "question": "You get an SMS with a one-time passcode (OTP) for an account login, but you are not currently trying to log in anywhere. What does this mean?",
+        "options": [
+            "The service provider is testing their authentication infrastructure",
+            "Someone has your password and is trying to access your account",
+            "Your mobile carrier accidentally duplicated a previous message",
+            "Your phone's operating system is running a routine security check"
+        ],
+        "correct": "Someone has your password and is trying to access your account",
+        "explanation": "An unexpected OTP means an attacker has your credentials but is blocked by MFA. You should immediately change your password for that account."
+    },
+    {
+        "question": "You receive a text: 'Your Amazon package cannot be delivered due to unpaid customs fees. Pay $1.99 here: [link]'. You recently ordered something. What is the risk?",
+        "options": [
+            "The link will install tracking cookies to serve you targeted advertisements",
+            "It is a smishing scam designed to steal your credit card information",
+            "Ignoring it means your legitimate package will be destroyed immediately",
+            "The link will automatically charge the fee to your mobile phone bill"
+        ],
+        "correct": "It is a smishing scam designed to steal your credit card information",
+        "explanation": "Scammers send millions of fake delivery texts, knowing some recipients will be expecting packages. Always check tracking on the official website."
+    },
+    {
+        "question": "Your boss sends you a WhatsApp message from a new number: 'I'm in a meeting, my old phone broke. Need you to buy Apple gift cards for a client.' What is the safest action?",
+        "options": [
+            "Buy the cards immediately, as the boss explicitly stated they are in a meeting",
+            "Ask a security question in the chat that only your real boss would know",
+            "Call your boss on their original number or verify via corporate email",
+            "Transfer money to the new number using a mobile payment application"
+        ],
+        "correct": "Call your boss on their original number or verify via corporate email",
+        "explanation": "This is a common 'CEO fraud' scam moving to SMS/WhatsApp. Out-of-band verification is required before making financial transactions."
+    },
+    {
+        "question": "A message claims you have won a $1000 gift card and provides a link to claim it. The message comes from a shortcode (e.g., 54321). Does the shortcode guarantee authenticity?",
+        "options": [
+            "Yes, shortcodes are strictly regulated and only given to trusted businesses",
+            "No, scammers can lease or spoof shortcodes to send fraudulent messages",
+            "Yes, mobile carriers verify the identity of all shortcode senders daily",
+            "No, shortcodes are only used for government emergency alerts"
+        ],
+        "correct": "No, scammers can lease or spoof shortcodes to send fraudulent messages",
+        "explanation": "While shortcodes require registration, scammers frequently compromise or fraudulently lease them to bypass spam filters."
+    },
+    {
+        "question": "You receive a text from your mobile carrier offering a massive discount on your bill if you log in through the provided link. What is the primary concern?",
+        "options": [
+            "The discount will require extending your current service contract",
+            "The link leads to a credential harvesting site spoofing your carrier",
+            "Accepting the offer will accidentally downgrade your data plan",
+            "The text message will charge premium rates to your account"
+        ],
+        "correct": "The link leads to a credential harvesting site spoofing your carrier",
+        "explanation": "Attackers impersonate carriers to steal logins, which they use to perform SIM swapping attacks and compromise your other accounts."
+    },
+    {
+        "question": "A friend texts you: 'Hey, I accidentally sent my login code to your phone, can you forward it to me?' Moments later, you receive a 6-digit code. What is happening?",
+        "options": [
+            "Your friend simply made a typo when entering their phone number",
+            "Your friend's account is hacked, and the attacker is targeting your account",
+            "The service provider requires a secondary contact for account recovery",
+            "Your mobile network is mixing up SMS routing tables temporarily"
+        ],
+        "correct": "Your friend's account is hacked, and the attacker is targeting your account",
+        "explanation": "The attacker is trying to reset *your* password. They triggered the code to your phone and are using your friend's compromised account to ask for it."
+    },
+    {
+        "question": "What is the most effective way to handle persistent spam text messages from various random numbers?",
+        "options": [
+            "Reply 'STOP' to every message to ensure you are removed from the list",
+            "Use your phone's built-in feature to report the message as junk and block it",
+            "Call your service provider and ask them to change your phone number",
+            "Download a third-party antivirus app to scan the messages for malware"
+        ],
+        "correct": "Use your phone's built-in feature to report the message as junk and block it",
+        "explanation": "Reporting as junk helps carriers identify and block malicious sender networks. Replying 'STOP' to a scammer only confirms your number is active."
+    },
+    {
+        "question": "You get an SMS claiming a fraudulent transaction was detected on your account. It says 'Reply YES to authorize or NO to decline.' Why might replying 'NO' be dangerous?",
+        "options": [
+            "It automatically authorizes the transaction despite your response",
+            "The attacker will call you immediately, using the reply to initiate a voice scam",
+            "It will charge a premium international SMS fee to your monthly bill",
+            "It deletes the fraudulent transaction record from your bank's database"
+        ],
+        "correct": "The attacker will call you immediately, using the reply to initiate a voice scam",
+        "explanation": "Scammers send fake alerts. When you reply, they know you are panicked and immediately call you, pretending to be the bank's fraud department."
+    },
+    {
+        "question": "You receive a message containing only a link and the text 'Is this you in this video?!'. The sender is a contact in your address book. What should you do?",
+        "options": [
+            "Click the link to verify if the video actually contains footage of you",
+            "Reply to the message asking where they found the video link",
+            "Contact your friend via a different app or phone call to warn them",
+            "Forward the message to your local law enforcement agency"
+        ],
+        "correct": "Contact your friend via a different app or phone call to warn them",
+        "explanation": "Your friend's device or account is likely compromised and sending malicious links to all contacts. Do not click the link."
+    },
+    {
+        "question": "An SMS alerts you that your Netflix subscription has expired, providing a bit.ly link to update payment details. Why is this highly suspicious?",
+        "options": [
+            "Netflix does not allow payment updates via mobile devices",
+            "Major corporations do not use generic URL shorteners for account management",
+            "Netflix only sends physical mail regarding subscription expirations",
+            "Subscription expirations are handled directly through the App Store"
+        ],
+        "correct": "Major corporations do not use generic URL shorteners for account management",
+        "explanation": "Legitimate companies use their official domains. Scammers use URL shorteners to hide the malicious destination of the link."
+    },
+    {
+        "question": "You receive a text claiming you owe the IRS unpaid taxes and will be arrested if you don't call the provided number. What is the reality of this situation?",
+        "options": [
+            "The IRS uses text messages for final warnings before issuing arrest warrants",
+            "It is a scare tactic scam; government agencies initiate contact via postal mail",
+            "You must call the number to negotiate a payment plan and avoid jail time",
+            "The message is a legitimate alert from a third-party tax collection agency"
+        ],
+        "correct": "It is a scare tactic scam; government agencies initiate contact via postal mail",
+        "explanation": "The IRS and similar government agencies do not initiate contact regarding debts or threats of arrest via SMS or unsolicited phone calls."
+    },
+    {
+        "question": "What is 'SIM Swapping' and how does it relate to SMS security?",
+        "options": [
+            "Physically stealing your SIM card to make international phone calls",
+            "Tricking a carrier into transferring your number to an attacker's SIM",
+            "Using a dual-SIM phone to bypass mobile network encryption protocols",
+            "Cloning the storage capacity of a SIM card to backup text messages"
+        ],
+        "correct": "Tricking a carrier into transferring your number to an attacker's SIM",
+        "explanation": "Attackers socially engineer carriers to port your number. They then receive all your SMS-based MFA codes, allowing them to breach your accounts."
+    },
+    {
+        "question": "A message alerts you that your two-factor authentication app must be updated via the attached link. What is the risk of clicking?",
+        "options": [
+            "The link will disconnect your current authenticator app from your accounts",
+            "The link likely downloads malware disguised as an authenticator update",
+            "It will automatically reset the time synchronization on your device",
+            "The link will charge a subscription fee for the authenticator service"
+        ],
+        "correct": "The link likely downloads malware disguised as an authenticator update",
+        "explanation": "Apps should only be updated through the official iOS App Store or Google Play Store. Links in texts often lead to banking trojans."
+    },
+    {
+        "question": "Why should you disable link previews in your messaging app's privacy settings?",
+        "options": [
+            "Link previews consume excessive amounts of cellular data",
+            "Generating the preview can trigger malicious code on the target website",
+            "Previews prevent you from copying the link text to your clipboard",
+            "Disabling previews speeds up the overall performance of the phone"
+        ],
+        "correct": "Generating the preview can trigger malicious code on the target website",
+        "explanation": "To show a preview, your phone automatically fetches data from the URL, which can confirm your number is active or exploit zero-day vulnerabilities."
+    },
+    {
+        "question": "You receive a text claiming you missed a jury duty summons and must pay a fine via a provided link. How should you verify this?",
+        "options": [
+            "Click the link to review the official court documents and case number",
+            "Call the local courthouse directly using a number found via search engine",
+            "Reply to the text asking for the judge's name and court location",
+            "Pay the fine immediately to avoid an arrest warrant being issued"
+        ],
+        "correct": "Call the local courthouse directly using a number found via search engine",
+        "explanation": "Courts do not issue fines for missed jury duty via text message. Always verify through official, independently found channels."
+    },
+    {
+        "question": "An SMS from a 10-digit number offers a remote work job paying $500/day. You just need to download an app to apply. What is the likely scam?",
+        "options": [
+            "The app is a legitimate recruitment tool that requires a subscription fee",
+            "The job is real, but they will pay you in unregulated cryptocurrency",
+            "The app is malware designed to steal data or commit financial fraud",
+            "The message is a marketing stunt for a new freelance job board"
+        ],
+        "correct": "The app is malware designed to steal data or commit financial fraud",
+        "explanation": "Unsolicited high-paying job offers requiring app downloads or upfront fees are classic recruitment scams designed to steal money or install malware."
+    },
+    {
+        "question": "You receive a text from your CEO asking you to discreetly wire funds for a secret acquisition. The number is unknown. What is the primary indicator of fraud?",
+        "options": [
+            "The CEO did not use their official corporate email signature in the text",
+            "Urgency, secrecy, and an unusual request from an unverified number",
+            "The request was sent via text instead of a formal calendar invite",
+            "The requested amount of money is lower than a typical acquisition"
+        ],
+        "correct": "Urgency, secrecy, and an unusual request from an unverified number",
+        "explanation": "Scammers manufacture urgency and secrecy to prevent you from verifying the request with colleagues or standard accounting procedures."
+    },
+    {
+        "question": "What is the safest alternative to receiving SMS-based One-Time Passwords (OTPs) for your important accounts?",
+        "options": [
+            "Having the OTPs sent to your primary email address instead",
+            "Receiving the OTPs via an automated voice call to your landline",
+            "Using an Authenticator app (like Google Authenticator or Authy) or hardware key",
+            "Writing down a list of backup codes and carrying them in your wallet"
+        ],
+        "correct": "Using an Authenticator app (like Google Authenticator or Authy) or hardware key",
+        "explanation": "Authenticator apps and hardware keys are not vulnerable to SIM swapping or SMS interception, making them significantly more secure than SMS OTPs."
+    }
+]

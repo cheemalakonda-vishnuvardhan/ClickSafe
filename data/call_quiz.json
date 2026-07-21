@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You receive a phone call from someone claiming to be Microsoft Tech Support. They state your computer is infected with viruses and offer to fix it remotely. What should you do?",
+        "options": [
+            "Allow them remote access to quickly resolve the severe virus infection",
+            "Ask them for their employee ID and verify it on the Microsoft website",
+            "Hang up immediately, as Microsoft does not make unsolicited support calls",
+            "Provide them with your credit card details to purchase the antivirus software"
+        ],
+        "correct": "Hang up immediately, as Microsoft does not make unsolicited support calls",
+        "explanation": "Tech support scams rely on fear. Major tech companies will never cold-call you to fix a computer issue you didn't report."
+    },
+    {
+        "question": "Your caller ID shows a call from your local police department. The officer says there is a warrant for your arrest regarding unpaid taxes. What is the reality?",
+        "options": [
+            "Caller ID can be easily spoofed; police do not collect taxes or threaten arrest over the phone",
+            "You must immediately stay on the line and arrange a wire transfer to clear the warrant",
+            "The call is legitimate, but you should ask to speak directly to the police chief",
+            "Local police departments manage federal tax collection through automated phone systems"
+        ],
+        "correct": "Caller ID can be easily spoofed; police do not collect taxes or threaten arrest over the phone",
+        "explanation": "Scammers spoof caller ID to look like government agencies. The IRS and police do not demand immediate payment over the phone."
+    },
+    {
+        "question": "A friendly caller claims you won a luxury vacation. They just need your credit card number to cover a small 'processing fee' before sending the tickets. What is this?",
+        "options": [
+            "A standard travel agency promotion to attract new customers",
+            "An advance-fee scam designed to steal your credit card information",
+            "A legitimate prize, provided you verify the travel dates first",
+            "A marketing survey disguised as a vacation giveaway campaign"
+        ],
+        "correct": "An advance-fee scam designed to steal your credit card information",
+        "explanation": "If you have to pay money to claim a 'free' prize, it is a scam. Legitimate sweepstakes do not require processing fees."
+    },
+    {
+        "question": "You answer a call from an unknown number. There is a brief silence, then a recorded voice says 'Hello, can you hear me?'. What is the safest action?",
+        "options": [
+            "Say 'Yes' clearly so the caller knows the connection is working",
+            "Hang up without speaking, to avoid your voice being recorded saying 'Yes'",
+            "State your full name to verify they have dialed the correct person",
+            "Press the number 1 on your keypad to connect to a live representative"
+        ],
+        "correct": "Hang up without speaking, to avoid your voice being recorded saying 'Yes'",
+        "explanation": "Scammers record you saying 'Yes' to fraudulently authorize charges or contracts in your name. Never engage with robocalls."
+    },
+    {
+        "question": "Someone calls claiming to be from your bank's fraud department. They ask you to read back the 6-digit code just sent to your phone to 'verify your identity'. What is happening?",
+        "options": [
+            "The bank is authenticating your device before discussing your account",
+            "An attacker is trying to log into your account and needs the MFA code",
+            "The caller is upgrading your mobile banking security features",
+            "Your account has been frozen and the code will unlock it"
+        ],
+        "correct": "An attacker is trying to log into your account and needs the MFA code",
+        "explanation": "The attacker triggered a password reset or login attempt. They are calling you to steal the One-Time Passcode. Banks never ask you to read back a code."
+    },
+    {
+        "question": "You receive a call from your grandson who sounds panicked, saying he is in jail in another country and needs bail money wired immediately. What should you do first?",
+        "options": [
+            "Wire the money immediately to ensure his physical safety in a foreign jail",
+            "Ask the caller for the booking number and the name of the police station",
+            "Hang up and call your grandson's known phone number or contact his parents",
+            "Provide your credit card number over the phone to expedite the bail process"
+        ],
+        "correct": "Hang up and call your grandson's known phone number or contact his parents",
+        "explanation": "This is the classic 'Grandparent Scam.' Attackers use panic and urgency. Always verify the emergency by calling known family contacts."
+    },
+    {
+        "question": "A recruiter calls offering a work-from-home job paying $100/hour. They ask for your Social Security number and bank routing details to 'set up direct deposit'. What is the risk?",
+        "options": [
+            "It is a standard onboarding process for remote freelance contractors",
+            "The recruiter is attempting identity theft and bank fraud",
+            "The job is legitimate, but the pay rate will likely be reduced later",
+            "Providing the information will result in a lower tax bracket status"
+        ],
+        "correct": "The recruiter is attempting identity theft and bank fraud",
+        "explanation": "Legitimate employers never ask for highly sensitive PII or banking details during an initial unsolicited phone interview."
+    },
+    {
+        "question": "You get a voicemail from a 'courier' saying they couldn't deliver a package. They leave a callback number that starts with an unfamiliar area code (e.g., 809). What is the danger?",
+        "options": [
+            "Calling back connects you to a premium-rate number, resulting in massive phone bill charges",
+            "The courier will require you to travel to a distant warehouse to retrieve the package",
+            "The number belongs to a telemarketing firm that will constantly spam your phone",
+            "Calling the number gives the scammer remote access to your smartphone's contacts"
+        ],
+        "correct": "Calling back connects you to a premium-rate number, resulting in massive phone bill charges",
+        "explanation": "The 'One Ring' or premium-rate scam tricks you into calling international numbers that charge exorbitant per-minute fees."
+    },
+    {
+        "question": "A caller identifies themselves as your company's IT helpdesk and asks for your login password to fix a severe server issue. What is the correct response?",
+        "options": [
+            "Provide the password, then change it immediately after they finish fixing the server",
+            "Refuse to provide the password and report the call to your actual IT department",
+            "Give them a fake password to see if they can still access the server",
+            "Ask them to send the request via email before providing the credentials"
+        ],
+        "correct": "Refuse to provide the password and report the call to your actual IT department",
+        "explanation": "This is a social engineering attack known as Vishing. IT professionals never need your password to perform administrative tasks."
+    },
+    {
+        "question": "Why do scammers often demand payment via gift cards (Apple, Target, Google Play) during fraudulent phone calls?",
+        "options": [
+            "Gift cards are exempt from international taxation laws",
+            "Gift card transactions are untraceable and cannot be reversed",
+            "Retailers offer discounts when buying bulk gift cards for corporate use",
+            "Banks mandate the use of gift cards for high-risk foreign transactions"
+        ],
+        "correct": "Gift card transactions are untraceable and cannot be reversed",
+        "explanation": "Once you read the gift card numbers over the phone, the scammer instantly liquidates the funds anonymously. No legitimate entity accepts gift cards as payment."
+    },
+    {
+        "question": "You receive a call from an automated system stating your car warranty is about to expire. You press 1 to speak to an agent. What should you avoid doing?",
+        "options": [
+            "Asking the agent to confirm the make and model of your vehicle",
+            "Providing your Vehicle Identification Number (VIN) and credit card details",
+            "Telling the agent you are not interested and hanging up the phone",
+            "Asking for the name of the company and their physical mailing address"
+        ],
+        "correct": "Providing your Vehicle Identification Number (VIN) and credit card details",
+        "explanation": "Car warranty robocalls are aggressive telemarketing scams. Never provide personal or payment information to unsolicited callers."
+    },
+    {
+        "question": "A caller claims to be from a charity raising money for recent disaster victims. How can you ensure your donation goes to a legitimate cause?",
+        "options": [
+            "Provide your credit card number if the caller sounds professional and sincere",
+            "Ask the caller to send a courier to pick up a physical cash donation",
+            "Hang up, independently research the charity, and donate via their official website",
+            "Request a receipt to be mailed to you before providing your payment details"
+        ],
+        "correct": "Hang up, independently research the charity, and donate via their official website",
+        "explanation": "Charity scams surge after disasters. Donating through an official, verified website ensures your money reaches actual victims, not scammers."
+    },
+    {
+        "question": "You are a finance manager. You receive a call from a voice that sounds exactly like your CEO, ordering an immediate, confidential wire transfer. What is the most likely threat?",
+        "options": [
+            "A poor cellular connection altering the acoustic properties of the CEO's voice",
+            "An AI-generated deepfake voice cloning attack impersonating the executive",
+            "A standard urgent corporate request typical of high-level management",
+            "A competitor attempting to listen in on confidential financial discussions"
+        ],
+        "correct": "An AI-generated deepfake voice cloning attack impersonating the executive",
+        "explanation": "Attackers use AI to clone voices from public videos. Financial transfers must always follow strict, multi-step verification protocols, regardless of who is calling."
+    },
+    {
+        "question": "Your phone rings once and stops. It's an unknown international number. What is the safest course of action?",
+        "options": [
+            "Call the number back quickly to see if it was an important emergency",
+            "Send an SMS to the number asking who called and what they need",
+            "Ignore the call and block the number if you have no international contacts",
+            "Save the number to your address book to identify it if it calls again"
+        ],
+        "correct": "Ignore the call and block the number if you have no international contacts",
+        "explanation": "This is a 'wangiri' (one ring and cut) scam. They want you to call back, which connects you to an expensive premium-rate number."
+    },
+    {
+        "question": "A caller claims to be from the local utility company, threatening to shut off your power in 30 minutes unless you pay via Zelle immediately. What should you do?",
+        "options": [
+            "Make the Zelle payment to avoid losing power, then dispute it later",
+            "Ask the caller to extend the deadline by one hour while you find the funds",
+            "Hang up and call the utility company using the number on your latest bill",
+            "Provide your bank routing number instead of using the Zelle application"
+        ],
+        "correct": "Hang up and call the utility company using the number on your latest bill",
+        "explanation": "Utility companies do not demand immediate payment via peer-to-peer apps like Zelle or threaten instant shut-offs over a single phone call."
+    },
+    {
+        "question": "What is the term used when a scammer alters the phone number displayed on your caller ID to make it look like a trusted organization?",
+        "options": [
+            "Call Forwarding",
+            "Number Porting",
+            "Caller ID Spoofing",
+            "Telephonic Phishing"
+        ],
+        "correct": "Caller ID Spoofing",
+        "explanation": "Spoofing allows attackers to falsify the origin number. You cannot trust caller ID to verify the identity of the person on the other end."
+    },
+    {
+        "question": "A caller states they are from the government and you have been selected for a free grant, but you must pay a 'registration fee' first. What is the reality?",
+        "options": [
+            "Government grants require a nominal processing fee to verify your identity",
+            "It is a scam; legitimate government grants never require upfront fees",
+            "You must negotiate the registration fee down before accepting the grant",
+            "The grant is real, but the caller is a third-party broker taking a commission"
+        ],
+        "correct": "It is a scam; legitimate government grants never require upfront fees",
+        "explanation": "Advance-fee scams target individuals looking for financial aid. The government does not call citizens to award unexpected free money."
+    },
+    {
+        "question": "You keep receiving silent calls from unknown numbers where the caller hangs up immediately after you say 'Hello'. What is the purpose of these calls?",
+        "options": [
+            "Automated dialers mapping active phone numbers and logging times you answer",
+            "A malfunction in the local cellular tower routing system",
+            "Debt collectors legally required to document contact attempts",
+            "Hackers attempting to install spyware via a silent acoustic payload"
+        ],
+        "correct": "Automated dialers mapping active phone numbers and logging times you answer",
+        "explanation": "Robocallers use predictive dialers. Silent calls confirm your number is active and map when a human is likely to answer, leading to more spam."
+    },
+    {
+        "question": "A caller claims your Social Security Number has been 'suspended' due to suspicious activity. They ask you to confirm your SSN to reactivate it. What should you do?",
+        "options": [
+            "Provide only the last four digits of your SSN to be safe",
+            "Hang up, as Social Security Numbers cannot be suspended",
+            "Confirm the full SSN to quickly resolve the issue and avoid penalties",
+            "Ask the caller to verify your home address before providing the SSN"
+        ],
+        "correct": "Hang up, as Social Security Numbers cannot be suspended",
+        "explanation": "This is a common identity theft scam. The SSA does not 'suspend' numbers and will not call demanding you confirm your SSN."
+    },
+    {
+        "question": "Which strategy provides the best defense against increasingly sophisticated Vishing (Voice Phishing) attacks in a corporate environment?",
+        "options": [
+            "Blocking all incoming calls from area codes outside of your local region",
+            "Relying entirely on caller ID verification before discussing sensitive data",
+            "Implementing a zero-trust policy requiring out-of-band verification for unusual requests",
+            "Purchasing advanced voice modulation software to confuse potential attackers"
+        ],
+        "correct": "Implementing a zero-trust policy requiring out-of-band verification for unusual requests",
+        "explanation": "Zero-trust means never trusting a caller's identity based solely on the call itself. Always verify urgent or sensitive requests via a secondary, trusted channel."
+    }
+]

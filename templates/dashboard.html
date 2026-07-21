@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header style="margin-bottom: 3rem; text-align: center;">
+            <h1 style="font-size: 3rem;">CYBER TRAINING DASHBOARD</h1>
+            <p style="color: var(--neon-cyan); font-size: 1.1rem; margin-top: 1rem; max-width: 600px; margin-left: auto; margin-right: auto; text-shadow: 0 0 10px var(--neon-cyan);">Select a module to begin your cyber defense training.</p>
+            <p style="color: #8be9fd; margin-top: 1rem; font-size: 1rem;">Welcome back, {{ session.get('username', 'Trainee') }}.</p>
+        </header>
+
+        <!-- DASHBOARD TOP SECTION (REMOVED) -->
+        
+        <!-- TOP-RIGHT ICON BAR -->
+        <div class="top-icons">
+            <button onclick="openPanel('stats')" title="Statistics">📊</button>
+            <button onclick="openPanel('insights')" title="Performance Insights">🧠</button>
+            <button onclick="openPanel('activity')" title="Recent Activity">📜</button>
+            <button onclick="openPanel('leaderboard')" title="Leaderboard">🏆</button>
+        </div>
+
+        <!-- PANELS -->
+        <div id="stats-panel" class="panel hidden fade-in-panel">
+            <button class="close-btn" onclick="this.parentElement.classList.add('hidden')">X</button>
+            <h2 style="color: #00f2fe; margin-top: 0; margin-bottom: 1rem; font-size: 1.5rem;">Statistics</h2>
+            <p style="margin: 0.5rem 0; display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                <span style="color: #aaa;">Sessions:</span> <strong style="color: #fff;">{{ session_count }}</strong>
+            </p>
+            <p style="margin: 0.5rem 0; display: flex; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                <span style="color: #aaa;">Highest Score:</span> <strong style="color: #50fa7b;">{{ highest_score }}%</strong>
+            </p>
+            <p style="margin: 0.5rem 0; display: flex; justify-content: space-between;">
+                <span style="color: #aaa;">Average Score:</span> <strong style="color: #ffb86c;">{{ avg_score }}%</strong>
+            </p>
+        </div>
+
+        <div id="insights-panel" class="panel hidden fade-in-panel">
+            <button class="close-btn" onclick="this.parentElement.classList.add('hidden')">X</button>
+            <h2 style="color: #00f2fe; margin-top: 0; margin-bottom: 1rem; font-size: 1.5rem;">Performance Insights</h2>
+            <ul style="padding-left: 1.2rem; color: #f8f8f2; margin: 0;">
+            {% for i in insights %}
+                <li style="margin-bottom: 0.5rem;">{{ i }}</li>
+            {% endfor %}
+            </ul>
+        </div>
+
+        <div id="activity-panel" class="panel hidden fade-in-panel">
+            <button class="close-btn" onclick="this.parentElement.classList.add('hidden')">X</button>
+            <h2 style="color: #00f2fe; margin-top: 0; margin-bottom: 1rem; font-size: 1.5rem;">Recent Activity</h2>
+            <ul style="list-style: none; padding: 0; margin: 0;">
+            {% for h in recent_history %}
+                <li style="margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem; color: #fff;">
+                    {{ h.module }} <br><small style="color: #8be9fd;">{{ h.mode }}</small> <span style="float: right; color: {% if h.score >= 80 %}#50fa7b{% elif h.score >= 50 %}#ffb86c{% else %}#ff5555{% endif %}; font-weight: bold;">{{ h.score }}%</span>
+                </li>
+            {% endfor %}
+            </ul>
+        </div>
+
+        <div id="leaderboard-panel" class="panel hidden fade-in-panel">
+            <button class="close-btn" onclick="this.parentElement.classList.add('hidden')">X</button>
+            <h2 style="color: #00f2fe; margin-top: 0; margin-bottom: 1rem; font-size: 1.5rem;">Leaderboard</h2>
+            <ol style="padding-left: 1.5rem; color: #f8f8f2; margin: 0;">
+            {% for u in leaderboard %}
+                <li style="margin-bottom: 0.3rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.3rem;">
+                    <span style="font-weight: bold; color: {% if loop.index == 1 %}#f1fa8c{% elif loop.index == 2 %}#e2e2e2{% elif loop.index == 3 %}#ffb86c{% else %}#fff{% endif %};">{{ u.username }}</span> <span style="float: right; color: #bd93f9;">{{ u.score }}%</span>
+                </li>
+            {% endfor %}
+            </ol>
+        </div>
+
+        <div class="dashboard-grid">
+            {% for module in modules %}
+            <div class="module-card" onclick="window.location.href='{{ url_for('module', name=module.id) }}?type=quiz'">
+                <div class="module-icon">
+                    {% if module.id == 'password' %}🔒
+                    {% elif module.id == 'email' %}📧
+                    {% elif module.id == 'sms' %}📱
+                    {% elif module.id == 'call' %}📞
+                    {% elif module.id == 'website' %}🌐
+                    {% elif module.id == 'link' %}🔗
+                    {% elif module.id == 'download' %}⬇️
+                    {% elif module.id == 'wifi' %}📶
+                    {% elif module.id == 'upi' %}💳
+                    {% elif module.id == 'social' %}👥
+                    {% elif module.id == 'privacy' %}🛡️
+                    {% elif module.id == 'full_cyber_test' %}🎯
+                    {% endif %}
+                </div>
+                <h3>{{ module.name }}</h3>
+                <p>Advanced cyber security training module.</p>
+                <div class="mode-buttons">
+                    <a href="{{ url_for('module', name=module.id) }}?type=quiz" class="btn btn-quiz">📖 Tech Check</a>
+                    <a href="{{ url_for('module', name=module.id) }}?type=game" class="btn btn-game">⚔ Scenario Play</a>
+                </div>
+                {% if module.id == 'full_cyber_test' and full_test_passed %}
+                <button onclick="event.stopPropagation(); window.location.href='/certificate'" style="margin-top: 1rem; width: 100%; background: linear-gradient(45deg, #bd93f9, #ff79c6); border: none; padding: 10px; color: #fff; font-weight: bold; border-radius: 8px; cursor: pointer; box-shadow: 0 0 15px rgba(189,147,249,0.5); transition: 0.3s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                    🎓 Generate Certificate
+                </button>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    
+    <div class="guidebot-icon" onclick="toggleGuideBot()" title="Need help?">
+        🤖
+    </div>
+
+    <div id="guidebot-panel" class="guidebot-panel hidden fade-in-panel">
+        <h2 style="color: #00f2fe; margin-top: 0; display: flex; justify-content: space-between; align-items: center;">
+            <span>🤖 GuideBot</span>
+            <button class="close-btn" style="position: static;" onclick="toggleGuideBot()">X</button>
+        </h2>
+
+        <p><strong>Hi, I’m GuideBot 👋</strong></p>
+        <p>I will help you understand how to use ClickSafe.</p>
+
+        <hr style="border-color: rgba(0,242,254,0.3); margin: 1rem 0;">
+
+        <h3 style="color: #50fa7b; text-shadow: 0 0 5px rgba(80,250,123,0.5); margin-bottom: 0.5rem;">🎮 Modes</h3>
+        <ul style="padding-left: 1.2rem; margin-bottom: 1.5rem; color: #ccc;">
+            <li style="margin-bottom: 0.3rem;"><strong style="color: #fff;">Tech Check:</strong> Technical questions with explanations</li>
+            <li><strong style="color: #fff;">Scenario Play:</strong> Real-life cyber attack simulations</li>
+        </ul>
+
+        <h3 style="color: #bd93f9; text-shadow: 0 0 5px rgba(189,147,249,0.5); margin-bottom: 0.5rem;">📊 Features</h3>
+        <ul style="padding-left: 1.2rem; margin-bottom: 1.5rem; color: #ccc;">
+            <li>Personal performance tracking</li>
+            <li>Leaderboard ranking</li>
+            <li>Real-world cyber scenarios</li>
+            <li>Interactive learning games</li>
+        </ul>
+
+        <h3 style="color: #f1fa8c; text-shadow: 0 0 5px rgba(241,250,140,0.5); margin-bottom: 0.5rem;">🏆 Leaderboard</h3>
+        <p style="margin-bottom: 1.5rem; color: #ccc;">Compete with other users based on highest score.</p>
+
+        <h3 style="color: #ffb86c; text-shadow: 0 0 5px rgba(255,184,108,0.5); margin-bottom: 0.5rem;">📜 Rules</h3>
+        <ul style="padding-left: 1.2rem; margin-bottom: 1.5rem; color: #ccc;">
+            <li>Each game shows 10 random questions</li>
+            <li>Choose carefully – explanations are provided</li>
+            <li>Improve your score over time</li>
+        </ul>
+
+        <h3 style="color: #ff5555; text-shadow: 0 0 5px rgba(255,85,85,0.5); margin-bottom: 0.5rem;">💡 Tips</h3>
+        <ul style="padding-left: 1.2rem; margin-bottom: 1rem; color: #ccc;">
+            <li>Do not trust unknown links</li>
+            <li>Always verify messages</li>
+            <li>Think before you click</li>
+        </ul>
+    </div>
+    
+    <style>
+        .module-icon {
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-align: center;
+            filter: drop-shadow(0 0 10px cyan);
+            animation: floatIcon 3s infinite ease-in-out;
+            transition: 0.3s;
+        }
+
+        .module-card {
+            text-align: center;
+        }
+
+        .module-card:hover .module-icon {
+            transform: scale(1.2);
+        }
+
+        @keyframes floatIcon {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-5px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .top-icons {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .top-icons button {
+            background: rgba(0,255,255,0.1);
+            border: 1px solid cyan;
+            border-radius: 50%;
+            padding: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+            color: white;
+            line-height: 1;
+        }
+
+        .top-icons button:hover {
+            box-shadow: 0 0 15px cyan;
+            transform: scale(1.1);
+        }
+
+        .panel {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            width: 300px;
+            background: rgba(0,0,0,0.9);
+            border: 1px solid cyan;
+            border-radius: 10px;
+            padding: 15px;
+            z-index: 1000;
+            color: white;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: none;
+            border: none;
+            color: #ff5555;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .close-btn:hover {
+            color: #ff0000;
+            transform: scale(1.1);
+        }
+
+        .fade-in-panel {
+            animation: fadeIn 0.3s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            animation: fadeInZoom 0.8s ease-out;
+        }
+        
+        .module-card {
+            animation: slideIn 0.6s ease-out;
+            animation-fill-mode: both;
+        }
+        
+        .module-card:nth-child(1) { animation-delay: 0.1s; }
+        .module-card:nth-child(2) { animation-delay: 0.2s; }
+        .module-card:nth-child(3) { animation-delay: 0.3s; }
+        .module-card:nth-child(4) { animation-delay: 0.4s; }
+        .module-card:nth-child(5) { animation-delay: 0.5s; }
+        .module-card:nth-child(6) { animation-delay: 0.6s; }
+        .module-card:nth-child(7) { animation-delay: 0.7s; }
+        .module-card:nth-child(8) { animation-delay: 0.8s; }
+        .module-card:nth-child(9) { animation-delay: 0.9s; }
+        .module-card:nth-child(10) { animation-delay: 1.0s; }
+        .module-card:nth-child(11) { animation-delay: 1.1s; }
+        
+        @keyframes fadeInZoom {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .guidebot-icon {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            font-size: 28px;
+            background: rgba(0,255,255,0.2);
+            border-radius: 50%;
+            padding: 12px;
+            cursor: pointer;
+            box-shadow: 0 0 15px cyan;
+            transition: 0.3s;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1;
+        }
+
+        .guidebot-icon:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px cyan;
+        }
+
+        .guidebot-panel {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            width: 320px;
+            max-height: 450px;
+            overflow-y: auto;
+            background: rgba(0,0,0,0.95);
+            border: 1px solid cyan;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+            z-index: 1000;
+            color: #f8f8f2;
+            backdrop-filter: blur(5px);
+            scrollbar-width: thin;
+            scrollbar-color: cyan rgba(0,0,0,0.5);
+        }
+
+        .guidebot-panel::-webkit-scrollbar {
+            width: 6px;
+        }
+        .guidebot-panel::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.5);
+            border-radius: 10px;
+        }
+        .guidebot-panel::-webkit-scrollbar-thumb {
+            background: cyan;
+            border-radius: 10px;
+        }
+    </style>
+
+    <script>
+        function openPanel(type) {
+            const panels = ["stats", "insights", "activity", "leaderboard"];
+            panels.forEach(p => {
+                document.getElementById(p + "-panel").classList.add("hidden");
+            });
+            document.getElementById(type + "-panel").classList.remove("hidden");
+        }
+
+        function toggleGuideBot() {
+            document.getElementById("guidebot-panel").classList.toggle("hidden");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+[
+  {
+    "type": "decision",
+    "question": "You get Gmail alert + WhatsApp + call about the same “fraud transaction.”",
+    "data": "All push you to install AnyDesk “for verification.”",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Block",
+    "explanation": "Multi-channel pressure + remote access is coordinated fraud.",
+    "topic": "urgency",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat_simulation",
+    "question": "WhatsApp family group: forwarded message",
+    "data": "“Government scheme: register here” with unknown link.",
+    "chat_steps": [
+      {
+        "from": "Uncle",
+        "message": "Beta click fast, slots closing in 10 minutes.",
+        "options": [
+          "Click fast",
+          "Ignore and reply with official portal link after verifying",
+          "Forward to all groups"
+        ],
+        "correct": "Ignore and reply with official portal link after verifying"
+      }
+    ],
+    "correct": "chat",
+    "explanation": "Urgency in family groups spreads scams; verify on official sites before sharing.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "In one line: what is the safest verification channel when email + SMS disagree?",
+    "data": "Use a known official source.",
+    "accept": [
+      "Call bank using number on card / official app support"
+    ],
+    "correct": "Call bank using number on card / official app support",
+    "explanation": "Out-of-band verification breaks phishing that controls one channel.",
+    "topic": "sender_verification",
+    "difficulty": "medium",
+    "hint": "Mention official app / card hotline"
+  },
+  {
+    "type": "identify_mistake",
+    "question": "Tap coordinated red flags across this short story.",
+    "data": "Email: password reset you didn’t request. SMS: OTP arrives. Call: asks for OTP “to stop reset.”",
+    "mistake_segments": [
+      {
+        "id": "a",
+        "label": "Unrequested reset"
+      },
+      {
+        "id": "b",
+        "label": "Caller asks for OTP"
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ],
+    "explanation": "This is an account takeover chain—never give OTP to callers.",
+    "topic": "urgency",
+    "difficulty": "medium"
+  },
+  {
+    "type": "build",
+    "question": "Type the golden rule for unknown links on WhatsApp.",
+    "data": "Include: verify",
+    "accept": [
+      "Verify on official app before clicking unknown links"
+    ],
+    "correct": "Verify on official app before clicking unknown links",
+    "explanation": "Assume links are hostile until proven otherwise.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Start with: Verify on official app…"
+  },
+  {
+    "type": "drag_drop",
+    "question": "Sort defenses.",
+    "data": "Drag each habit to Strong defense vs Weak defense.",
+    "drag_items": [
+      "Same password everywhere",
+      "Unique passwords + 2FA on email"
+    ],
+    "drop_zones": [
+      {
+        "id": "weak",
+        "label": "Weak defense"
+      },
+      {
+        "id": "strong",
+        "label": "Strong defense"
+      }
+    ],
+    "correct_map": {
+      "0": "weak",
+      "1": "strong"
+    },
+    "explanation": "Credential stuffing defeats reused passwords globally.",
+    "topic": "reuse",
+    "difficulty": "medium"
+  },
+  {
+    "type": "timed_challenge",
+    "question": "Pop-up: “Your device is infected—call Microsoft” while browsing.",
+    "data": "Timer is tight.",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "Tech support cold popups are scams; close the tab.",
+    "topic": "attachments",
+    "difficulty": "hard",
+    "time_limit_sec": 8
+  },
+  {
+    "type": "limited_mcq",
+    "question": "Which combo is most dangerous?",
+    "data": "Think about interception + malware + sensitive actions together.",
+    "options": [
+      "Public WiFi + banking login + sideloaded APK",
+      "Home WiFi + official app + biometric login",
+      "Reading Wikipedia on mobile data",
+      "Downloading updates from Play Store"
+    ],
+    "correct": "Public WiFi + banking login + sideloaded APK",
+    "explanation": "Combining interception risk with malware maximizes account takeover.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "decision",
+    "question": "You get Gmail alert + WhatsApp + call about the same “fraud transaction.”",
+    "data": "All push you to install AnyDesk “for verification.”",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Block",
+    "explanation": "Multi-channel pressure + remote access is coordinated fraud.",
+    "topic": "urgency",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat_simulation",
+    "question": "WhatsApp family group: forwarded message",
+    "data": "“Government scheme: register here” with unknown link.",
+    "chat_steps": [
+      {
+        "from": "Uncle",
+        "message": "Beta click fast, slots closing in 10 minutes.",
+        "options": [
+          "Click fast",
+          "Ignore and reply with official portal link after verifying",
+          "Forward to all groups"
+        ],
+        "correct": "Ignore and reply with official portal link after verifying"
+      }
+    ],
+    "correct": "chat",
+    "explanation": "Urgency in family groups spreads scams; verify on official sites before sharing.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "In one line: what is the safest verification channel when email + SMS disagree?",
+    "data": "Use a known official source.",
+    "accept": [
+      "Call bank using number on card / official app support"
+    ],
+    "correct": "Call bank using number on card / official app support",
+    "explanation": "Out-of-band verification breaks phishing that controls one channel.",
+    "topic": "sender_verification",
+    "difficulty": "medium",
+    "hint": "Mention official app / card hotline"
+  },
+  {
+    "type": "identify_mistake",
+    "question": "Tap coordinated red flags across this short story.",
+    "data": "Email: password reset you didn’t request. SMS: OTP arrives. Call: asks for OTP “to stop reset.”",
+    "mistake_segments": [
+      {
+        "id": "a",
+        "label": "Unrequested reset"
+      },
+      {
+        "id": "b",
+        "label": "Caller asks for OTP"
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ],
+    "explanation": "This is an account takeover chain—never give OTP to callers.",
+    "topic": "urgency",
+    "difficulty": "medium"
+  },
+  {
+    "type": "build",
+    "question": "Type the golden rule for unknown links on WhatsApp.",
+    "data": "Include: verify",
+    "accept": [
+      "Verify on official app before clicking unknown links"
+    ],
+    "correct": "Verify on official app before clicking unknown links",
+    "explanation": "Assume links are hostile until proven otherwise.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Start with: Verify on official app…"
+  },
+  {
+    "type": "drag_drop",
+    "question": "Sort defenses.",
+    "data": "Drag each habit to Strong defense vs Weak defense.",
+    "drag_items": [
+      "Same password everywhere",
+      "Unique passwords + 2FA on email"
+    ],
+    "drop_zones": [
+      {
+        "id": "weak",
+        "label": "Weak defense"
+      },
+      {
+        "id": "strong",
+        "label": "Strong defense"
+      }
+    ],
+    "correct_map": {
+      "0": "weak",
+      "1": "strong"
+    },
+    "explanation": "Credential stuffing defeats reused passwords globally.",
+    "topic": "reuse",
+    "difficulty": "medium"
+  },
+  {
+    "type": "timed_challenge",
+    "question": "Pop-up: “Your device is infected—call Microsoft” while browsing.",
+    "data": "Timer is tight.",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "Tech support cold popups are scams; close the tab.",
+    "topic": "attachments",
+    "difficulty": "hard",
+    "time_limit_sec": 8
+  },
+  {
+    "type": "limited_mcq",
+    "question": "Which combo is most dangerous?",
+    "data": "Think about interception + malware + sensitive actions together.",
+    "options": [
+      "Public WiFi + banking login + sideloaded APK",
+      "Home WiFi + official app + biometric login",
+      "Reading Wikipedia on mobile data",
+      "Downloading updates from Play Store"
+    ],
+    "correct": "Public WiFi + banking login + sideloaded APK",
+    "explanation": "Combining interception risk with malware maximizes account takeover.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "decision",
+    "question": "You get Gmail alert + WhatsApp + call about the same “fraud transaction.”",
+    "data": "All push you to install AnyDesk “for verification.”",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Block",
+    "explanation": "Multi-channel pressure + remote access is coordinated fraud.",
+    "topic": "urgency",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat_simulation",
+    "question": "WhatsApp family group: forwarded message",
+    "data": "“Government scheme: register here” with unknown link.",
+    "chat_steps": [
+      {
+        "from": "Uncle",
+        "message": "Beta click fast, slots closing in 10 minutes.",
+        "options": [
+          "Click fast",
+          "Ignore and reply with official portal link after verifying",
+          "Forward to all groups"
+        ],
+        "correct": "Ignore and reply with official portal link after verifying"
+      }
+    ],
+    "correct": "chat",
+    "explanation": "Urgency in family groups spreads scams; verify on official sites before sharing.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "In one line: what is the safest verification channel when email + SMS disagree?",
+    "data": "Use a known official source.",
+    "accept": [
+      "Call bank using number on card / official app support"
+    ],
+    "correct": "Call bank using number on card / official app support",
+    "explanation": "Out-of-band verification breaks phishing that controls one channel.",
+    "topic": "sender_verification",
+    "difficulty": "medium",
+    "hint": "Mention official app / card hotline"
+  },
+  {
+    "type": "identify_mistake",
+    "question": "Tap coordinated red flags across this short story.",
+    "data": "Email: password reset you didn’t request. SMS: OTP arrives. Call: asks for OTP “to stop reset.”",
+    "mistake_segments": [
+      {
+        "id": "a",
+        "label": "Unrequested reset"
+      },
+      {
+        "id": "b",
+        "label": "Caller asks for OTP"
+      }
+    ],
+    "correct": [
+      "a",
+      "b"
+    ],
+    "explanation": "This is an account takeover chain—never give OTP to callers.",
+    "topic": "urgency",
+    "difficulty": "medium"
+  }
+]

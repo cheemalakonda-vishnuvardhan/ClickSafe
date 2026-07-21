@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You post a photo of your new driver's license on social media to celebrate passing your test. What is the primary security risk?",
+        "options": [
+            "The post will likely be flagged and removed for violating community guidelines",
+            "Attackers can use the visible personal information (name, address, birthdate) for identity theft",
+            "Your insurance company will automatically increase your premium rates",
+            "The photo will consume excessive storage space on the platform's servers"
+        ],
+        "correct": "Attackers can use the visible personal information (name, address, birthdate) for identity theft",
+        "explanation": "Government IDs contain highly sensitive Personally Identifiable Information (PII). Posting them publicly gives scammers everything they need to impersonate you."
+    },
+    {
+        "question": "A quiz app on Facebook asks 'What was the name of your first pet?' to determine your 'Spirit Animal'. Why should you avoid participating?",
+        "options": [
+            "The app will automatically send spam messages to all your friends",
+            "The question is a common security question used for password recovery",
+            "The results of the quiz are always inaccurate and misleading",
+            "Participating will cost you a hidden subscription fee"
+        ],
+        "correct": "The question is a common security question used for password recovery",
+        "explanation": "Social media quizzes are frequently designed by attackers to harvest answers to common security questions, allowing them to reset your passwords."
+    },
+    {
+        "question": "You receive a direct message from a friend saying 'I'm stuck in London and lost my wallet! Please wire me $500 immediately!' The account is definitely your friend's profile. What should you do?",
+        "options": [
+            "Wire the money immediately to help your friend in an emergency",
+            "Reply to the message asking for their current exact GPS coordinates",
+            "Call your friend on their phone number to verify the story verbally",
+            "Report the profile to the social media platform for harassment"
+        ],
+        "correct": "Call your friend on their phone number to verify the story verbally",
+        "explanation": "The friend's account has likely been hacked. Scammers use compromised accounts to exploit trust. Always verify urgent requests out-of-band."
+    },
+    {
+        "question": "You are going on a two-week vacation and want to post daily photos to Instagram while you are away. What is the safest approach regarding your home security?",
+        "options": [
+            "Post the photos publicly but do not tag the specific location",
+            "Share the photos only in a private group with trusted friends, or wait until you return home to post",
+            "Tag the local police department in your posts to deter potential burglars",
+            "Leave your location services turned off while uploading the photos"
+        ],
+        "correct": "Share the photos only in a private group with trusted friends, or wait until you return home to post",
+        "explanation": "Posting vacation photos in real-time advertises that your home is empty, making it a target for burglars."
+    },
+    {
+        "question": "A recruiter reaches out to you on LinkedIn offering a high-paying remote job, but asks you to complete an 'identity verification' by sending a copy of your passport before an interview. What is this?",
+        "options": [
+            "A standard onboarding procedure for international remote companies",
+            "An identity theft scam designed to collect highly sensitive documents",
+            "A test of your ability to follow complex instructions quickly",
+            "A requirement enforced by LinkedIn for premium job listings"
+        ],
+        "correct": "An identity theft scam designed to collect highly sensitive documents",
+        "explanation": "Legitimate employers will not ask for highly sensitive documents like passports before an interview or an official job offer."
+    },
+    {
+        "question": "Why is it dangerous to accept friend or connection requests from people you do not know in real life?",
+        "options": [
+            "The platform will charge you a fee for exceeding your connection limit",
+            "They could be fake profiles gathering your personal data or setting up a phishing attack",
+            "Your profile will be automatically downgraded in the search algorithm",
+            "They will immediately gain administrative access to your account settings"
+        ],
+        "correct": "They could be fake profiles gathering your personal data or setting up a phishing attack",
+        "explanation": "Scammers create fake profiles to bypass privacy settings. Once connected, they can harvest your data, map your network, and launch targeted attacks."
+    },
+    {
+        "question": "You notice an account on Twitter/X that uses your company's logo and is tweeting controversial statements, but the handle is slightly misspelled (@YourC0mpany). What is this called?",
+        "options": [
+            "A marketing stunt to increase brand engagement and visibility",
+            "Brand impersonation designed to damage reputation or scam customers",
+            "A legitimate parody account protected by free speech laws",
+            "An automated bot malfunctioning due to an API error"
+        ],
+        "correct": "Brand impersonation designed to damage reputation or scam customers",
+        "explanation": "Attackers impersonate brands to spread misinformation, damage reputation, or trick customers into revealing credentials or sending money."
+    },
+    {
+        "question": "What is the primary risk of using 'Login with Facebook' or 'Login with Google' on third-party websites?",
+        "options": [
+            "You might inadvertently grant the third-party site extensive access to your social media data",
+            "Your social media password will be permanently changed to match the new site",
+            "The third-party site will automatically post advertisements on your timeline",
+            "Your social media account will be temporarily locked for security verification"
+        ],
+        "correct": "You might inadvertently grant the third-party site extensive access to your social media data",
+        "explanation": "While convenient, OAuth logins often request broad permissions (like access to your contacts or the ability to post). Always review what permissions you are granting."
+    },
+    {
+        "question": "You see an ad on Instagram for a pair of sunglasses heavily endorsed by a celebrity. The website is newly created and only accepts wire transfers. What is the likely scenario?",
+        "options": [
+            "The celebrity is offering a limited-time exclusive discount",
+            "The ad is a scam using stolen celebrity images to build false trust",
+            "The company is a startup testing a new payment processing method",
+            "The website is experiencing temporary issues with credit card payments"
+        ],
+        "correct": "The ad is a scam using stolen celebrity images to build false trust",
+        "explanation": "Scammers frequently use images of celebrities without permission to create fake endorsements and lure victims into fraudulent purchases."
+    },
+    {
+        "question": "You are tagged in a photo on Facebook by someone you don't know. The photo is a blurry image of a product, and the caption contains a suspicious link. What should you do?",
+        "options": [
+            "Click the link to see what the product is and why you were tagged",
+            "Comment on the photo asking the person to remove your tag",
+            "Do not click the link; untag yourself and report the post as spam",
+            "Share the photo on your timeline to warn your friends about it"
+        ],
+        "correct": "Do not click the link; untag yourself and report the post as spam",
+        "explanation": "Mass-tagging is a tactic used by scammers to spread malicious links. Clicking it could lead to malware or a phishing site."
+    },
+    {
+        "question": "What is 'Catfishing' in the context of social media?",
+        "options": [
+            "A technique used to optimize a profile for search engine visibility",
+            "Creating a fake identity online to deceive someone into a relationship or scam",
+            "An automated script that rapidly likes and comments on posts",
+            "The process of recovering a hacked social media account"
+        ],
+        "correct": "Creating a fake identity online to deceive someone into a relationship or scam",
+        "explanation": "Catfishers use stolen photos and fake personas to build emotional trust with victims, usually culminating in a request for money."
+    },
+    {
+        "question": "You tweet a complaint about a delayed flight to an airline. Five minutes later, an account named '@Airline_Support_Team' replies asking you to DM them your booking reference and credit card number. What should you check first?",
+        "options": [
+            "Verify if the replying account has a verified badge and is the official brand account",
+            "Check if the account has more than 1,000 followers before sending the details",
+            "Send the booking reference immediately, but withhold the credit card number",
+            "Ask the account to confirm your flight destination before providing information"
+        ],
+        "correct": "Verify if the replying account has a verified badge and is the official brand account",
+        "explanation": "Scammers actively monitor brand mentions and quickly create fake support accounts to intercept complaints and steal customer data."
+    },
+    {
+        "question": "Why is it important to regularly review your privacy settings on social media platforms?",
+        "options": [
+            "To ensure your profile picture is updated to the correct dimensions",
+            "Platforms frequently change default settings, potentially exposing your data publicly",
+            "To prevent the platform from deleting your account due to inactivity",
+            "To increase the number of targeted advertisements you receive"
+        ],
+        "correct": "Platforms frequently change default settings, potentially exposing your data publicly",
+        "explanation": "Social networks frequently update their privacy policies and sometimes reset defaults to 'public'. Regular reviews ensure you control who sees your data."
+    },
+    {
+        "question": "You receive a message from a platform administrator: 'Your account will be suspended in 24 hours for copyright violation. Click here to appeal.' What is the most likely truth?",
+        "options": [
+            "You accidentally shared copyrighted material and must appeal quickly",
+            "It is a phishing message attempting to steal your login credentials",
+            "The platform is performing a routine audit of all user accounts",
+            "Your account has already been permanently deleted from the server"
+        ],
+        "correct": "It is a phishing message attempting to steal your login credentials",
+        "explanation": "Official platform communications are rarely sent via direct messages threatening immediate suspension. This is a tactic to induce panic and steal passwords."
+    },
+    {
+        "question": "What is the danger of leaving location services (geotagging) enabled when posting photos from your home?",
+        "options": [
+            "It consumes excessive data allowance on your mobile plan",
+            "It publicly broadcasts your exact home address to anyone viewing the photo",
+            "It degrades the image quality during the upload process",
+            "It allows the platform to automatically categorize your photos incorrectly"
+        ],
+        "correct": "It publicly broadcasts your exact home address to anyone viewing the photo",
+        "explanation": "Geotags embed exact GPS coordinates in the metadata of the photo or attach a location to the post, revealing your physical address to strangers."
+    },
+    {
+        "question": "You are organizing a public protest and creating a Facebook event. What is a critical security consideration regarding the guest list?",
+        "options": [
+            "Ensure the event is fully public so it reaches the maximum number of people",
+            "Making the guest list public exposes attendees to potential surveillance or harassment",
+            "Require all attendees to post their phone numbers on the event wall",
+            "Charge a small admission fee to filter out automated bot accounts"
+        ],
+        "correct": "Making the guest list public exposes attendees to potential surveillance or harassment",
+        "explanation": "For sensitive events, public guest lists can be harvested by adversaries, leading to doxxing, harassment, or targeted surveillance of attendees."
+    },
+    {
+        "question": "A viral post claims that if you copy and paste a specific legal paragraph onto your timeline, the platform cannot use your photos. Is this effective?",
+        "options": [
+            "Yes, it serves as a legally binding opt-out of the Terms of Service",
+            "No, it is a hoax. You are bound by the platform's Terms of Service, not a status update",
+            "Yes, but only if you tag the CEO of the platform in the post",
+            "No, it only protects photos uploaded after the paragraph is posted"
+        ],
+        "correct": "No, it is a hoax. You are bound by the platform's Terms of Service, not a status update",
+        "explanation": "This is a long-running hoax. Your rights and the platform's rights are governed entirely by the Terms of Service you agreed to when creating the account."
+    },
+    {
+        "question": "Why should you be suspicious of social media messages containing only a link and a vague phrase like 'OMG is this you?'",
+        "options": [
+            "The sender is testing a new marketing campaign tool",
+            "It is a common malware distribution tactic used by compromised accounts",
+            "The platform is filtering the rest of the message content for profanity",
+            "The sender's keyboard is malfunctioning and cannot type full sentences"
+        ],
+        "correct": "It is a common malware distribution tactic used by compromised accounts",
+        "explanation": "Attackers use compromised accounts to send curiosity-inducing links. Clicking them usually leads to a fake login page or malware download."
+    },
+    {
+        "question": "You want to complain about your boss on a public Twitter account. You don't use your real name, but you mention your city and specific workplace incidents. What is the risk?",
+        "options": [
+            "Twitter will automatically notify your employer of the complaint",
+            "Colleagues or attackers can use 'OSINT' to connect the anonymous profile to your real identity",
+            "The tweets will be automatically deleted for violating corporate policy",
+            "Your account will be suspended for impersonating an anonymous user"
+        ],
+        "correct": "Colleagues or attackers can use 'OSINT' to connect the anonymous profile to your real identity",
+        "explanation": "Open Source Intelligence (OSINT) involves piecing together small clues (location, specific events, writing style) to easily de-anonymize online accounts."
+    },
+    {
+        "question": "What is the best practice for managing third-party applications connected to your social media accounts?",
+        "options": [
+            "Grant them all requested permissions to ensure maximum functionality",
+            "Regularly audit connected apps and revoke access for those you no longer use",
+            "Only connect applications that require a monthly subscription fee",
+            "Never connect any third-party applications under any circumstances"
+        ],
+        "correct": "Regularly audit connected apps and revoke access for those you no longer use",
+        "explanation": "Connected apps maintain access to your data even if you stop using them. If an old app is breached, the attackers gain access to your social media account."
+    }
+]

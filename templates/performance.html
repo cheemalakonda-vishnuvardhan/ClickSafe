@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance - {{ module }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header style="margin-bottom: 3rem; text-align: center;">
+            <h1>PERFORMANCE INSIGHTS</h1>
+            <p style="color: var(--neon-cyan); text-shadow: 0 0 10px var(--neon-cyan);">Module: {{ module }}</p>
+        </header>
+
+        <div class="card">
+            <h3>Quiz Score: {{ quiz_score }}</h3>
+            <p>Quiz Completed: {{ 'Yes' if quiz_done else 'No' }}</p>
+            <p>Game Completed: {{ 'Yes' if game_done else 'No' }}</p>
+        </div>
+
+        <div style="margin-top: 2rem;">
+            <a href="{{ url_for('dashboard') }}" class="btn">Return to Dashboard</a>
+        </div>
+    </div>
+</body>
+</html>

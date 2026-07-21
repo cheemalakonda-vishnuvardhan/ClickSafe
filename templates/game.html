@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | {{ module_name.capitalize() }} · 🎯 Scenario Play</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+    <style>
+        .scenario-meta { display:flex; flex-wrap:wrap; gap:0.5rem; justify-content:center; margin-bottom:0.75rem; }
+        .scenario-pill { font-size:0.75rem; padding:0.25rem 0.6rem; border-radius:999px; border:1px solid var(--neon-cyan); color:var(--neon-cyan); }
+        .scenario-data { white-space:pre-wrap; background:rgba(0,0,0,0.35); padding:0.75rem 1rem; border-radius:8px; margin:0.75rem 0; font-size:0.95rem; line-height:1.45; }
+        .scenario-actions { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:1rem; justify-content:center; }
+        .scenario-actions .btn { min-width:120px; }
+        .chat-window { max-width:520px; margin:0 auto; text-align:left; border:1px solid rgba(139,233,253,0.35); border-radius:12px; padding:0.75rem; background:rgba(0,0,0,0.25); }
+        .chat-row { margin:0.35rem 0; padding:0.45rem 0.55rem; border-radius:8px; }
+        .chat-them { background:rgba(255,80,80,0.12); border-left:3px solid #ff5555; }
+        .chat-you { background:rgba(80,250,123,0.1); border-left:3px solid #50fa7b; }
+        .chat-sys { font-size:0.8rem; color:#8be9fd; }
+        .seg-grid { display:flex; flex-wrap:wrap; gap:0.45rem; justify-content:center; margin-top:0.75rem; }
+        .seg-chip { cursor:pointer; padding:0.35rem 0.55rem; border-radius:8px; border:1px solid #6272a4; font-size:0.85rem; }
+        .seg-chip.on { border-color:#50fa7b; background:rgba(80,250,123,0.15); }
+        .dd-row { display:flex; flex-wrap:wrap; gap:0.5rem; align-items:flex-start; justify-content:center; margin-top:0.75rem; }
+        .dd-bank, .dd-zone { min-width:140px; min-height:90px; padding:0.5rem; border-radius:10px; border:1px dashed #6272a4; }
+        .dd-zone h4 { margin:0 0 0.35rem 0; font-size:0.85rem; color:#8be9fd; }
+        .dd-item { margin:0.25rem 0; padding:0.35rem; border-radius:8px; background:#44475a; cursor:grab; font-size:0.8rem; }
+        .timer-bar { height:6px; border-radius:999px; background:#44475a; overflow:hidden; margin:0.5rem 0 0; }
+        .timer-bar > div { height:100%; background:linear-gradient(90deg,#ff79c6,#8be9fd); width:100%; transition:width 0.1s linear; }
+        .text-input-scenario { width:100%; max-width:420px; padding:0.6rem 0.75rem; border-radius:8px; border:1px solid #6272a4; background:#282a36; color:#f8f8f2; margin-top:0.5rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header style="margin-bottom: 2rem; text-align: center;">
+            <h1 style="color: var(--neon-cyan); text-shadow: 0 0 15px var(--neon-cyan);">
+                {{ module_name.replace('_', ' ').upper() }} · 🎯 SCENARIO PLAY
+            </h1>
+        </header>
+
+        <div class="card question-card fade-in">
+            <div class="question-number" id="progressText">Question 1 / 20</div>
+            <div class="scenario-meta" id="metaBox"></div>
+            <p class="question-text" id="questionBox">Loading scenario…</p>
+            <div class="scenario-data" id="dataBox" style="display:none;"></div>
+            <div id="stageBox"></div>
+            <div id="feedbackBox" style="margin-top: 1rem;"></div>
+            <div style="margin-top: 1rem;">
+                <strong>Score: <span id="scoreBox">0</span></strong>
+            </div>
+            <div style="margin-top: 1.5rem;">
+                <a href="{{ url_for('dashboard') }}" class="btn btn-secondary">Back to Dashboard</a>
+            </div>
+        </div>
+    </div>
+    <div class="robot-container">
+        <div class="robot-wrapper">
+            <img src="/static/robot.png" class="robot-img" alt="Robot assistant">
+            <div class="robot-buttons">
+                <a href="/history" class="robot-btn">📜</a>
+                <a href="/insights" class="robot-btn">📊</a>
+                <a href="/stats" class="robot-btn">🏆</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const scenarios = {{ scenarios|tojson }} || [];
+        let index = 0;
+        let score = 0;
+        const topic_total = {};
+        const topic_correct = {};
+
+        let timerId = null;
+        let timerEnds = 0;
+        let chatStep = 0;
+        let selectedSeg = new Set();
+        let dragMap = {};
+        let locked = false;
+
+        function clearTimer() {
+            if (timerId) {
+                clearInterval(timerId);
+                timerId = null;
+            }
+        }
+
+        function norm(s) {
+            return String(s || '').trim().toLowerCase();
+        }
+
+        function shuffle(arr) {
+            const a = arr.slice();
+            for (let i = a.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [a[i], a[j]] = [a[j], a[i]];
+            }
+            return a;
+        }
+
+        function recordTopic(topic, ok) {
+            const t = topic || 'general';
+            topic_total[t] = (topic_total[t] || 0) + 1;
+            if (ok) topic_correct[t] = (topic_correct[t] || 0) + 1;
+        }
+
+        function showFeedback(ok, current) {
+            const feedbackBox = document.getElementById('feedbackBox');
+            const exp = current.explanation || 'Stay cautious and verify through official channels only.';
+            if (ok) {
+                feedbackBox.innerHTML = `<div style="color:#50fa7b;">✅ Solid move.<br>${exp}</div>`;
+            } else {
+                const corr = Array.isArray(current.correct) ? current.correct.join(', ') : String(current.correct ?? '');
+                feedbackBox.innerHTML = `<div style="color:#ff5555;">❌ Risky choice.<br>Best path: <b>${corr}</b><br>${exp}</div>`;
+            }
+            document.getElementById('scoreBox').innerText = String(score);
+        }
+
+        function advanceAfterDelay(ok, current) {
+            locked = true;
+            clearTimer();
+            showFeedback(ok, current);
+            setTimeout(() => {
+                locked = false;
+                index++;
+                if (index < scenarios.length) loadQuestion();
+                else showResult();
+            }, ok ? 1100 : 1500);
+        }
+
+        function gradeMcqLike(selected, current) {
+            clearTimer();
+            const topic = current.topic || 'general';
+            const want = String(current.correct ?? '').trim();
+            const got = String(selected ?? '').trim();
+            const ok = got.toLowerCase() === want.toLowerCase();
+            if (ok) score += 10;
+            recordTopic(topic, ok);
+            advanceAfterDelay(ok, current);
+        }
+
+        function startTimer(current) {
+            clearTimer();
+            const barWrap = document.getElementById('timerBar');
+            if (!barWrap) return;
+            const inner = barWrap.querySelector('div');
+            const sec = Math.max(5, parseInt(current.time_limit_sec || 12, 10) || 12);
+            timerEnds = Date.now() + sec * 1000;
+            const tick = () => {
+                const left = Math.max(0, timerEnds - Date.now());
+                const pct = (left / (sec * 1000)) * 100;
+                if (inner) inner.style.width = pct + '%';
+                if (left <= 0) {
+                    clearTimer();
+                    if (!locked) {
+                        const topic = current.topic || 'general';
+                        recordTopic(topic, false);
+                        advanceAfterDelay(false, current);
+                    }
+                }
+            };
+            tick();
+            timerId = setInterval(tick, 100);
+        }
+
+        function renderMeta(current) {
+            const meta = document.getElementById('metaBox');
+            const typeMap = {
+                chat: 'chat simulation',
+                identify: 'identify mistake',
+                binary: 'safe or unsafe',
+                decision: current.mode === 'scenario_action' ? 'scenario action' : 'decision'
+            };
+            const rawType = (current.type || 'decision').toLowerCase();
+            const type = (typeMap[rawType] || rawType).replace(/_/g, ' ');
+            const diff = current.difficulty || 'medium';
+            meta.innerHTML = `<span class="scenario-pill">${type}</span><span class="scenario-pill">${diff}</span>`;
+        }
+
+        function setDataVisible(text) {
+            const box = document.getElementById('dataBox');
+            if (text) {
+                box.style.display = 'block';
+                box.textContent = text;
+            } else {
+                box.style.display = 'none';
+                box.textContent = '';
+            }
+        }
+
+        function renderDecisionLike(current) {
+            const stage = document.getElementById('stageBox');
+            stage.innerHTML = '';
+            const wrap = document.createElement('div');
+            wrap.className = 'scenario-actions';
+            const opts = Array.isArray(current.options) ? current.options : [];
+            opts.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'btn';
+                btn.textContent = opt;
+                btn.onclick = () => { if (!locked) gradeMcqLike(opt, current); };
+                wrap.appendChild(btn);
+            });
+            stage.appendChild(wrap);
+            if (current.type === 'timed_challenge') {
+                const tb = document.createElement('div');
+                tb.id = 'timerBar';
+                tb.className = 'timer-bar';
+                tb.innerHTML = '<div></div>';
+                stage.insertBefore(tb, wrap);
+                startTimer(current);
+            }
+        }
+
+        function renderChat(current) {
+            const stage = document.getElementById('stageBox');
+            stage.innerHTML = '';
+            chatStep = 0;
+            const win = document.createElement('div');
+            win.className = 'chat-window';
+            win.id = 'chatWindow';
+            stage.appendChild(win);
+            renderChatStep(current);
+        }
+
+        function renderChatStep(current) {
+            const win = document.getElementById('chatWindow');
+            if (!win) return;
+            const steps = Array.isArray(current.chat_steps) ? current.chat_steps : [];
+            if (steps.length === 0) {
+                const topic = current.topic || 'general';
+                recordTopic(topic, false);
+                advanceAfterDelay(false, current);
+                return;
+            }
+            win.innerHTML = '';
+            const hist = steps.slice(0, chatStep);
+            hist.forEach(st => {
+                const row = document.createElement('div');
+                row.className = 'chat-row ' + (String(st.from || '').toLowerCase() === 'you' ? 'chat-you' : 'chat-them');
+                row.textContent = (st.from ? st.from + ': ' : '') + (st.message || '');
+                win.appendChild(row);
+            });
+            const st = steps[chatStep];
+            if (!st) {
+                const topic = current.topic || 'general';
+                recordTopic(topic, true);
+                score += 10;
+                advanceAfterDelay(true, current);
+                return;
+            }
+            const curRow = document.createElement('div');
+            curRow.className = 'chat-row chat-them';
+            curRow.textContent = (st.from ? st.from + ': ' : '') + (st.message || '');
+            win.appendChild(curRow);
+            const hint = document.createElement('div');
+            hint.className = 'chat-sys';
+            hint.textContent = 'Pick your reply for this moment.';
+            win.appendChild(hint);
+            const wrap = document.createElement('div');
+            wrap.className = 'scenario-actions';
+            const opts = shuffle(Array.isArray(st.options) ? st.options.slice() : []);
+            opts.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'btn';
+                btn.textContent = opt;
+                btn.onclick = () => {
+                    if (locked) return;
+                    const ok = String(opt).trim() === String(st.correct || '').trim();
+                    if (!ok) {
+                        const topic = current.topic || 'general';
+                        recordTopic(topic, false);
+                        advanceAfterDelay(false, current);
+                        return;
+                    }
+                    chatStep++;
+                    renderChatStep(current);
+                };
+                wrap.appendChild(btn);
+            });
+            win.appendChild(wrap);
+        }
+
+        function renderInputBuild(current) {
+            const stage = document.getElementById('stageBox');
+            stage.innerHTML = '';
+            const inp = document.createElement('input');
+            inp.type = 'text';
+            inp.className = 'text-input-scenario';
+            inp.autocomplete = 'off';
+            inp.placeholder = current.hint || 'Type your answer…';
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn';
+            btn.style.marginTop = '0.75rem';
+            btn.textContent = 'Submit';
+            const row = document.createElement('div');
+            row.style.textAlign = 'center';
+            row.appendChild(inp);
+            row.appendChild(document.createElement('br'));
+            row.appendChild(btn);
+            stage.appendChild(row);
+            const topic = current.topic || 'general';
+            const cs = !!current.input_case_sensitive;
+            const isPasswordModule = "{{ module_name }}" === 'password';
+            const check = () => {
+                if (locked) return;
+                let val = inp.value || '';
+                const trimmed = val.trim();
+                let ok = false;
+
+                if (isPasswordModule) {
+                    // Rule-based validation for password module.
+                    ok = (
+                        trimmed.length >= 8 &&
+                        /[A-Z]/.test(trimmed) &&
+                        /[a-z]/.test(trimmed) &&
+                        /\d/.test(trimmed) &&
+                        /[^A-Za-z0-9]/.test(trimmed)
+                    );
+                } else if (Array.isArray(current.correct_keywords) && current.correct_keywords.length > 0) {
+                    const inputLower = norm(trimmed);
+                    ok = current.correct_keywords.some(k => inputLower.includes(norm(k)));
+                }
+
+                const pool = [];
+                if (Array.isArray(current.accept) && current.accept.length) {
+                    current.accept.forEach(a => pool.push(String(a)));
+                }
+                const primary = current.correct != null ? String(current.correct) : '';
+                if (primary) pool.push(primary);
+                const valCmp = cs ? val.trim() : norm(val);
+                if (!ok) {
+                    for (const p of pool) {
+                        const pc = cs ? String(p).trim() : norm(p);
+                        if (pc && valCmp === pc) { ok = true; break; }
+                    }
+                }
+                if (ok) score += 10;
+                recordTopic(topic, ok);
+                advanceAfterDelay(ok, current);
+            };
+            btn.onclick = check;
+            inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+        }
+
+        function renderIdentify(current) {
+            const stage = document.getElementById('stageBox');
+            stage.innerHTML = '';
+            selectedSeg = new Set();
+            const segs = Array.isArray(current.mistake_segments) ? current.mistake_segments : [];
+            const grid = document.createElement('div');
+            grid.className = 'seg-grid';
+            segs.forEach(s => {
+                const chip = document.createElement('button');
+                chip.type = 'button';
+                chip.className = 'seg-chip';
+                chip.dataset.id = String(s.id || s.label || s.text || '');
+                chip.textContent = s.label || s.text || s.id;
+                chip.onclick = () => {
+                    const id = chip.dataset.id;
+                    if (selectedSeg.has(id)) selectedSeg.delete(id); else selectedSeg.add(id);
+                    chip.classList.toggle('on', selectedSeg.has(id));
+                };
+                grid.appendChild(chip);
+            });
+            stage.appendChild(grid);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn';
+            btn.style.marginTop = '0.75rem';
+            btn.textContent = 'Lock in selection';
+            stage.appendChild(btn);
+            const want = new Set((Array.isArray(current.correct) ? current.correct : []).map(String));
+            btn.onclick = () => {
+                if (locked) return;
+                const got = new Set(Array.from(selectedSeg).map(String));
+                let ok = want.size === got.size;
+                if (ok) {
+                    want.forEach(w => { if (!got.has(w)) ok = false; });
+                }
+                const topic = current.topic || 'general';
+                if (ok) score += 10;
+                recordTopic(topic, ok);
+                advanceAfterDelay(ok, current);
+            };
+        }
+
+        function renderClickDetect(current) {
+            renderIdentify(current);
+        }
+
+        function renderSocialDetect(current) {
+            const stage = document.getElementById('stageBox');
+            stage.innerHTML = '';
+            selectedSeg = new Set();
+            const tricks = ['urgency', 'fear', 'authority', 'reward'];
+            const wrap = document.createElement('div');
+            wrap.className = 'seg-grid';
+            tricks.forEach(tk => {
+                const chip = document.createElement('button');
+                chip.type = 'button';
+                chip.className = 'seg-chip';
+                chip.dataset.id = tk;
+                chip.textContent = tk.toUpperCase();
+                chip.onclick = () => {
+                    if (selectedSeg.has(tk)) selectedSeg.delete(tk); else selectedSeg.add(tk);
+                    chip.classList.toggle('on', selectedSeg.has(tk));
+                };
+                wrap.appendChild(chip);
+            });
+            stage.appendChild(wrap);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn';
+            btn.style.marginTop = '0.75rem';
+            btn.textContent = 'Analyze social engineering';
+            stage.appendChild(btn);
+            const want = new Set((Array.isArray(current.correct) ? current.correct : []).map(x => String(x).toLowerCase()));
+            btn.onclick = () => {
+                if (locked) return;
+                const got = new Set(Array.from(selectedSeg).map(x => String(x).toLowerCase()));
+                let ok = want.size === got.size;
+                if (ok) want.forEach(w => { if (!got.has(w)) ok = false; });
+                const topic = current.topic || 'social_engineering';
+                if (ok) score += 10;
+                recordTopic(topic, ok);
+                advanceAfterDelay(ok, current);
+            };
+        }
+
+        function renderDragDrop(current) {
+            const stage = document.getElementById('stageBox');
+            stage.innerHTML = '';
+            dragMap = {};
+            const items = Array.isArray(current.drag_items) ? current.drag_items : [];
+            const zones = Array.isArray(current.drop_zones) ? current.drop_zones : [];
+            const row = document.createElement('div');
+            row.className = 'dd-row';
+            const bank = document.createElement('div');
+            bank.className = 'dd-bank';
+            bank.id = 'dragBank';
+            bank.innerHTML = '<h4 style="margin:0 0 0.35rem 0;font-size:0.85rem;color:#8be9fd;">Indicators</h4>';
+            items.forEach((it, idx) => {
+                const el = document.createElement('div');
+                el.className = 'dd-item';
+                el.draggable = true;
+                el.dataset.idx = String(idx);
+                el.textContent = typeof it === 'string' ? it : (it.text || it.label || '');
+                el.addEventListener('dragstart', ev => {
+                    ev.dataTransfer.setData('text/plain', el.dataset.idx);
+                });
+                bank.appendChild(el);
+            });
+            row.appendChild(bank);
+            zones.forEach(z => {
+                const zel = document.createElement('div');
+                zel.className = 'dd-zone';
+                zel.dataset.zone = String(z.id || z.label || '');
+                zel.innerHTML = '<h4>' + (z.label || z.id || 'Category') + '</h4>';
+                zel.addEventListener('dragover', e => { e.preventDefault(); });
+                zel.addEventListener('drop', e => {
+                    e.preventDefault();
+                    const idx = e.dataTransfer.getData('text/plain');
+                    dragMap[idx] = zel.dataset.zone;
+                    const it = bank.querySelector('[data-idx="' + idx + '"]');
+                    if (it) zel.appendChild(it);
+                });
+                row.appendChild(zel);
+            });
+            stage.appendChild(row);
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'btn';
+            btn.style.marginTop = '0.75rem';
+            btn.textContent = 'Submit matches';
+            stage.appendChild(btn);
+            const cmap = current.correct_map && typeof current.correct_map === 'object' ? current.correct_map : {};
+            btn.onclick = () => {
+                if (locked) return;
+                let ok = true;
+                for (const k of Object.keys(cmap)) {
+                    if (String(dragMap[k] || '') !== String(cmap[k] || '')) ok = false;
+                }
+                if (Object.keys(cmap).length === 0) ok = false;
+                const topic = current.topic || 'general';
+                if (ok) score += 10;
+                recordTopic(topic, ok);
+                advanceAfterDelay(ok, current);
+            };
+        }
+
+        function loadQuestion() {
+            clearTimer();
+            locked = false;
+            if (index >= scenarios.length) {
+                showResult();
+                return;
+            }
+            const current = scenarios[index];
+            if (!current) return;
+
+            document.getElementById('progressText').innerText =
+                'Question ' + (index + 1) + ' / ' + scenarios.length;
+            document.getElementById('questionBox').innerText = current.question || 'Scenario';
+            document.getElementById('feedbackBox').innerHTML = '';
+            renderMeta(current);
+            setDataVisible(current.data || '');
+
+            const t = (current.type || 'decision').toLowerCase();
+            switch (t) {
+                case 'decision': renderDecisionLike(current); break;
+                case 'drag': renderDragDrop(current); break;
+                case 'identify': renderClickDetect(current); break;
+                case 'chat': renderChat(current); break;
+                case 'social_detect': renderSocialDetect(current); break;
+                case 'binary': renderDecisionLike(current); break;
+                case 'input': renderInputBuild(current); break;
+                case 'drag_drop': renderDragDrop(current); break;
+                case 'identify_mistake': renderClickDetect(current); break;
+                case 'chat_simulation': renderChat(current); break;
+                default: renderDecisionLike(current); break;
+            }
+        }
+
+        function showResult() {
+            clearTimer();
+            // Save score then redirect to dashboard
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = '/submit_game_result';
+            form.style.display = 'none';
+            const payload = {
+                module: "{{ module_name }}",
+                score: String(score),
+                total_questions: String(scenarios.length)
+            };
+            Object.entries(payload).forEach(([k, v]) => {
+                const input = document.createElement('input');
+                input.type = 'hidden';
+                input.name = k;
+                input.value = v;
+                form.appendChild(input);
+            });
+            document.body.appendChild(form);
+            form.submit();
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!scenarios || scenarios.length === 0) {
+                document.getElementById('questionBox').innerText = 'No scenario play content available.';
+                setDataVisible('Please try again later.');
+                return;
+            }
+            loadQuestion();
+        });
+    </script>
+</body>
+</html>

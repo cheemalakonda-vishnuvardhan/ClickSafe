@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | Insights</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header style="margin-bottom: 2rem; text-align: center;">
+            <h1>PERFORMANCE INSIGHTS</h1>
+            <p style="color: var(--neon-cyan);">User: {{ username }}</p>
+        </header>
+
+        {% if not has_data %}
+        <div class="card">
+            <p>No data available yet</p>
+        </div>
+        {% else %}
+        <div class="card">
+            <h3>Average Score</h3>
+            <p>{{ average_score }}%</p>
+        </div>
+
+        <div class="card">
+            <h3>Strong Modules (>=70%)</h3>
+            {% if strong_modules %}
+                {% for m in strong_modules %}
+                <p>- {{ m }}</p>
+                {% endfor %}
+            {% else %}
+                <p>None yet.</p>
+            {% endif %}
+        </div>
+
+        <div class="card">
+            <h3>Weak Modules (&lt;60%)</h3>
+            {% if weak_modules %}
+                {% for m in weak_modules %}
+                <p>- {{ m }}</p>
+                {% endfor %}
+            {% else %}
+                <p>None. Great progress!</p>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        <div style="margin-top: 2rem;">
+            <a href="{{ url_for('dashboard') }}" class="btn">Return to Dashboard</a>
+        </div>
+    </div>
+    <div class="robot-container">
+        <div class="robot-wrapper">
+            <img src="/static/robot.png" class="robot-img" alt="Robot assistant">
+            <div class="robot-buttons">
+                <a href="/history" class="robot-btn">📜</a>
+                <a href="/insights" class="robot-btn">📊</a>
+                <a href="/stats" class="robot-btn">🏆</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

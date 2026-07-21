@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="3;url=/robot_intro">
+    <title>ClickSafe — Launching</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="splash-screen">
+        <div class="splash-card glass-card">
+            <img src="{{ url_for('static', filename='logo.png') }}" alt="ClickSafe Logo" class="splash-logo">
+            <h1 class="splash-title">ClickSafe</h1>
+            <p class="splash-subtitle">Secure. Train. Protect.</p>
+            <p style="margin-top: 1.5rem; color: rgba(255,255,255,0.8);">Preparing your cyber training experience...</p>
+        </div>
+    </div>
+    <script>
+        setTimeout(function() {
+            window.location.href = '/robot_intro';
+        }, 2500);
+    </script>
+</body>
+</html>

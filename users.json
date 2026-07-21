@@ -1,0 +1,95 @@
+{
+    "vishnu": {
+        "history": [
+            {
+                "username": "vishnu",
+                "module": "Email Phishing",
+                "mode": "Scenario Play",
+                "score": 80
+            },
+            {
+                "username": "vishnu",
+                "module": "Password Security",
+                "mode": "Tech Check",
+                "score": 90
+            },
+            {
+                "username": "vishnu",
+                "module": "Email Phishing",
+                "mode": "Tech Check",
+                "score": 100
+            },
+            {
+                "username": "vishnu",
+                "module": "SMS Scam",
+                "mode": "Tech Check",
+                "score": 10
+            }
+        ]
+    },
+    "nikhil_02_20": {
+        "history": []
+    },
+    "test_certified": {
+        "history": [
+            {
+                "module": "Password Security",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Email Phishing",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "SMS Scam",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Call Fraud",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Website Safety",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Malicious Link Detection",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Download Safety",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Public WiFi Risk",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "UPI / OTP Fraud",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Social Media Privacy",
+                "score": 100,
+                "mode": "Scenario Play"
+            },
+            {
+                "module": "Privacy Protection",
+                "score": 100,
+                "mode": "Scenario Play"
+            }
+        ]
+    },
+    "manoj": {
+        "history": []
+    }
+}

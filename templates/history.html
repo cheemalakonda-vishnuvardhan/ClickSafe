@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header style="margin-bottom: 3rem; text-align: center;">
+            <h1>TRAINING HISTORY LOG</h1>
+            <p style="color: var(--neon-cyan); text-shadow: 0 0 10px var(--neon-cyan);">Record of all cyber threat simulations performed.</p>
+        </header>
+
+        {% if history %}
+        <div class="card">
+            <table class="history-table">
+                <thead>
+                    <tr>
+                        <th>Module</th>
+                        <th>Score</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in history | reverse %}
+                    <tr>
+                        <td>{{ item.module }}</td>
+                        <td>{{ item.score }}</td>
+                        <td style="color: #666;">{{ item.date }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="card">
+            <p style="color: #888;">No history records found. Complete a module to see results here.</p>
+        </div>
+        {% endif %}
+
+        <div style="margin-top: 2rem;">
+            <a href="{{ url_for('dashboard') }}" class="btn">Return to Dashboard</a>
+            <a href="{{ url_for('reset') }}" class="btn btn-green">Reset Records</a>
+        </div>
+    </div>
+</body>
+</html>

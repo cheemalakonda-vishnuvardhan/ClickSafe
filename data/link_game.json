@@ -1,0 +1,356 @@
+[
+  {
+    "type": "decision",
+    "question": "WhatsApp group shares a “Government subsidy” bit.ly link.",
+    "data": "Everyone says it worked for them (unknown accounts).",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "Bit.ly hides destinations; subsidy scams spread in groups.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat_simulation",
+    "question": "Friend’s hacked account sends a link",
+    "data": "Message: “Is this you in this video??”",
+    "chat_steps": [
+      {
+        "from": "Friend",
+        "message": "Login with Instagram to view the video.",
+        "options": [
+          "Click and login",
+          "Ask friend on call using old number",
+          "Ignore and warn friend"
+        ],
+        "correct": "Ask friend on call using old number"
+      }
+    ],
+    "correct": "chat",
+    "explanation": "“Is this you” links are often account takeover chains.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "Type a safe habit before clicking a “bank” link from email.",
+    "data": "Include: type",
+    "accept": [
+      "Type the bank URL yourself instead of clicking"
+    ],
+    "correct": "Type the bank URL yourself instead of clicking",
+    "explanation": "Manually typing known domains beats click-to-pwn.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Start with: Type the bank URL…"
+  },
+  {
+    "type": "identify_mistake",
+    "question": "Tap suspicious parts of this URL preview.",
+    "data": "https://paytm.com.secure-ease.biz/login",
+    "mistake_segments": [
+      {
+        "id": "a",
+        "label": "paytm.com.secure-ease.biz"
+      },
+      {
+        "id": "b",
+        "label": "https://"
+      }
+    ],
+    "correct": [
+      "a"
+    ],
+    "explanation": "Subdomain tricks mimic brands; the registrable domain is what matters.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "build",
+    "question": "Which safe practice? Type: hover on desktop, long-press on mobile",
+    "data": "Answer exactly.",
+    "accept": [
+      "hover on desktop, long-press on mobile"
+    ],
+    "correct": "hover on desktop, long-press on mobile",
+    "explanation": "Preview the real destination before opening unknown links.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Copy the phrase exactly"
+  },
+  {
+    "type": "drag_drop",
+    "question": "Match link types.",
+    "data": "Drag each item to High risk vs Lower risk (still verify).",
+    "drag_items": [
+      "Short link with urgent reward",
+      "PDF on known company domain you expected",
+      "IP-address URL + login form"
+    ],
+    "drop_zones": [
+      {
+        "id": "hi",
+        "label": "High risk"
+      },
+      {
+        "id": "lo",
+        "label": "Lower risk (verify)"
+      }
+    ],
+    "correct_map": {
+      "0": "hi",
+      "1": "lo",
+      "2": "hi"
+    },
+    "explanation": "IP URLs and blind short links are common malware routes.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "timed_challenge",
+    "question": "QR at a tea stall says “Pay ₹10” but sticker looks freshly pasted over older QR.",
+    "data": "You must decide fast before the crowd pushes you.",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "QR sticker swaps steal UPI; pay only after verifying merchant QR.",
+    "topic": "fake_links",
+    "difficulty": "hard",
+    "time_limit_sec": 10
+  },
+  {
+    "type": "limited_mcq",
+    "question": "Safest way to open a “track package” link?",
+    "data": "You only have a blue tracking hyperlink from SMS.",
+    "options": [
+      "Use courier official site by typing domain / tracking ID",
+      "Install APK from SMS",
+      "Enable “install unknown apps” temporarily",
+      "Forward OTP to sender"
+    ],
+    "correct": "Use courier official site by typing domain / tracking ID",
+    "explanation": "Avoid APK and SMS chains; type official tracking portals.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "decision",
+    "question": "WhatsApp group shares a “Government subsidy” bit.ly link.",
+    "data": "Everyone says it worked for them (unknown accounts).",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "Bit.ly hides destinations; subsidy scams spread in groups.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat_simulation",
+    "question": "Friend’s hacked account sends a link",
+    "data": "Message: “Is this you in this video??”",
+    "chat_steps": [
+      {
+        "from": "Friend",
+        "message": "Login with Instagram to view the video.",
+        "options": [
+          "Click and login",
+          "Ask friend on call using old number",
+          "Ignore and warn friend"
+        ],
+        "correct": "Ask friend on call using old number"
+      }
+    ],
+    "correct": "chat",
+    "explanation": "“Is this you” links are often account takeover chains.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "Type a safe habit before clicking a “bank” link from email.",
+    "data": "Include: type",
+    "accept": [
+      "Type the bank URL yourself instead of clicking"
+    ],
+    "correct": "Type the bank URL yourself instead of clicking",
+    "explanation": "Manually typing known domains beats click-to-pwn.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Start with: Type the bank URL…"
+  },
+  {
+    "type": "identify_mistake",
+    "question": "Tap suspicious parts of this URL preview.",
+    "data": "https://paytm.com.secure-ease.biz/login",
+    "mistake_segments": [
+      {
+        "id": "a",
+        "label": "paytm.com.secure-ease.biz"
+      },
+      {
+        "id": "b",
+        "label": "https://"
+      }
+    ],
+    "correct": [
+      "a"
+    ],
+    "explanation": "Subdomain tricks mimic brands; the registrable domain is what matters.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "build",
+    "question": "Which safe practice? Type: hover on desktop, long-press on mobile",
+    "data": "Answer exactly.",
+    "accept": [
+      "hover on desktop, long-press on mobile"
+    ],
+    "correct": "hover on desktop, long-press on mobile",
+    "explanation": "Preview the real destination before opening unknown links.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Copy the phrase exactly"
+  },
+  {
+    "type": "drag_drop",
+    "question": "Match link types.",
+    "data": "Drag each item to High risk vs Lower risk (still verify).",
+    "drag_items": [
+      "Short link with urgent reward",
+      "PDF on known company domain you expected",
+      "IP-address URL + login form"
+    ],
+    "drop_zones": [
+      {
+        "id": "hi",
+        "label": "High risk"
+      },
+      {
+        "id": "lo",
+        "label": "Lower risk (verify)"
+      }
+    ],
+    "correct_map": {
+      "0": "hi",
+      "1": "lo",
+      "2": "hi"
+    },
+    "explanation": "IP URLs and blind short links are common malware routes.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "timed_challenge",
+    "question": "QR at a tea stall says “Pay ₹10” but sticker looks freshly pasted over older QR.",
+    "data": "You must decide fast before the crowd pushes you.",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "QR sticker swaps steal UPI; pay only after verifying merchant QR.",
+    "topic": "fake_links",
+    "difficulty": "hard",
+    "time_limit_sec": 10
+  },
+  {
+    "type": "limited_mcq",
+    "question": "Safest way to open a “track package” link?",
+    "data": "You only have a blue tracking hyperlink from SMS.",
+    "options": [
+      "Use courier official site by typing domain / tracking ID",
+      "Install APK from SMS",
+      "Enable “install unknown apps” temporarily",
+      "Forward OTP to sender"
+    ],
+    "correct": "Use courier official site by typing domain / tracking ID",
+    "explanation": "Avoid APK and SMS chains; type official tracking portals.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "decision",
+    "question": "WhatsApp group shares a “Government subsidy” bit.ly link.",
+    "data": "Everyone says it worked for them (unknown accounts).",
+    "options": [
+      "Click / open",
+      "Ignore",
+      "Report",
+      "Block"
+    ],
+    "correct": "Ignore",
+    "explanation": "Bit.ly hides destinations; subsidy scams spread in groups.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "chat_simulation",
+    "question": "Friend’s hacked account sends a link",
+    "data": "Message: “Is this you in this video??”",
+    "chat_steps": [
+      {
+        "from": "Friend",
+        "message": "Login with Instagram to view the video.",
+        "options": [
+          "Click and login",
+          "Ask friend on call using old number",
+          "Ignore and warn friend"
+        ],
+        "correct": "Ask friend on call using old number"
+      }
+    ],
+    "correct": "chat",
+    "explanation": "“Is this you” links are often account takeover chains.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "Type a safe habit before clicking a “bank” link from email.",
+    "data": "Include: type",
+    "accept": [
+      "Type the bank URL yourself instead of clicking"
+    ],
+    "correct": "Type the bank URL yourself instead of clicking",
+    "explanation": "Manually typing known domains beats click-to-pwn.",
+    "topic": "fake_links",
+    "difficulty": "medium",
+    "hint": "Start with: Type the bank URL…"
+  },
+  {
+    "type": "identify_mistake",
+    "question": "Tap suspicious parts of this URL preview.",
+    "data": "https://paytm.com.secure-ease.biz/login",
+    "mistake_segments": [
+      {
+        "id": "a",
+        "label": "paytm.com.secure-ease.biz"
+      },
+      {
+        "id": "b",
+        "label": "https://"
+      }
+    ],
+    "correct": [
+      "a"
+    ],
+    "explanation": "Subdomain tricks mimic brands; the registrable domain is what matters.",
+    "topic": "fake_links",
+    "difficulty": "medium"
+  }
+]

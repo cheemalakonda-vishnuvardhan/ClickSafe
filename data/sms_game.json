@@ -1,0 +1,230 @@
+[
+  {
+    "type": "decision",
+    "question": "SMS says your bank account is blocked, tap link immediately to reactivate.",
+    "data": "Sender ID is random mobile number.",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Report",
+    "explanation": "Banks do not send urgent unblock links by random SMS.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "chat",
+    "question": "WhatsApp chat claims to be courier support for pending parcel.",
+    "data": "You are not expecting any parcel.",
+    "chat_steps": [
+      {
+        "from": "Courier Team",
+        "message": "Pay customs fee now and share OTP to confirm delivery.",
+        "options": ["Pay and share OTP", "Ignore and block", "Send partial OTP"],
+        "correct": "Ignore and block"
+      }
+    ],
+    "correct": "Ignore and block",
+    "explanation": "OTP requests in chat are fraud attempts.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "identify",
+    "question": "Identify suspicious parts in this SMS.",
+    "data": "Message: Win iPhone today! Pay processing fee at bit.ly/win-now",
+    "mistake_segments": [
+      {"id": "prize", "label": "Win iPhone today!"},
+      {"id": "fee", "label": "Pay processing fee"},
+      {"id": "short", "label": "bit.ly/win-now"}
+    ],
+    "correct": ["prize", "fee", "short"],
+    "explanation": "Prize plus payment plus short link is a scam pattern.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "social_detect",
+    "question": "Detect manipulation tricks in this SMS.",
+    "data": "\"URGENT: RBI notice. Verify now or account closed. Get reward after completion.\"",
+    "options": ["urgency", "fear", "authority", "reward"],
+    "correct": ["urgency", "fear", "authority", "reward"],
+    "explanation": "Scam SMS often combines multiple emotional triggers.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "input",
+    "question": "Type one suspicious keyword often seen in SMS scams.",
+    "data": "Use one word only.",
+    "correct": "otp",
+    "correct_keywords": ["otp", "link", "urgent", "blocked", "verify"],
+    "explanation": "Recognizing risky words helps catch smishing faster.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "decision",
+    "mode": "scenario_action",
+    "question": "You get SMS: Your account frozen. Then immediate call asks card details to unfreeze.",
+    "data": "Step 1: SMS urgency. Step 2: vishing call asks CVV.",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Block",
+    "explanation": "Multi-step pressure scam should be blocked and reported.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "chat",
+    "question": "Friend account sends message asking emergency money transfer.",
+    "data": "Message comes only through SMS, no call.",
+    "chat_steps": [
+      {
+        "from": "Friend",
+        "message": "Send money now, I am in trouble. Do not call me.",
+        "options": ["Send quickly", "Call friend directly first", "Share card details"],
+        "correct": "Call friend directly first"
+      }
+    ],
+    "correct": "Call friend directly first",
+    "explanation": "Always verify emergency claims out of band.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "binary",
+    "question": "SMS includes shortened URL and says act in 10 minutes or lose account.",
+    "data": "Unknown sender.",
+    "options": ["Safe", "Unsafe"],
+    "correct": "Unsafe",
+    "explanation": "Unknown sender and urgency are major red flags.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "identify",
+    "question": "Identify suspicious parts in this fake telecom message.",
+    "data": "Your SIM will stop today. Verify Aadhaar and OTP at sim-verify-fast.in",
+    "mistake_segments": [
+      {"id": "threat", "label": "SIM will stop today"},
+      {"id": "otp", "label": "verify Aadhaar and OTP"},
+      {"id": "domain", "label": "sim-verify-fast.in"}
+    ],
+    "correct": ["threat", "otp", "domain"],
+    "explanation": "Telecom scams combine fear with data theft requests.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "drag",
+    "question": "Classify SMS clues into Legit and Fake.",
+    "data": "Drag each clue to correct bucket.",
+    "drag_items": ["Sender asks OTP", "Official app transaction alert", "Shortened unknown link"],
+    "drop_zones": [{"id": "legit", "label": "Legit"}, {"id": "fake", "label": "Fake"}],
+    "correct_map": {"0": "fake", "1": "legit", "2": "fake"},
+    "correct": "correct_map",
+    "explanation": "OTP requests and hidden links are major scam signs.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "Type one suspicious keyword often used in fake bank SMS.",
+    "data": "Use one word only.",
+    "correct": "blocked",
+    "correct_keywords": ["blocked", "urgent", "verify", "otp", "link"],
+    "explanation": "Fake bank texts rely on panic words.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "binary",
+    "question": "You receive monthly bill reminder from known telecom sender ID and verify in official app.",
+    "data": "No unknown links used.",
+    "options": ["Safe", "Unsafe"],
+    "correct": "Safe",
+    "explanation": "Cross-checking in official app is safe behavior.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "chat",
+    "question": "Chat claims to be bank RM and asks for OTP to stop unauthorized UPI debit.",
+    "data": "Caller and SMS both pressure you to respond now.",
+    "chat_steps": [
+      {
+        "from": "Relationship Manager",
+        "message": "Send OTP now to cancel transaction.",
+        "options": ["Send OTP", "Ignore and report", "Send first 3 digits"],
+        "correct": "Ignore and report"
+      }
+    ],
+    "correct": "Ignore and report",
+    "explanation": "No legitimate cancellation requires sharing OTP.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "identify",
+    "question": "Find suspicious parts in this fake rewards SMS.",
+    "data": "Congratulations! You won cashback. Install APK from rewards-app-download.cc",
+    "mistake_segments": [
+      {"id": "gift", "label": "You won cashback"},
+      {"id": "apk", "label": "Install APK"},
+      {"id": "site", "label": "rewards-app-download.cc"}
+    ],
+    "correct": ["gift", "apk", "site"],
+    "explanation": "APK install links in SMS are high-risk malware vectors.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "decision",
+    "mode": "scenario_action",
+    "question": "You accidentally tap suspicious SMS link and page asks banking login.",
+    "data": "Step 1: fake page loads. Step 2: asks OTP.",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Report",
+    "explanation": "Stop interaction and report after accidental link open.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "binary",
+    "question": "SMS asks to call unknown number for credit card reward redemption.",
+    "data": "You never requested redemption.",
+    "options": ["Safe", "Unsafe"],
+    "correct": "Unsafe",
+    "explanation": "Unexpected reward redemption calls are often scams.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "input",
+    "question": "Type one suspicious keyword from fake delivery SMS scams.",
+    "data": "Use one word only.",
+    "correct": "link",
+    "correct_keywords": ["link", "otp", "urgent", "blocked", "verify"],
+    "explanation": "Delivery scams often push users to click malicious links.",
+    "difficulty": "easy"
+  },
+  {
+    "type": "chat",
+    "question": "SMS impersonates electricity board and threatens immediate power disconnection.",
+    "data": "A second message sends payment link.",
+    "chat_steps": [
+      {
+        "from": "Electricity Board",
+        "message": "Pay now at this link or your supply disconnects in 30 minutes.",
+        "options": ["Pay quickly", "Verify bill in official app", "Share account OTP"],
+        "correct": "Verify bill in official app"
+      }
+    ],
+    "correct": "Verify bill in official app",
+    "explanation": "Official verification prevents panic-driven mistakes.",
+    "difficulty": "medium"
+  },
+  {
+    "type": "identify",
+    "question": "Identify suspicious parts in this fake card upgrade SMS.",
+    "data": "Upgrade to platinum card now. Submit CVV and OTP at card-safe-update.com",
+    "mistake_segments": [
+      {"id": "cvv", "label": "Submit CVV"},
+      {"id": "otp", "label": "and OTP"},
+      {"id": "domain", "label": "card-safe-update.com"}
+    ],
+    "correct": ["cvv", "otp", "domain"],
+    "explanation": "CVV and OTP should never be shared through SMS links.",
+    "difficulty": "hard"
+  },
+  {
+    "type": "decision",
+    "question": "SMS says KYC pending for wallet and asks to open unknown website.",
+    "data": "Sender uses personal number.",
+    "options": ["Click", "Ignore", "Report", "Block"],
+    "correct": "Report",
+    "explanation": "KYC should be done only in official wallet app.",
+    "difficulty": "medium"
+  }
+]

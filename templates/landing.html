@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | Cyber Threat Simulation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="landing-content">
+        <div class="landing-container">
+            <h1 style="margin-bottom: 2rem; font-size: 4rem;" >CLICKSAFE</h1>
+            <p style="font-size: 1.3rem; color: var(--neon-cyan); margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto; text-shadow: 0 0 10px var(--neon-cyan);">Cyber Threat Simulation Platform</p>
+            
+            <div class="landing-card">
+                <h2 style="font-size: 1.8rem; margin-bottom: 1.5rem; color: var(--neon-cyan);">Advanced Cyber Security Training</h2>
+                
+                <p style="font-size: 1.05rem; color: var(--text-secondary); margin-bottom: 2rem; line-height: 1.8;">
+                    Enter the world of advanced cyber threat simulations. Master the art of digital defense through interactive, real-world scenarios. Train your security instincts and build defensive expertise in a controlled cyber environment.
+                </p>
+                
+                <div style="margin-top: 2.5rem; margin-bottom: 3rem;">
+                    <a href="{{ url_for('dashboard') }}" class="btn start-btn" style="font-size: 1.1rem; padding: 16px 48px; min-width: 200px;">▶ INITIATE TRAINING</a>
+                </div>
+                
+                <div style="background: rgba(0, 242, 254, 0.08); border-radius: 12px; padding: 2rem; margin-top: 2rem; border: 2px solid rgba(0, 242, 254, 0.3); box-shadow: 0 0 15px rgba(0, 242, 254, 0.2);">
+                    <h3 style="font-size: 1.3rem; margin-bottom: 1rem; color: var(--neon-blue);">SECURITY FEATURES</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 0.8rem; color: var(--text-secondary);"><span style="margin-right: 0.7rem; color: var(--neon-green);">▶</span> Real-time threat scenarios</li>
+                        <li style="margin-bottom: 0.8rem; color: var(--text-secondary);"><span style="margin-right: 0.7rem; color: var(--neon-green);">▶</span> Advanced 🎯 Scenario Play simulations</li>
+                        <li style="margin-bottom: 0.8rem; color: var(--text-secondary);"><span style="margin-right: 0.7rem; color: var(--neon-green);">▶</span> Comprehensive cyber modules</li>
+                        <li style="color: var(--text-secondary);"><span style="margin-right: 0.7rem; color: var(--neon-green);">▶</span> Secure training environment</li>
+                    </ul>
+                </div>
+                
+                <div style="margin-top: 2rem; text-align: center;">
+                    <p style="color: var(--text-muted); font-size: 0.95rem;">Protect your organization from modern cyber threats</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <style>
+        .landing-content {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .landing-container {
+            width: 100%;
+            max-width: 800px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+        
+        .landing-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 2px solid var(--neon-cyan);
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 0 30px rgba(0, 242, 254, 0.2);
+            animation: slideUp 0.6s ease-out 0.2s both;
+        }
+        
+        .start-btn {
+            background: transparent;
+            border-color: var(--neon-cyan);
+            color: var(--neon-cyan);
+            display: inline-block;
+            animation: pulse 2s infinite;
+            box-shadow: 0 0 15px var(--neon-cyan);
+        }
+        
+        .start-btn:hover {
+            border-color: var(--neon-blue);
+            color: var(--neon-blue);
+            box-shadow: 0 0 30px var(--neon-blue), 0 0 60px var(--neon-cyan);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 0 15px var(--neon-cyan);
+            }
+            50% {
+                box-shadow: 0 0 30px var(--neon-cyan), 0 0 60px var(--neon-blue);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .landing-card {
+                padding: 2rem;
+            }
+            
+            h1 {
+                font-size: 2.5rem !important;
+            }
+            
+            h2 {
+                font-size: 1.5rem !important;
+            }
+        }
+    </style>
+</body>
+</html>

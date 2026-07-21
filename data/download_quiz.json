@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You receive an email from 'HR' with a required policy update attached as 'Policy_Update.exe'. What is the most significant risk?",
+        "options": [
+            "The file will take up too much storage space on your hard drive",
+            "Executable files (.exe) can run malicious code directly on your system",
+            "The policy might contain outdated information from a previous year",
+            "Opening it will automatically send a read-receipt to the HR department"
+        ],
+        "correct": "Executable files (.exe) can run malicious code directly on your system",
+        "explanation": "An .exe file is a program. Legitimate documents are usually PDFs or Word files. Opening an unexpected .exe is a common way to install malware."
+    },
+    {
+        "question": "You search for a popular free software tool (like VLC or OBS) and click the first sponsored ad. The download site looks different from the official homepage. What should you do?",
+        "options": [
+            "Download it anyway, as sponsored search results are verified by the search engine",
+            "Leave the site and find the software's official, verified domain name",
+            "Download the installer but scan it with antivirus before running it",
+            "Install it, but ensure you uncheck any extra toolbars during the setup"
+        ],
+        "correct": "Leave the site and find the software's official, verified domain name",
+        "explanation": "Scammers buy search ads to direct users to fake sites hosting malware-infected versions of popular free software."
+    },
+    {
+        "question": "A friend sends you a link via social media saying 'Check out this funny game!' The link downloads an .apk file. You are using an Android phone. What is the risk?",
+        "options": [
+            "The game might have poor graphics and drain your battery",
+            "An .apk file is an Android application that can bypass official app store security",
+            "The file will automatically delete your saved photos to make room",
+            "APK files are strictly for Apple devices and will crash your Android"
+        ],
+        "correct": "An .apk file is an Android application that can bypass official app store security",
+        "explanation": "Sideloading apps (installing .apk files directly) circumvents the security checks of the Google Play Store, frequently resulting in malware infections."
+    },
+    {
+        "question": "You download a cracked version of an expensive video editing software from a torrent site. What is the primary security threat in this scenario?",
+        "options": [
+            "The software company will immediately sue you for copyright infringement",
+            "Pirated software often contains hidden ransomware, trojans, or spyware",
+            "The software will run slower because it lacks an official license key",
+            "Your internet service provider will permanently terminate your connection"
+        ],
+        "correct": "Pirated software often contains hidden ransomware, trojans, or spyware",
+        "explanation": "Attackers provide 'free' cracked software as bait. The cracks or the installers themselves are heavily laced with severe malware."
+    },
+    {
+        "question": "You download a document titled 'Invoice_Summary.pdf.exe'. What technique is the attacker using here?",
+        "options": [
+            "File compression to make the invoice download faster",
+            "Double extension spoofing to trick you into thinking it is a safe PDF",
+            "Encryption protocols to protect the financial data within the file",
+            "Format shifting to ensure the document opens on any operating system"
+        ],
+        "correct": "Double extension spoofing to trick you into thinking it is a safe PDF",
+        "explanation": "By default, Windows hides known file extensions. The user sees 'Invoice_Summary.pdf', but it is actually a dangerous executable (.exe)."
+    },
+    {
+        "question": "While browsing a safe news site, a pop-up appears saying 'Your Flash Player is out of date. Click to update.' What is the safest response?",
+        "options": [
+            "Click the prompt to ensure your browser can play multimedia content",
+            "Close the pop-up, as Flash is obsolete and these prompts are malware traps",
+            "Download the update, but run it in a sandbox environment",
+            "Forward the pop-up link to your IT department for verification"
+        ],
+        "correct": "Close the pop-up, as Flash is obsolete and these prompts are malware traps",
+        "explanation": "Adobe Flash was discontinued in 2020. Any prompt asking you to update Flash is a guaranteed attempt to trick you into downloading malware."
+    },
+    {
+        "question": "You need to download a driver for your new printer. Where is the only safe place to obtain this file?",
+        "options": [
+            "A third-party driver repository website found via a search engine",
+            "The official website of the printer's manufacturer (e.g., HP, Brother)",
+            "A peer-to-peer file sharing network using a torrent client",
+            "An email attachment sent by a friendly tech support forum member"
+        ],
+        "correct": "The official website of the printer's manufacturer (e.g., HP, Brother)",
+        "explanation": "Third-party driver sites often bundle malware or unwanted software with the drivers. Always go directly to the manufacturer's official support page."
+    },
+    {
+        "question": "What is a 'File Hash' (like MD5 or SHA-256) used for when downloading software?",
+        "options": [
+            "To compress the software into a smaller, faster download size",
+            "To verify the integrity of the file, ensuring it hasn't been altered by hackers",
+            "To automatically assign a license key to the downloaded software",
+            "To encrypt the file so it can only be opened on a specific computer"
+        ],
+        "correct": "To verify the integrity of the file, ensuring it hasn't been altered by hackers",
+        "explanation": "A hash is a digital fingerprint. By comparing the hash of your downloaded file to the hash provided by the developer, you confirm the file was not tampered with."
+    },
+    {
+        "question": "You download a free game, and during installation, the setup wizard pre-checks a box to install a 'Free Shopping Toolbar'. What is this an example of?",
+        "options": [
+            "Potentially Unwanted Programs (PUPs) or bundled adware",
+            "A critical system update required for the game to function properly",
+            "A promotional reward offered by the operating system developer",
+            "A mandatory digital rights management (DRM) protection module"
+        ],
+        "correct": "Potentially Unwanted Programs (PUPs) or bundled adware",
+        "explanation": "Free software often bundles toolbars, adware, or browser hijackers. Always use 'Custom' or 'Advanced' installation to uncheck these hidden additions."
+    },
+    {
+        "question": "You receive a Word document from an external vendor. When you open it, a yellow banner prompts you to 'Enable Macros' to view the content. What should you do?",
+        "options": [
+            "Enable the macros immediately to ensure the document displays correctly",
+            "Do not enable macros; contact the vendor to verify they sent a macro-enabled file",
+            "Enable the macros, but only if your antivirus software is currently running",
+            "Save the document as a PDF, which automatically runs the macros safely"
+        ],
+        "correct": "Do not enable macros; contact the vendor to verify they sent a macro-enabled file",
+        "explanation": "Malicious macros embedded in Office documents are a primary method for delivering ransomware and malware. Never enable them unless absolutely verified."
+    },
+    {
+        "question": "What is the primary danger of downloading and running a file with a '.vbs' or '.js' extension from an untrusted source?",
+        "options": [
+            "They are script files that can execute system-level commands and download malware",
+            "They are video formats that may contain highly inappropriate content",
+            "They will permanently corrupt your computer's monitor display settings",
+            "They use excessive bandwidth, causing your internet connection to slow down"
+        ],
+        "correct": "They are script files that can execute system-level commands and download malware",
+        "explanation": "VBScript and JavaScript files run natively on Windows. Attackers use them to write small scripts that reach out to the internet to download heavy malware payloads."
+    },
+    {
+        "question": "You want to download an image from a website. Instead of right-clicking and saving the image, you click a large green 'Download' button. What is the likely result?",
+        "options": [
+            "The image will download in a higher, uncompressed resolution",
+            "You clicked a deceptive ad that will download adware or malware instead of the image",
+            "The image will be securely encrypted on your local hard drive",
+            "The website will ask for your email address before starting the download"
+        ],
+        "correct": "You clicked a deceptive ad that will download adware or malware instead of the image",
+        "explanation": "Deceptive 'Download' buttons are malicious advertisements designed to trick users into downloading unwanted software instead of the file they actually want."
+    },
+    {
+        "question": "Which operating system feature helps protect against executing malicious downloads by prompting the user for permission before making system changes?",
+        "options": [
+            "The System Registry Editor",
+            "User Account Control (UAC)",
+            "The Disk Defragmenter",
+            "The Task Manager"
+        ],
+        "correct": "User Account Control (UAC)",
+        "explanation": "UAC dims the screen and asks for confirmation (or an admin password) before a program can make administrative changes, giving you a chance to stop a malicious installation."
+    },
+    {
+        "question": "You download a ZIP file. After extracting it, you see it contains a '.scr' file. What is a .scr file, and is it dangerous?",
+        "options": [
+            "It is a secure text document and is completely safe to open",
+            "It is a screensaver file, which is actually an executable that can contain malware",
+            "It is a script resource file required by the Windows operating system",
+            "It is a compressed audio file format used for voice recordings"
+        ],
+        "correct": "It is a screensaver file, which is actually an executable that can contain malware",
+        "explanation": "A .scr file is an executable program. Attackers frequently use it to disguise malware, hoping users will think it is an innocent image or video file."
+    },
+    {
+        "question": "What does a 'Sandbox' do in the context of downloading and testing files?",
+        "options": [
+            "It securely deletes the file so it cannot be recovered by forensic tools",
+            "It creates an isolated environment to safely run the file and observe its behavior",
+            "It compresses the file into a ZIP archive to save hard drive space",
+            "It automatically uploads the file to a cloud storage backup provider"
+        ],
+        "correct": "It creates an isolated environment to safely run the file and observe its behavior",
+        "explanation": "A sandbox (like Windows Sandbox) lets you run suspicious files in a closed-off virtual environment. If it's malware, it cannot escape the sandbox to infect your main system."
+    },
+    {
+        "question": "You are downloading a mobile app. It requests permissions to access your contacts, microphone, and location, despite being a simple calculator app. What should you conclude?",
+        "options": [
+            "These permissions are standard requirements for all modern mobile applications",
+            "The app is likely spyware or adware over-collecting personal data",
+            "The app needs the microphone to calculate voice-activated equations",
+            "The operating system automatically requests these permissions by default"
+        ],
+        "correct": "The app is likely spyware or adware over-collecting personal data",
+        "explanation": "Apps should only request permissions necessary for their function. Excessive permissions are a massive red flag indicating malicious intent."
+    },
+    {
+        "question": "How can you utilize the service 'VirusTotal' before running a downloaded file?",
+        "options": [
+            "You can upload the file to be scanned by dozens of different antivirus engines simultaneously",
+            "You can use it to automatically clean and repair corrupted system files",
+            "You can purchase premium antivirus software licenses at a discounted rate",
+            "You can encrypt your downloaded files to prevent unauthorized access"
+        ],
+        "correct": "You can upload the file to be scanned by dozens of different antivirus engines simultaneously",
+        "explanation": "VirusTotal is a free service that analyzes suspicious files and URLs using over 70 antivirus scanners, providing a comprehensive safety check before execution."
+    },
+    {
+        "question": "A website requires you to download a 'Download Manager' utility to access the file you want. Why is this a bad idea?",
+        "options": [
+            "Download managers always corrupt large file transfers",
+            "They are frequently bundled with adware, hijack your browser, and track your activity",
+            "They violate the terms of service of most internet service providers",
+            "They require a monthly subscription fee after a short trial period"
+        ],
+        "correct": "They are frequently bundled with adware, hijack your browser, and track your activity",
+        "explanation": "Modern browsers have excellent built-in download capabilities. Third-party download managers from untrusted sites are almost always adware delivery mechanisms."
+    },
+    {
+        "question": "What is 'Steganography' in the context of malicious downloads?",
+        "options": [
+            "The practice of hiding malicious code within a seemingly innocent file, like an image",
+            "The process of rapidly downloading thousands of files to crash a network",
+            "A technique used to bypass network firewalls by altering IP headers",
+            "A method of encrypting a hard drive to extort a ransom payment"
+        ],
+        "correct": "The practice of hiding malicious code within a seemingly innocent file, like an image",
+        "explanation": "Attackers can hide malicious scripts inside the pixel data of an image file. When combined with an exploit, downloading and viewing the image can trigger malware."
+    },
+    {
+        "question": "You receive a message saying 'Your device is missing critical fonts. Download here to view this webpage.' What is the appropriate action?",
+        "options": [
+            "Download the fonts, as missing fonts can cause websites to crash",
+            "Ignore the message; modern browsers handle missing fonts safely, and this is a malware lure",
+            "Adjust your browser's language settings to bypass the font requirement",
+            "Contact your internet service provider to complain about blocked font files"
+        ],
+        "correct": "Ignore the message; modern browsers handle missing fonts safely, and this is a malware lure",
+        "explanation": "This is a known social engineering tactic. Websites do not require you to download executable files to display text. The 'font' is malware."
+    }
+]

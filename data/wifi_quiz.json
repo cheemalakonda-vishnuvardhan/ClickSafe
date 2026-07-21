@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You are at a coffee shop and connect to the free, open Wi-Fi network named 'Free_Coffee_WiFi'. What is the primary security risk of doing this?",
+        "options": [
+            "The coffee shop will charge your credit card for internet usage without permission",
+            "Data transmitted over open networks can be easily intercepted by attackers nearby",
+            "Your device will automatically download the coffee shop's promotional app",
+            "The network will permanently alter your device's primary DNS settings"
+        ],
+        "correct": "Data transmitted over open networks can be easily intercepted by attackers nearby",
+        "explanation": "Open Wi-Fi networks lack encryption. Anyone on the same network using simple sniffing tools can intercept unencrypted traffic."
+    },
+    {
+        "question": "You urgently need to check your bank balance while waiting at an airport. The airport offers free Wi-Fi. What is the safest way to proceed?",
+        "options": [
+            "Connect to the airport Wi-Fi, but quickly log out as soon as you check the balance",
+            "Disconnect from Wi-Fi and use your cellular data network to access the banking app",
+            "Use the airport Wi-Fi but ensure you type the bank's URL very carefully",
+            "Connect to the Wi-Fi and use an incognito browser window to access the bank"
+        ],
+        "correct": "Disconnect from Wi-Fi and use your cellular data network to access the banking app",
+        "explanation": "Cellular networks are significantly more secure and harder to intercept than public Wi-Fi. Always use cellular data for sensitive transactions."
+    },
+    {
+        "question": "What does a Virtual Private Network (VPN) do when you are connected to a public Wi-Fi hotspot?",
+        "options": [
+            "It automatically increases the bandwidth speed of the public Wi-Fi connection",
+            "It creates a secure, encrypted tunnel for your data, protecting it from interception",
+            "It blocks all advertisements and pop-ups while you are browsing the internet",
+            "It alerts the network administrator that you require a secure connection"
+        ],
+        "correct": "It creates a secure, encrypted tunnel for your data, protecting it from interception",
+        "explanation": "A VPN encrypts your traffic before it leaves your device, meaning even if someone intercepts the data on the Wi-Fi network, they cannot read it."
+    },
+    {
+        "question": "You see two networks at a hotel: 'Hotel_Guest' and 'Hotel_Guest_5G'. Both are open and require no password. Is the '5G' network more secure?",
+        "options": [
+            "Yes, 5G Wi-Fi networks have built-in military-grade encryption protocols",
+            "No, the '5G' refers to the frequency band, not the security or encryption level",
+            "Yes, attackers cannot intercept data transmitted over 5GHz frequencies",
+            "No, 5G networks are actually honeypots designed to trap malware"
+        ],
+        "correct": "No, the '5G' refers to the frequency band, not the security or encryption level",
+        "explanation": "5GHz is just a radio frequency that offers faster speeds at shorter ranges. If the network is open (no password), it is entirely unencrypted."
+    },
+    {
+        "question": "What is an 'Evil Twin' attack in the context of public Wi-Fi?",
+        "options": [
+            "An attacker physically stealing your laptop while you are distracted",
+            "A virus that duplicates your files and sends them to a remote server",
+            "An attacker setting up a fake Wi-Fi hotspot with a legitimate-sounding name",
+            "Two devices with the exact same MAC address conflicting on the network"
+        ],
+        "correct": "An attacker setting up a fake Wi-Fi hotspot with a legitimate-sounding name",
+        "explanation": "Attackers create rogue hotspots (e.g., 'Starbucks_Free') hoping victims will connect to them instead of the real network, allowing full traffic interception."
+    },
+    {
+        "question": "You connect to a hotel Wi-Fi network, and immediately a pop-up asks you to install a 'security certificate' to proceed. What should you do?",
+        "options": [
+            "Install the certificate to ensure your connection complies with hotel policy",
+            "Refuse the installation and disconnect; the network may be trying to decrypt your traffic",
+            "Install it temporarily, but remember to delete it when checking out of the hotel",
+            "Forward the certificate to your IT department for remote installation"
+        ],
+        "correct": "Refuse the installation and disconnect; the network may be trying to decrypt your traffic",
+        "explanation": "Installing a rogue root certificate allows the attacker or network operator to perform a Man-in-the-Middle attack and decrypt your HTTPS traffic."
+    },
+    {
+        "question": "Why is it important to turn off 'Auto-connect to Wi-Fi' on your mobile device?",
+        "options": [
+            "It prevents your device from connecting to malicious networks you previously joined",
+            "It significantly improves the graphical processing speed of your smartphone",
+            "It stops your cellular provider from tracking your physical location",
+            "It ensures that your Bluetooth devices remain securely connected"
+        ],
+        "correct": "It prevents your device from connecting to malicious networks you previously joined",
+        "explanation": "If auto-connect is on, your device will automatically join any network with a familiar name, which attackers exploit using Evil Twin hotspots."
+    },
+    {
+        "question": "You are working remotely and must access your company's internal server over public Wi-Fi. What tool is mandatory for this action?",
+        "options": [
+            "A modern, updated web browser with incognito mode enabled",
+            "A corporate-approved Virtual Private Network (VPN)",
+            "A strong, unique password for your local computer account",
+            "A high-speed public Wi-Fi connection with a strong signal"
+        ],
+        "correct": "A corporate-approved Virtual Private Network (VPN)",
+        "explanation": "A corporate VPN ensures that all traffic between your device and the company network is encrypted, protecting sensitive data from local network snooping."
+    },
+    {
+        "question": "What does 'Man-in-the-Middle' (MitM) refer to on a Wi-Fi network?",
+        "options": [
+            "The physical router acting as a bridge between the internet and the user",
+            "An attacker secretly intercepting and altering communication between two parties",
+            "A software firewall blocking unauthorized access to a local network",
+            "A technique used to boost the Wi-Fi signal in the middle of a large building"
+        ],
+        "correct": "An attacker secretly intercepting and altering communication between two parties",
+        "explanation": "In a MitM attack, the attacker positions themselves between your device and the internet, allowing them to eavesdrop or modify the data in transit."
+    },
+    {
+        "question": "You are setting up a Wi-Fi network for your home. Which security protocol should you choose to ensure the strongest encryption?",
+        "options": [
+            "WEP (Wired Equivalent Privacy)",
+            "WPA (Wi-Fi Protected Access)",
+            "WPA2 or WPA3",
+            "Open (No Security)"
+        ],
+        "correct": "WPA2 or WPA3",
+        "explanation": "WPA3 is the most modern and secure protocol. WPA2 is the minimum acceptable standard. WEP and WPA are obsolete and easily cracked."
+    },
+    {
+        "question": "Why should you disable File and Printer Sharing before connecting your laptop to a public Wi-Fi network?",
+        "options": [
+            "It prevents the network from automatically printing unwanted advertisements",
+            "It stops other users on the same public network from accessing your local files",
+            "It reduces the amount of battery power consumed by the Wi-Fi adapter",
+            "It ensures your device gets priority bandwidth over other connected users"
+        ],
+        "correct": "It stops other users on the same public network from accessing your local files",
+        "explanation": "File sharing features are designed for trusted home/office networks. On public Wi-Fi, leaving them on exposes your files to strangers."
+    },
+    {
+        "question": "You notice your phone is connected to an open network called 'XFINITYwifi' while walking down the street. You did not manually connect. Why did this happen?",
+        "options": [
+            "Your phone was infected with malware that forces connections to open networks",
+            "Your device remembered connecting to a network with that exact name previously",
+            "The network used a special signal to override your device's manual settings",
+            "Your cellular provider automatically routes traffic through nearby Wi-Fi networks"
+        ],
+        "correct": "Your device remembered connecting to a network with that exact name previously",
+        "explanation": "Devices remember network SSIDs. Since 'XFINITYwifi' is a common default name, your phone auto-connects to any network broadcasting it, risking an Evil Twin attack."
+    },
+    {
+        "question": "While on public Wi-Fi, you visit a website using HTTPS. Can an attacker on the same network see your password when you log in?",
+        "options": [
+            "Yes, attackers can easily bypass HTTPS encryption on public networks",
+            "No, HTTPS encrypts the login data so the attacker only sees scrambled text",
+            "Yes, but only if they are using specialized hardware decryption tools",
+            "No, because public Wi-Fi routers automatically filter out hacking attempts"
+        ],
+        "correct": "No, HTTPS encrypts the login data so the attacker only sees scrambled text",
+        "explanation": "HTTPS encrypts the data payload (like passwords). The attacker can see *which* website you are visiting, but not the specific data you submit."
+    },
+    {
+        "question": "You want to share your cellular connection with your laptop. What is this feature called, and is it secure?",
+        "options": [
+            "Bluetooth Pairing; it is entirely unencrypted and highly dangerous",
+            "Wi-Fi Tethering (Mobile Hotspot); it is secure if you set a strong WPA2 password",
+            "Network Bridging; it requires specialized cables and is obsolete",
+            "Data Roaming; it relies on public towers and is insecure"
+        ],
+        "correct": "Wi-Fi Tethering (Mobile Hotspot); it is secure if you set a strong WPA2 password",
+        "explanation": "A personal mobile hotspot uses your secure cellular data and creates a local WPA2 encrypted Wi-Fi network, making it much safer than public Wi-Fi."
+    },
+    {
+        "question": "You are staying at an Airbnb. The host provides the Wi-Fi password. Why should you still exercise caution when using this network?",
+        "options": [
+            "Airbnb hosts are legally required to monitor and log all guest web traffic",
+            "You cannot verify the router's security configuration or who else has the password",
+            "The network will automatically throttle your speed if you watch video streams",
+            "Residential routers are inherently incompatible with corporate VPN software"
+        ],
+        "correct": "You cannot verify the router's security configuration or who else has the password",
+        "explanation": "You don't control the router. Previous guests might have compromised it, or the host might have misconfigured it, making it essentially a public network."
+    },
+    {
+        "question": "What is the primary danger of using a 'Free VPN' app downloaded from an app store while on public Wi-Fi?",
+        "options": [
+            "Free VPNs frequently cause the smartphone to overheat and crash",
+            "Many free VPNs harvest your data, inject ads, or contain malware themselves",
+            "Free VPNs are blocked by all major public Wi-Fi hotspot providers",
+            "They encrypt data so heavily that websites will refuse to load"
+        ],
+        "correct": "Many free VPNs harvest your data, inject ads, or contain malware themselves",
+        "explanation": "If a VPN is free, you are the product. Many free VPNs compromise your privacy rather than protecting it. Always use reputable, paid, or corporate VPNs."
+    },
+    {
+        "question": "You connect to a captive portal (a web page requiring you to accept terms before getting internet access) at an airport. Why might your VPN fail to connect initially?",
+        "options": [
+            "The captive portal blocks all traffic until you agree to the terms of service",
+            "VPNs are strictly prohibited by international aviation regulations",
+            "The airport router automatically uninstalls VPN certificates",
+            "The captive portal uses outdated WEP encryption that rejects VPNs"
+        ],
+        "correct": "The captive portal blocks all traffic until you agree to the terms of service",
+        "explanation": "Captive portals intercept all traffic to force you to their agreement page. You must usually accept the terms on an unencrypted page before the VPN can establish a tunnel."
+    },
+    {
+        "question": "What does a 'Pineapple' refer to in Wi-Fi security?",
+        "options": [
+            "A specialized antenna used to increase the range of a home router",
+            "A rogue device used by hackers to easily execute Man-in-the-Middle attacks",
+            "A secure encryption protocol developed specifically for mobile devices",
+            "A software bug that causes Wi-Fi networks to randomly disconnect"
+        ],
+        "correct": "A rogue device used by hackers to easily execute Man-in-the-Middle attacks",
+        "explanation": "A 'Wi-Fi Pineapple' is a popular penetration testing tool that attackers use maliciously to easily spin up Evil Twin networks and intercept traffic."
+    },
+    {
+        "question": "Why is MAC Address Spoofing sometimes used on public Wi-Fi networks?",
+        "options": [
+            "To permanently increase the internet download speed limit",
+            "To bypass time limits on free Wi-Fi by appearing as a new device",
+            "To encrypt the data payload before it reaches the wireless router",
+            "To prevent the physical hardware from overheating during heavy use"
+        ],
+        "correct": "To bypass time limits on free Wi-Fi by appearing as a new device",
+        "explanation": "Public Wi-Fi often tracks usage via the device's MAC address. Spoofing it makes the router think a brand new device has connected, resetting timers."
+    },
+    {
+        "question": "You are traveling and must check your email. There is no cellular service, only an open Wi-Fi network. You don't have a VPN. What is the best practice?",
+        "options": [
+            "Only visit sites that explicitly use HTTPS, and avoid accessing sensitive accounts",
+            "Download a free VPN immediately from a search engine result",
+            "Use the network normally, as open Wi-Fi is generally safe for short periods",
+            "Change your email password immediately after connecting to the network"
+        ],
+        "correct": "Only visit sites that explicitly use HTTPS, and avoid accessing sensitive accounts",
+        "explanation": "If you must use open Wi-Fi without a VPN, rely entirely on HTTPS for encryption and avoid logging into banking, corporate, or primary email accounts to minimize risk."
+    }
+]

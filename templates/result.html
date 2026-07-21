@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+    <style>
+        .result-container { max-width: 700px; margin: 0 auto; padding: 2rem 1.5rem; }
+        .result-title { text-align: center; color: var(--neon-cyan, #8be9fd); font-size: 1.6rem; margin-bottom: 0.25rem; text-shadow: 0 0 12px var(--neon-cyan, #8be9fd); }
+        .result-subtitle { text-align: center; color: #aaa; font-size: 0.95rem; margin-bottom: 2rem; }
+        .score-ring-wrap { display: flex; justify-content: center; margin-bottom: 1.5rem; }
+        .score-ring { position: relative; width: 180px; height: 180px; }
+        .score-ring svg { width: 100%; height: 100%; }
+        .score-ring__bg { fill: none; stroke: #333; stroke-width: 10; }
+        .score-ring__bar { fill: none; stroke-width: 10; stroke-linecap: round; transition: stroke-dashoffset 1.2s ease; }
+        .score-ring__bar.good { stroke: #50fa7b; }
+        .score-ring__bar.mid { stroke: #f1fa8c; }
+        .score-ring__bar.bad { stroke: #ff5555; }
+        .score-number { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        .score-number .big { font-size: 2.8rem; font-weight: 700; color: #f8f8f2; }
+        .score-number .unit { font-size: 1.1rem; color: #999; }
+        .risk-chip { display: inline-block; padding: 0.35rem 1rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; text-align: center; margin: 0 auto 1.5rem; }
+        .risk-chip.good { background: rgba(80,250,123,0.15); color: #50fa7b; border: 1px solid #50fa7b; }
+        .risk-chip.mid { background: rgba(241,250,140,0.12); color: #f1fa8c; border: 1px solid #f1fa8c; }
+        .risk-chip.bad { background: rgba(255,85,85,0.12); color: #ff5555; border: 1px solid #ff5555; }
+        .summary-row { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+        .summary-box { background: rgba(255,255,255,0.04); border: 1px solid rgba(139,233,253,0.15); border-radius: 12px; padding: 1rem 1.5rem; text-align: center; min-width: 120px; }
+        .summary-box .label { font-size: 0.8rem; color: #888; display: block; margin-bottom: 0.3rem; }
+        .summary-box .value { font-size: 1.5rem; font-weight: 700; color: #f8f8f2; }
+        .section-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(139,233,253,0.12); border-radius: 14px; padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
+        .section-card h2 { font-size: 1.1rem; color: var(--neon-cyan, #8be9fd); margin: 0 0 0.75rem; }
+        .weak-item { display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); }
+        .weak-item:last-child { border-bottom: none; }
+        .weak-item .topic { color: #f8f8f2; }
+        .weak-item .count { color: #ff5555; font-weight: 600; font-size: 0.9rem; }
+        .suggestion-list { list-style: none; padding: 0; margin: 0; }
+        .suggestion-list li { padding: 0.45rem 0; padding-left: 1.4rem; position: relative; color: #ccc; font-size: 0.95rem; }
+        .suggestion-list li::before { content: "💡"; position: absolute; left: 0; }
+        .empty-msg { color: #666; font-style: italic; }
+        .result-actions { display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap; }
+    </style>
+</head>
+<body>
+    <div class="container result-container">
+        <h1 class="result-title">{{ module }}</h1>
+        <p class="result-subtitle">{{ 'Quiz Mode' if mode == 'quiz' else 'Scenario Play' }} — Results</p>
+
+        <!-- Score Ring -->
+        <div class="score-ring-wrap">
+            <div class="score-ring">
+                <svg viewBox="0 0 180 180">
+                    <circle class="score-ring__bg" cx="90" cy="90" r="78" />
+                    <circle class="score-ring__bar {{ 'good' if score > 70 else 'mid' if score > 40 else 'bad' }}"
+                            cx="90" cy="90" r="78"
+                            id="scoreBar" />
+                </svg>
+                <div class="score-number">
+                    <span class="big" id="scoreCounter">0</span>
+                    <span class="unit">%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Risk Chip -->
+        <div style="text-align:center;">
+            <span class="risk-chip {{ 'good' if score > 70 else 'mid' if score > 40 else 'bad' }}">{{ risk }}</span>
+        </div>
+
+        <!-- Summary -->
+        <div class="summary-row">
+            <div class="summary-box">
+                <span class="label">Total</span>
+                <span class="value">{{ total }}</span>
+            </div>
+            <div class="summary-box">
+                <span class="label">Correct</span>
+                <span class="value" style="color:#50fa7b;">{{ correct }}</span>
+            </div>
+            <div class="summary-box">
+                <span class="label">Wrong</span>
+                <span class="value" style="color:#ff5555;">{{ wrong }}</span>
+            </div>
+        </div>
+
+        <!-- Weak Areas -->
+        <div class="section-card">
+            <h2>⚠ Weak Areas</h2>
+            {% if weak_areas %}
+                {% for topic, count in weak_areas.items() %}
+                <div class="weak-item">
+                    <span class="topic">{{ topic }}</span>
+                    <span class="count">{{ count }} mistake{{ 's' if count != 1 else '' }}</span>
+                </div>
+                {% endfor %}
+            {% else %}
+                <p class="empty-msg">No weak areas — excellent work!</p>
+            {% endif %}
+        </div>
+
+        <!-- Suggestions -->
+        <div class="section-card">
+            <h2>💡 Suggestions</h2>
+            {% if suggestions %}
+            <ul class="suggestion-list">
+                {% for tip in suggestions %}
+                <li>{{ tip }}</li>
+                {% endfor %}
+            </ul>
+            {% else %}
+                <p class="empty-msg">Keep practicing and stay alert.</p>
+            {% endif %}
+        </div>
+
+        <!-- Actions -->
+        <div class="result-actions">
+            <a href="{{ url_for('dashboard') }}" class="btn">Return to Dashboard</a>
+            <a href="{{ url_for('history') }}" class="btn btn-secondary">View History</a>
+        </div>
+    </div>
+
+    <script>
+        const target = {{ score }};
+        const bar = document.getElementById('scoreBar');
+        const counter = document.getElementById('scoreCounter');
+        const r = 78;
+        const C = 2 * Math.PI * r;
+        bar.style.strokeDasharray = C + ' ' + C;
+        bar.style.strokeDashoffset = C;
+        bar.style.transform = 'rotate(-90deg)';
+        bar.style.transformOrigin = '50% 50%';
+
+        let cur = 0;
+        const step = Math.max(1, Math.ceil(target / 60));
+        const iv = setInterval(() => {
+            cur += step;
+            if (cur >= target) { cur = target; clearInterval(iv); }
+            counter.textContent = cur;
+            bar.style.strokeDashoffset = C - (cur / 100) * C;
+        }, 18);
+    </script>
+</body>
+</html>

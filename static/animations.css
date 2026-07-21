@@ -1,0 +1,195 @@
+/* Modern Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+    }
+    50% {
+        box-shadow: 0 5px 40px rgba(102, 126, 234, 0.5);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Apply animations to UI elements */
+.landing-card {
+    animation: slideUp 0.6s ease-out 0.2s both;
+}
+
+.module-card {
+    animation: slideIn 0.5s ease-out;
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.question-card {
+    animation: slideIn 0.4s ease-out;
+}
+
+.scenario-card {
+    animation: scaleIn 0.4s ease-out;
+}
+
+.btn {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Progress bar enhancement */
+.progress-bar {
+    background: linear-gradient(90deg, rgba(79, 172, 254, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%);
+}
+
+.progress-fill {
+    background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+    box-shadow: 0 0 20px rgba(67, 233, 123, 0.4);
+}
+
+/* Enhanced game elements */
+.game-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.game-buttons .btn {
+    flex: 1;
+    min-width: 150px;
+    padding: 16px 32px;
+    font-size: 1rem;
+}
+
+/* Decision buttons */
+.decision-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem !important;
+    }
+    
+    h2 {
+        font-size: 1.8rem !important;
+    }
+    
+    h3 {
+        font-size: 1.2rem !important;
+    }
+    
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .module-card {
+        padding: 2rem;
+    }
+    
+    .btn {
+        width: 100%;
+        padding: 12px 24px;
+    }
+    
+    .mode-buttons {
+        flex-direction: column;
+    }
+    
+    .mode-buttons .btn {
+        width: 100%;
+    }
+    
+    .game-buttons {
+        flex-direction: column;
+    }
+    
+    .game-buttons .btn {
+        width: 100%;
+    }
+    
+    .decision-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem !important;
+    }
+    
+    .landing-card {
+        padding: 1.5rem;
+    }
+    
+    .container {
+        padding: 1rem;
+    }
+    
+    .progress-section {
+        margin-bottom: 1.5rem;
+    }
+}

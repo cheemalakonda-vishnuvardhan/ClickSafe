@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You click a link to log into your bank. The URL shows 'www.bankofamerica-login.com' instead of 'www.bankofamerica.com'. What is the most likely reason?",
+        "options": [
+            "The bank has created a dedicated domain strictly for secure logins",
+            "It is a fraudulent typosquatting domain designed to steal credentials",
+            "The bank's primary domain is currently down for maintenance",
+            "Your browser automatically shortened the URL for faster loading"
+        ],
+        "correct": "It is a fraudulent typosquatting domain designed to steal credentials",
+        "explanation": "Scammers register domains that look similar to official ones (lookalike domains) to deceive users into entering their credentials."
+    },
+    {
+        "question": "You visit a shopping website that displays a padlock icon in the browser address bar, indicating HTTPS. Does this guarantee the website is legitimate and safe?",
+        "options": [
+            "Yes, the padlock means the site is officially verified by the government",
+            "No, it only means the connection between you and the site is encrypted",
+            "Yes, scammers cannot obtain SSL certificates for fraudulent websites",
+            "No, the padlock indicates that your local antivirus is currently turned off"
+        ],
+        "correct": "No, it only means the connection between you and the site is encrypted",
+        "explanation": "HTTPS encrypts data in transit. It does not verify the website owner's integrity. Many phishing sites use HTTPS to appear legitimate."
+    },
+    {
+        "question": "While browsing a news site, a pop-up suddenly appears warning that your computer is infected with a virus and instructing you to call a toll-free number. What should you do?",
+        "options": [
+            "Call the number immediately before the virus deletes your hard drive",
+            "Download the recommended antivirus software linked in the pop-up",
+            "Close the browser window or tab immediately without clicking anything",
+            "Provide your email address to the pop-up to receive a diagnostic report"
+        ],
+        "correct": "Close the browser window or tab immediately without clicking anything",
+        "explanation": "This is a scareware pop-up designed to trick you into calling a fake tech support center or downloading malware."
+    },
+    {
+        "question": "You want to buy a popular pair of shoes online. You find a site offering them for 80% less than any other retailer. The site only accepts cryptocurrency. What is the risk?",
+        "options": [
+            "The site is likely a scam designed to steal your cryptocurrency",
+            "The shoes are legitimate but will take several months to be delivered",
+            "Cryptocurrency transactions are fully refundable if the shoes are fake",
+            "The site is bypassing international import tariffs legally"
+        ],
+        "correct": "The site is likely a scam designed to steal your cryptocurrency",
+        "explanation": "Extremely low prices combined with untraceable payment methods (like crypto or wire transfers) are classic signs of an e-commerce scam."
+    },
+    {
+        "question": "You navigate to a website and your browser displays a prominent warning screen stating 'Your connection is not private' (NET::ERR_CERT_AUTHORITY_INVALID). What should you do?",
+        "options": [
+            "Click 'Advanced' and proceed to the website anyway to view the content",
+            "Refresh the page repeatedly until the warning message disappears",
+            "Do not proceed; the warning indicates the connection may be intercepted",
+            "Disable your browser's security settings temporarily to bypass the warning"
+        ],
+        "correct": "Do not proceed; the warning indicates the connection may be intercepted",
+        "explanation": "This warning means the site's SSL certificate is invalid or forged, which is common in Man-in-the-Middle attacks or malicious sites."
+    },
+    {
+        "question": "A website asks you to enable push notifications to 'prove you are not a robot' before you can view an article. Why is this dangerous?",
+        "options": [
+            "Push notifications will rapidly drain your computer's battery power",
+            "The site can continuously send malicious links and fake alerts to your desktop",
+            "It will automatically give the website access to your computer's webcam",
+            "The notifications will block all incoming emails from reaching your inbox"
+        ],
+        "correct": "The site can continuously send malicious links and fake alerts to your desktop",
+        "explanation": "Malicious sites abuse browser notifications to serve adware, fake virus alerts, and phishing links directly to your operating system."
+    },
+    {
+        "question": "You are reading a blog, and a link says 'Click here for the full report.' When you hover your mouse over the link, the destination URL shown in the bottom corner of your browser looks suspicious. What is the safest action?",
+        "options": [
+            "Click the link to verify if the destination is actually dangerous",
+            "Do not click the link, as the hover preview reveals the true destination",
+            "Right-click the link and select 'Open in New Window' for safety",
+            "Assume your browser's built-in security will block it if it is malicious"
+        ],
+        "correct": "Do not click the link, as the hover preview reveals the true destination",
+        "explanation": "Hovering (without clicking) is a critical technique to inspect the actual URL behind hyperlink text, allowing you to spot malicious destinations."
+    },
+    {
+        "question": "You land on a website that looks exactly like your webmail provider, but the URL is an IP address (e.g., http://192.168.1.50) instead of a domain name. What does this indicate?",
+        "options": [
+            "The provider is performing a DNS upgrade and using direct IP routing",
+            "It is highly likely a phishing page attempting to steal your login credentials",
+            "Your local internet service provider is caching the website for faster access",
+            "The website is utilizing a more secure, encrypted server infrastructure"
+        ],
+        "correct": "It is highly likely a phishing page attempting to steal your login credentials",
+        "explanation": "Legitimate major services use registered domain names. IP addresses in the URL bar often indicate a hastily deployed phishing server."
+    },
+    {
+        "question": "A website offers a free movie download but requires you to install a specific 'video player plugin' first. What is the most probable outcome of installing it?",
+        "options": [
+            "You will be able to watch the movie in high definition immediately",
+            "The plugin will optimize your browser for all future video streaming",
+            "You will inadvertently install adware, spyware, or a malicious trojan",
+            "Your browser will permanently disable all other video playing extensions"
+        ],
+        "correct": "You will inadvertently install adware, spyware, or a malicious trojan",
+        "explanation": "Fake required plugins or codecs are a primary method attackers use to trick users into voluntarily installing malware."
+    },
+    {
+        "question": "When creating an account on a new, unverified forum, why should you avoid using your primary email address and primary password?",
+        "options": [
+            "The forum will likely reject passwords that are overly complex",
+            "If the forum is breached or malicious, your primary credentials are compromised",
+            "Primary email addresses often block registration confirmation emails",
+            "It is illegal to use the same email address on multiple online platforms"
+        ],
+        "correct": "If the forum is breached or malicious, your primary credentials are compromised",
+        "explanation": "Unverified sites have poor security. If they are breached, attackers will use your email and password to attempt credential stuffing on other sites."
+    },
+    {
+        "question": "You see a sponsored ad on a search engine for your bank. The ad appears at the very top of the results. Is it safe to click?",
+        "options": [
+            "Yes, search engines meticulously verify the safety of all sponsored advertisements",
+            "No, scammers frequently purchase ads to direct users to fake phishing websites",
+            "Yes, sponsored ads always route through a secure government-monitored proxy",
+            "No, clicking sponsored ads will charge a small fee to your bank account"
+        ],
+        "correct": "No, scammers frequently purchase ads to direct users to fake phishing websites",
+        "explanation": "Attackers buy ad space on search engines for keywords like 'Bank Login' to place their phishing sites above the legitimate search results."
+    },
+    {
+        "question": "What is the primary function of a 'Cookie Banner' that appears when you first visit a website?",
+        "options": [
+            "To ask permission to track your browsing behavior and store local data",
+            "To verify that your browser is updated to the latest security version",
+            "To automatically encrypt all communications between you and the website",
+            "To prompt you to download the website's dedicated mobile application"
+        ],
+        "correct": "To ask permission to track your browsing behavior and store local data",
+        "explanation": "Cookie banners are a privacy requirement (like GDPR) requesting your consent to use tracking cookies, which monitor your activity across the web."
+    },
+    {
+        "question": "You are on a legitimate news website, but an advertisement on the page suddenly redirects your browser to a 'You have won a prize' page. What is this called?",
+        "options": [
+            "A standard promotional campaign authorized by the news website",
+            "A Malvertising attack utilizing compromised ad networks to force redirects",
+            "A browser feature designed to highlight targeted marketing offers",
+            "A legitimate survey requested by your internet service provider"
+        ],
+        "correct": "A Malvertising attack utilizing compromised ad networks to force redirects",
+        "explanation": "Malvertising injects malicious code into legitimate advertising networks, causing unauthorized redirects even on safe websites."
+    },
+    {
+        "question": "Why is it important to keep your web browser and its extensions updated to the latest versions?",
+        "options": [
+            "Updates prevent the browser from consuming too much computer memory",
+            "Updates patch known security vulnerabilities that attackers can exploit",
+            "Updates ensure the browser interface looks modern and aesthetically pleasing",
+            "Updates legally transfer liability for any cyberattacks to the browser developer"
+        ],
+        "correct": "Updates patch known security vulnerabilities that attackers can exploit",
+        "explanation": "Outdated browsers contain known flaws that malicious websites can exploit automatically just by you visiting the page (drive-by downloads)."
+    },
+    {
+        "question": "A site asks you to 'Sign in with Google' or 'Sign in with Facebook'. Which of the following is a security benefit of using this OAuth method instead of creating a new password?",
+        "options": [
+            "The website gains full access to all your private emails and messages",
+            "You do not have to create and memorize a new password for the specific site",
+            "It permanently prevents the website from sending you promotional emails",
+            "The website's server directly stores a copy of your Google or Facebook password"
+        ],
+        "correct": "You do not have to create and memorize a new password for the specific site",
+        "explanation": "OAuth allows you to authenticate without sharing a password with the new site. However, you must carefully review what data permissions you are granting."
+    },
+    {
+        "question": "You are checking out on an e-commerce site. Which indicator is crucial before entering your credit card information?",
+        "options": [
+            "The website features a '100% Secure' badge image in the footer",
+            "The URL begins with HTTPS, and the domain name is correct and verified",
+            "The website requires you to create an account before proceeding to payment",
+            "The payment page uses a variety of bright colors and large fonts"
+        ],
+        "correct": "The URL begins with HTTPS, and the domain name is correct and verified",
+        "explanation": "Always verify you are on the correct domain (not a typo) and that the connection is encrypted (HTTPS) before entering financial data."
+    },
+    {
+        "question": "What is a 'Drive-by Download' attack?",
+        "options": [
+            "A situation where malware is downloaded automatically just by visiting a compromised website",
+            "An attack where a hacker steals your laptop while you are working in a coffee shop",
+            "A technique where you must actively click 'Download' multiple times to get the file",
+            "A process of transferring large files to a USB drive while driving in a vehicle"
+        ],
+        "correct": "A situation where malware is downloaded automatically just by visiting a compromised website",
+        "explanation": "Drive-by downloads exploit browser vulnerabilities to silently install malware in the background without requiring the user to click anything."
+    },
+    {
+        "question": "You receive a browser alert that a website you are trying to visit is 'Deceptive' or 'Dangerous'. What mechanism likely triggered this alert?",
+        "options": [
+            "Your internet service provider is attempting to censor specific online content",
+            "A built-in browser service, like Google Safe Browsing, detected known threats",
+            "The website's administrator forgot to pay their annual domain registration fee",
+            "Your computer's physical firewall is malfunctioning and blocking traffic"
+        ],
+        "correct": "A built-in browser service, like Google Safe Browsing, detected known threats",
+        "explanation": "Modern browsers maintain lists of known phishing and malware sites and will block access to protect users from known threats."
+    },
+    {
+        "question": "Which of the following browser extensions poses the greatest security and privacy risk?",
+        "options": [
+            "A reputable ad-blocker downloaded from the official browser extension store",
+            "A password manager extension from a well-known, audited security company",
+            "A free 'VPN' extension from an unknown developer with broad permissions",
+            "A grammar checking tool that only operates on designated writing websites"
+        ],
+        "correct": "A free 'VPN' extension from an unknown developer with broad permissions",
+        "explanation": "Malicious or poorly vetted extensions can track all your browsing data, inject ads, or steal credentials. Always verify the developer."
+    },
+    {
+        "question": "You mistype a popular website URL (e.g., facebok.com instead of facebook.com) and land on a page claiming your computer is infected. What is this technique called?",
+        "options": [
+            "Domain Spoofing",
+            "Typosquatting",
+            "Search Engine Optimization",
+            "Cross-Site Scripting"
+        ],
+        "correct": "Typosquatting",
+        "explanation": "Typosquatting involves registering common misspellings of popular domains to capture traffic from users who make typing errors."
+    }
+]

@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You receive an urgent email from your CEO asking you to buy gift cards for client rewards. The sender address looks correct. What should you do?",
+        "options": [
+            "Purchase the gift cards immediately to comply with the urgent request",
+            "Reply to the email asking for confirmation of the specific amount",
+            "Verify the request by contacting the CEO through a different channel",
+            "Forward the email to the entire company to ask if it is legitimate"
+        ],
+        "correct": "Verify the request by contacting the CEO through a different channel",
+        "explanation": "Business Email Compromise (BEC) often spoofs executive accounts. Out-of-band verification (like a phone call) is critical before transferring funds."
+    },
+    {
+        "question": "An email from 'IT Support' warns that your mailbox is full and provides a link to upgrade storage. The link goes to 'microsoft-update-portal.com'. How do you proceed?",
+        "options": [
+            "Click the link and enter your credentials to avoid losing new emails",
+            "Hover over the link, identify the unofficial domain, and report it",
+            "Reply to IT Support asking them to increase the quota automatically",
+            "Delete your older emails to free up space without clicking the link"
+        ],
+        "correct": "Hover over the link, identify the unofficial domain, and report it",
+        "explanation": "Phishing emails create urgency. Inspecting the URL reveals it is a lookalike domain, not the official corporate or Microsoft service."
+    },
+    {
+        "question": "You receive an invoice for a software subscription you don't recognize. An attached PDF is named 'Invoice_Overdue.pdf'. What is the safest action?",
+        "options": [
+            "Open the PDF to see if the invoice belongs to another department",
+            "Forward the email to the finance team asking them to pay the bill",
+            "Do not open the attachment and contact the vendor independently",
+            "Download the PDF to your desktop and scan it with antivirus software"
+        ],
+        "correct": "Do not open the attachment and contact the vendor independently",
+        "explanation": "Unexpected attachments are a primary vector for malware and ransomware. Never open them; verify the claim independently."
+    },
+    {
+        "question": "A recruiter reaches out on LinkedIn and asks you to email your resume to a Gmail address. Why should you be cautious?",
+        "options": [
+            "Gmail limits the file size of attachments sent from corporate domains",
+            "Legitimate corporate recruiters usually use company email domains",
+            "Resumes sent to public email domains are automatically rejected",
+            "LinkedIn requires all hiring communication to stay on their platform"
+        ],
+        "correct": "Legitimate corporate recruiters usually use company email domains",
+        "explanation": "While some startups use Gmail, established companies use corporate domains. A free email address is a common sign of a recruitment scam."
+    },
+    {
+        "question": "You find an email in your spam folder from your bank claiming your account is locked. The email looks very authentic. What should you do?",
+        "options": [
+            "Move the email to your inbox so the links will function correctly",
+            "Click the 'Unlock Account' button and provide your security answers",
+            "Navigate manually to your bank's official website and log in to check",
+            "Reply to the email requesting more details about the account lockout"
+        ],
+        "correct": "Navigate manually to your bank's official website and log in to check",
+        "explanation": "Emails in spam are likely malicious. Manual navigation ensures you access the legitimate site rather than a phishing page."
+    },
+    {
+        "question": "An email arrives with the subject 'Re: Project Update' from a vendor, but you haven't discussed a project with them recently. What is the likely tactic?",
+        "options": [
+            "The vendor's email server is malfunctioning and sending old drafts",
+            "The attacker is using 'Re:' to bypass spam filters and build false trust",
+            "Your email client accidentally merged two different conversation threads",
+            "The vendor sent the email to the wrong person in your organization"
+        ],
+        "correct": "The attacker is using 'Re:' to bypass spam filters and build false trust",
+        "explanation": "Adding 'Re:' to the subject line tricks victims into thinking they are part of an ongoing, legitimate conversation."
+    },
+    {
+        "question": "You receive a document shared via Google Drive from an unknown person. The notification email looks genuine. What is the risk?",
+        "options": [
+            "The document could contain malicious links bypassing email scanners",
+            "Opening the document will automatically give them access to your Drive",
+            "Google Drive notifications are never sent to external email addresses",
+            "The email will consume a large amount of your cloud storage quota"
+        ],
+        "correct": "The document could contain malicious links bypassing email scanners",
+        "explanation": "Attackers use legitimate cloud services to host phishing documents, evading traditional email security filters."
+    },
+    {
+        "question": "An email asks you to review a secure message and requires you to log in with your Microsoft 365 credentials. The URL is 'secure-message-viewer.net'. What is this?",
+        "options": [
+            "A standard enterprise encryption portal for confidential documents",
+            "A credential harvesting site designed to steal your login password",
+            "A multi-factor authentication prompt triggered by your IT team",
+            "An expired link that will redirect to the corporate homepage"
+        ],
+        "correct": "A credential harvesting site designed to steal your login password",
+        "explanation": "Legitimate Microsoft logins occur on microsoft.com domains. Third-party domains asking for M365 credentials are phishing sites."
+    },
+    {
+        "question": "Why is it dangerous to click 'Unsubscribe' in an unsolicited spam email?",
+        "options": [
+            "It will immediately download a malicious executable to your computer",
+            "It confirms to the attacker that your email address is active and monitored",
+            "It automatically subscribes you to hundreds of other mailing lists",
+            "It causes your email client to crash and require a system restart"
+        ],
+        "correct": "It confirms to the attacker that your email address is active and monitored",
+        "explanation": "Clicking links in spam validates your email, making you a target for future attacks. Use your email client's block feature instead."
+    },
+    {
+        "question": "You see an email from your manager requesting a password reset for a shared service, but the reply-to address is different from the sender address. What does this mean?",
+        "options": [
+            "The manager is emailing you from their personal mobile device",
+            "The email client is experiencing synchronization delays with the server",
+            "It is a spoofing attack directing your reply to the attacker's inbox",
+            "The shared service automatically changes the reply-to address"
+        ],
+        "correct": "It is a spoofing attack directing your reply to the attacker's inbox",
+        "explanation": "Mismatched sender and reply-to addresses are classic signs of spoofing, ensuring any information you send goes to the attacker."
+    },
+    {
+        "question": "An email contains a link to a news article about your company. You hover over it, and the URL is a shortened link (e.g., bit.ly/3xyz). What is the safest action?",
+        "options": [
+            "Click the link, as URL shorteners are standard practice in newsletters",
+            "Use a link expansion tool or search for the news article independently",
+            "Forward the email to a personal device and open the link there",
+            "Reply to the sender asking them to send the full, unshortened URL"
+        ],
+        "correct": "Use a link expansion tool or search for the news article independently",
+        "explanation": "URL shorteners hide the true destination. Expanding the link safely or searching independently prevents you from landing on a malicious site."
+    },
+    {
+        "question": "What is the primary purpose of Domain-based Message Authentication, Reporting, and Conformance (DMARC)?",
+        "options": [
+            "To encrypt the contents of an email so it cannot be read in transit",
+            "To compress large attachments to ensure they do not bounce back",
+            "To verify the sender's identity and prevent email spoofing attacks",
+            "To automatically organize incoming emails into specific folders"
+        ],
+        "correct": "To verify the sender's identity and prevent email spoofing attacks",
+        "explanation": "DMARC uses SPF and DKIM protocols to authenticate emails, ensuring attackers cannot spoof domains that implement strict policies."
+    },
+    {
+        "question": "You receive a frantic email from a colleague traveling abroad, claiming they were robbed and need you to wire money. What is the best response?",
+        "options": [
+            "Wire the money immediately to the provided account to assist them",
+            "Reply to the email asking for a photo of the police report as proof",
+            "Contact the colleague via phone or a messaging app to verify the claim",
+            "Ignore the email completely as it is definitely a phishing scam"
+        ],
+        "correct": "Contact the colleague via phone or a messaging app to verify the claim",
+        "explanation": "This is a common 'traveler emergency' scam. Always use an alternative, established communication method to verify urgent requests."
+    },
+    {
+        "question": "An email attachment is a ZIP file named 'Q3_Bonus_Details.zip'. You aren't expecting a bonus. What is the most significant risk of extracting this file?",
+        "options": [
+            "The ZIP file may contain an executable script that installs malware",
+            "Extracting the file will alert your HR department to your actions",
+            "The file will consume excessive memory and crash your computer",
+            "The ZIP format automatically disables your local antivirus software"
+        ],
+        "correct": "The ZIP file may contain an executable script that installs malware",
+        "explanation": "ZIP files can hide malicious executables (.exe, .vbs) that bypass basic email filters. Never open unexpected archives."
+    },
+    {
+        "question": "A supplier emails you stating their bank account details have changed for future invoice payments. What is the mandatory next step?",
+        "options": [
+            "Update the banking details in your system to ensure prompt payment",
+            "Call the supplier using a known, trusted phone number to confirm the change",
+            "Reply to the email asking for a signed letterhead confirming the new details",
+            "Wait until the next invoice arrives and pay using the new account details"
+        ],
+        "correct": "Call the supplier using a known, trusted phone number to confirm the change",
+        "explanation": "Invoice fraud occurs when attackers intercept or spoof emails. Any change to financial details must be verified out-of-band."
+    },
+    {
+        "question": "You receive a notification that a package delivery failed, with a link to reschedule. You are not expecting a package. What is the likely intent?",
+        "options": [
+            "A legitimate courier error attempting to reach the wrong recipient",
+            "A phishing attempt to steal personal information or payment details",
+            "An automated marketing email promoting a new delivery service",
+            "A system alert from your company's internal mailroom department"
+        ],
+        "correct": "A phishing attempt to steal personal information or payment details",
+        "explanation": "Fake delivery notifications create curiosity or urgency, leading victims to fake portals that harvest credit card or credential data."
+    },
+    {
+        "question": "What indicates that an email claiming to be from a major streaming service is likely a phishing attempt?",
+        "options": [
+            "The email uses your actual first and last name in the greeting",
+            "The message contains generic greetings like 'Dear Customer' and spelling errors",
+            "The email includes high-quality graphics and official company logos",
+            "The message was delivered directly to your primary inbox folder"
+        ],
+        "correct": "The message contains generic greetings like 'Dear Customer' and spelling errors",
+        "explanation": "Legitimate companies usually personalize communications. Generic greetings, poor grammar, and spelling errors are strong indicators of phishing."
+    },
+    {
+        "question": "Your CEO sends an email late on a Friday asking for your cell phone number to discuss a highly confidential project. Why is this suspicious?",
+        "options": [
+            "CEOs typically use landline phones for confidential project discussions",
+            "Attackers use executive impersonation to move communication to unmonitored SMS",
+            "Confidential projects must be discussed via encrypted corporate email only",
+            "The CEO should already have access to the corporate employee directory"
+        ],
+        "correct": "Attackers use executive impersonation to move communication to unmonitored SMS",
+        "explanation": "Moving the conversation to SMS bypasses corporate security controls and makes it easier for the attacker to execute fraud."
+    },
+    {
+        "question": "An email warning you of a 'security violation' threatens to suspend your account within 24 hours if you don't click a link. What psychological tactic is used here?",
+        "options": [
+            "Curiosity, encouraging you to learn more about the security violation",
+            "Urgency and fear, pressuring you to act quickly without verifying",
+            "Authority, leveraging the power of the IT security department",
+            "Greed, offering you a reward for completing the security check"
+        ],
+        "correct": "Urgency and fear, pressuring you to act quickly without verifying",
+        "explanation": "Phishers use artificial deadlines and threats to cause panic, hoping the victim clicks the link before evaluating the situation logically."
+    },
+    {
+        "question": "What is the most effective technical control an organization can deploy to prevent employees from entering credentials on a phishing site?",
+        "options": [
+            "Implementing a strict password complexity and rotation policy",
+            "Installing anti-malware software on all employee mobile devices",
+            "Using hardware security keys (FIDO2) for Multi-Factor Authentication",
+            "Increasing the frequency of simulated phishing training campaigns"
+        ],
+        "correct": "Using hardware security keys (FIDO2) for Multi-Factor Authentication",
+        "explanation": "Hardware keys are phishing-resistant. Even if a user is tricked into visiting a fake site, the key will not authenticate to the wrong domain."
+    }
+]

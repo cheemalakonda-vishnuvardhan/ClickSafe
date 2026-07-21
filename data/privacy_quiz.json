@@ -1,0 +1,222 @@
+[
+    {
+        "question": "You download a simple flashlight app on your smartphone, but it requests permission to access your contacts, location, and microphone. What should you do?",
+        "options": [
+            "Grant the permissions, as modern apps require them to function efficiently",
+            "Deny the permissions and uninstall the app; it is likely over-collecting data",
+            "Grant the permissions temporarily and revoke them later in settings",
+            "Contact the developer to ask why the permissions are necessary"
+        ],
+        "correct": "Deny the permissions and uninstall the app; it is likely over-collecting data",
+        "explanation": "Apps should only request permissions strictly necessary for their function. A flashlight does not need your contacts or location. This is a privacy violation."
+    },
+    {
+        "question": "A website prompts you to 'Accept All Cookies' to continue reading an article. What is the privacy implication of clicking 'Accept All'?",
+        "options": [
+            "It allows the site and its third-party partners to track your browsing behavior across the internet",
+            "It encrypts your connection, preventing hackers from stealing your passwords",
+            "It permanently deletes your browsing history when you close the tab",
+            "It blocks all advertisements from displaying on the website"
+        ],
+        "correct": "It allows the site and its third-party partners to track your browsing behavior across the internet",
+        "explanation": "Accepting tracking cookies allows advertising networks to build a profile of your interests, location, and habits across multiple websites."
+    },
+    {
+        "question": "You are filling out a warranty registration card for a new blender. It asks for your income bracket, marital status, and home ownership status. What is the best practice?",
+        "options": [
+            "Fill out all the fields accurately to ensure the warranty is valid",
+            "Provide fake information to confuse the company's marketing database",
+            "Only provide the essential information required to activate the warranty (e.g., name, serial number)",
+            "Do not fill out the card at all; warranties are activated automatically"
+        ],
+        "correct": "Only provide the essential information required to activate the warranty (e.g., name, serial number)",
+        "explanation": "Companies collect excessive demographic data for marketing and resale. You are not obligated to provide unnecessary personal information for a warranty."
+    },
+    {
+        "question": "What is the primary privacy benefit of using a privacy-focused search engine like DuckDuckGo instead of Google?",
+        "options": [
+            "DuckDuckGo provides significantly faster search result loading times",
+            "DuckDuckGo does not track your search history or build a personal profile on you",
+            "DuckDuckGo automatically blocks all malicious websites from appearing in results",
+            "DuckDuckGo encrypts your entire hard drive while you are searching"
+        ],
+        "correct": "DuckDuckGo does not track your search history or build a personal profile on you",
+        "explanation": "Mainstream search engines track queries to serve targeted ads. Privacy-focused engines do not store IP addresses or search histories."
+    },
+    {
+        "question": "You notice an advertisement on a website for a pair of shoes you were just talking about aloud with a friend, but you never searched for them online. What is the most likely explanation?",
+        "options": [
+            "Your smartphone's microphone is actively recording and transmitting your conversations",
+            "It is a coincidence resulting from predictive algorithms analyzing your browsing history and demographic data",
+            "The website hacked your webcam and read your lips during the conversation",
+            "Your friend immediately searched for the shoes and the network linked your devices"
+        ],
+        "correct": "It is a coincidence resulting from predictive algorithms analyzing your browsing history and demographic data",
+        "explanation": "While it feels like listening, it's usually highly sophisticated profiling. Networks analyze your age, location, friends' searches, and past behavior to predict interests."
+    },
+    {
+        "question": "When setting up a new smart TV, you are asked to enable 'Automatic Content Recognition (ACR)'. What does this feature do?",
+        "options": [
+            "It automatically adjusts the screen brightness based on the room's lighting",
+            "It tracks exactly what you watch, including cable and DVDs, and sends data to advertisers",
+            "It uses a camera to recognize who is in the room and load their profile",
+            "It automatically detects and blocks pirated movies from playing"
+        ],
+        "correct": "It tracks exactly what you watch, including cable and DVDs, and sends data to advertisers",
+        "explanation": "ACR analyzes the pixels on your screen to identify what you are watching, allowing TV manufacturers to sell your viewing habits to marketers."
+    },
+    {
+        "question": "You are disposing of an old computer. What is the most effective way to ensure your personal files cannot be recovered?",
+        "options": [
+            "Move all personal files to the Recycle Bin and empty it",
+            "Format the hard drive using the quick format option in the operating system",
+            "Use specialized software to securely wipe the drive, or physically destroy the drive",
+            "Delete the user account profile from the operating system settings"
+        ],
+        "correct": "Use specialized software to securely wipe the drive, or physically destroy the drive",
+        "explanation": "Deleting or formatting only removes the pointers to the files. The data remains on the disk and can be easily recovered without a secure wipe."
+    },
+    {
+        "question": "Why is 'Incognito Mode' or 'Private Browsing' widely misunderstood regarding privacy?",
+        "options": [
+            "It encrypts your traffic, making it impossible for hackers to intercept",
+            "It prevents the browser from saving local history, but your ISP and websites can still track you",
+            "It automatically blocks all tracking cookies and malicious advertisements",
+            "It routes your traffic through a VPN, hiding your physical location"
+        ],
+        "correct": "It prevents the browser from saving local history, but your ISP and websites can still track you",
+        "explanation": "Incognito mode only hides your activity from other people using the same computer. It provides zero anonymity on the internet."
+    },
+    {
+        "question": "You receive a privacy policy update email from a service you use. It states they are changing to an 'opt-out' model for data sharing. What does this mean?",
+        "options": [
+            "They will not share your data unless you explicitly give them permission",
+            "They will share your data by default unless you actively navigate their settings to stop them",
+            "They are completely stopping all data sharing with third parties immediately",
+            "They are legally required to delete all your previously collected data"
+        ],
+        "correct": "They will share your data by default unless you actively navigate their settings to stop them",
+        "explanation": "Opt-out models assume consent. If you do not take action to change your settings, your data will be shared or sold."
+    },
+    {
+        "question": "What is 'Data Brokering'?",
+        "options": [
+            "The illegal process of hacking databases to steal credit card numbers",
+            "The legal industry of collecting, aggregating, and selling personal information to third parties",
+            "A security technique used to encrypt data before transferring it over the internet",
+            "The process of backing up corporate data to off-site secure servers"
+        ],
+        "correct": "The legal industry of collecting, aggregating, and selling personal information to third parties",
+        "explanation": "Data brokers scrape public records, buy purchase histories, and aggregate tracking data to build and sell comprehensive profiles of individuals."
+    },
+    {
+        "question": "You install a smart thermostat in your home. From a privacy perspective, what is the primary concern?",
+        "options": [
+            "The thermostat will consume too much electricity on your Wi-Fi network",
+            "It collects data on when you are home, asleep, or away, revealing your daily routines",
+            "It will interfere with the radio signals of your other smart home devices",
+            "It automatically adjusts the temperature to settings preferred by the manufacturer"
+        ],
+        "correct": "It collects data on when you are home, asleep, or away, revealing your daily routines",
+        "explanation": "IoT devices collect massive amounts of behavioral data. A smart thermostat knows exactly when your house is empty, which is highly sensitive information."
+    },
+    {
+        "question": "What is the purpose of End-to-End Encryption (E2EE) in messaging apps like Signal or WhatsApp?",
+        "options": [
+            "It ensures messages are delivered instantly without network delay",
+            "It encrypts the message so that only the sender and recipient can read it, not even the app provider",
+            "It automatically deletes messages after they have been read by the recipient",
+            "It compresses the messages to save data usage on mobile networks"
+        ],
+        "correct": "It encrypts the message so that only the sender and recipient can read it, not even the app provider",
+        "explanation": "E2EE ensures that the cryptographic keys to read the message exist only on the devices communicating. The server in the middle only sees scrambled ciphertext."
+    },
+    {
+        "question": "You are creating an account and must provide a phone number for verification. What is a privacy-conscious alternative to giving your primary cell number?",
+        "options": [
+            "Use a fake number like 555-0199 and hope they don't verify it",
+            "Use a secondary VoIP number (like Google Voice) specifically for online registrations",
+            "Provide the phone number of your workplace instead",
+            "Leave the field blank, as phone numbers are rarely mandatory"
+        ],
+        "correct": "Use a secondary VoIP number (like Google Voice) specifically for online registrations",
+        "explanation": "Using a secondary 'burner' or VoIP number protects your primary number from spam, data brokers, and SIM-swapping attacks."
+    },
+    {
+        "question": "Why is it a privacy risk to use a single email address for all your online activities (banking, social media, shopping, newsletters)?",
+        "options": [
+            "It increases the likelihood that your email provider will charge you for storage space",
+            "If one site is breached, attackers can easily cross-reference your identity and target your other accounts",
+            "It causes your email application to load significantly slower due to volume",
+            "It violates the Terms of Service of most major email providers"
+        ],
+        "correct": "If one site is breached, attackers can easily cross-reference your identity and target your other accounts",
+        "explanation": "Using aliases or different emails compartmentalizes your identity. A single email acts as a universal identifier for tracking and credential stuffing."
+    },
+    {
+        "question": "A retail store asks for your zip code when you pay with cash. Why do they do this?",
+        "options": [
+            "To calculate the correct state sales tax for the transaction",
+            "To verify the authenticity of the cash you provided",
+            "To combine it with your name (if known) to identify your home address for marketing databases",
+            "To ensure the cash register software functions correctly"
+        ],
+        "correct": "To combine it with your name (if known) to identify your home address for marketing databases",
+        "explanation": "Stores use data appending. Even anonymous cash transactions can be linked to your identity if they gather partial information like a zip code."
+    },
+    {
+        "question": "You are reading the Privacy Policy of a new app. It states: 'We collect anonymized, aggregated data.' What does this generally mean?",
+        "options": [
+            "Your data is completely destroyed immediately after collection",
+            "Data is grouped with others and stripped of direct identifiers, though re-identification is sometimes possible",
+            "The app collects no data whatsoever from your device",
+            "Your data is fully encrypted and sent directly to government agencies"
+        ],
+        "correct": "Data is grouped with others and stripped of direct identifiers, though re-identification is sometimes possible",
+        "explanation": "While 'anonymized' sounds safe, advanced data science can often de-anonymize individuals by combining multiple 'anonymous' datasets."
+    },
+    {
+        "question": "What is 'Browser Fingerprinting'?",
+        "options": [
+            "A biometric security feature requiring a fingerprint scan to open the browser",
+            "A technique websites use to identify you based on unique configurations of your browser and device",
+            "A virus that steals the saved passwords from your browser's local storage",
+            "A feature that allows you to sync your bookmarks across multiple devices"
+        ],
+        "correct": "A technique websites use to identify you based on unique configurations of your browser and device",
+        "explanation": "Even if you block cookies, sites can identify you with high accuracy by analyzing your screen resolution, installed fonts, operating system, and browser version."
+    },
+    {
+        "question": "You download a health tracking app to monitor your daily steps. Why is the privacy policy of this specific type of app critically important?",
+        "options": [
+            "Health apps consume more battery power than other applications",
+            "Health data is highly sensitive, and many free apps sell this data to insurance companies or brokers",
+            "The app will require you to purchase expensive wearable hardware",
+            "Health apps are frequently targeted by ransomware gangs to lock your phone"
+        ],
+        "correct": "Health data is highly sensitive, and many free apps sell this data to insurance companies or brokers",
+        "explanation": "Data about your fitness, sleep, and heart rate is incredibly valuable. Many apps lack strict privacy controls and monetize this sensitive information."
+    },
+    {
+        "question": "What is the primary purpose of legislation like the GDPR (General Data Protection Regulation) or CCPA (California Consumer Privacy Act)?",
+        "options": [
+            "To mandate that all internet traffic must be encrypted by ISPs",
+            "To give consumers rights over their personal data, including the right to access and delete it",
+            "To outlaw the use of all targeted advertising on the internet",
+            "To create a centralized government database of all citizen internet activity"
+        ],
+        "correct": "To give consumers rights over their personal data, including the right to access and delete it",
+        "explanation": "These laws empower users by forcing companies to be transparent about data collection and offering mechanisms to opt-out or delete collected data."
+    },
+    {
+        "question": "You receive a marketing email. Instead of clicking the 'Unsubscribe' link, you mark it as 'Spam' in your email client. Why is this often better for your privacy?",
+        "options": [
+            "Unsubscribe links are illegal under modern privacy regulations",
+            "Clicking 'Unsubscribe' on malicious emails confirms your address is active; marking as spam trains your filter safely",
+            "Marking as spam automatically encrypts your entire inbox",
+            "Unsubscribe links charge a small fee to your internet service provider"
+        ],
+        "correct": "Clicking 'Unsubscribe' on malicious emails confirms your address is active; marking as spam trains your filter safely",
+        "explanation": "If the sender is unscrupulous, 'unsubscribing' verifies your email is monitored, increasing spam. The spam button safely blocks them."
+    }
+]

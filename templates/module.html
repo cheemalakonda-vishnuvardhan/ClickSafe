@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClickSafe | {{ module_name.capitalize() }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='animations.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header style="margin-bottom: 2rem; text-align: center;">
+            <h1 style="color: var(--neon-cyan); text-shadow: 0 0 15px var(--neon-cyan);">{{ module_name.replace('_', ' ').upper() }}</h1>
+            <div style="margin-top: 1rem;">
+                <p style="color: var(--neon-green); font-size: 1rem; text-shadow: 0 0 10px var(--neon-green);">INITIATE CYBER SECURITY SIMULATION</p>
+            </div>
+        </header>
+
+        {% if mode != 'game' %}
+        <!-- Progress Bar -->
+        <div class="progress-section">
+            <div class="progress-info">
+                <span class="progress-text">Question <span id="current-q">1</span> of <span id="total-q">{{ questions|length }}</span></span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+        {% endif %}
+
+        <!-- Main Question Container -->
+        {% if mode == 'game' %}
+        <div id="game-container" class="game-container">
+            {% if module_name == 'password' %}
+            <!-- Progress for password game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Level <span id="password-level">1</span> / <span id="password-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% elif module_name == 'email' %}
+            <!-- Progress for email game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Email <span id="email-level">1</span> / <span id="email-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% elif module_name == 'sms' %}
+            <!-- Progress for SMS game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Chat <span id="sms-level">1</span> / <span id="sms-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% elif module_name == 'call' %}
+            <!-- Progress for call game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Call <span id="call-level">1</span> / <span id="call-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% elif module_name == 'website' %}
+            <!-- Progress for website game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Website <span id="website-level">1</span> / <span id="website-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% elif module_name == 'link' %}
+            <!-- Progress for link game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Link <span id="link-level">1</span> / <span id="link-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% elif module_name == 'upi' %}
+            <!-- Progress for UPI game -->
+            <div class="progress-section" style="margin-bottom: 1rem;">
+                <div class="progress-info">
+                    <span class="progress-text">Scenario <span id="upi-level">1</span> / <span id="upi-total">{{ questions|length }}</span></span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            {% endif %}
+            <div class="score-display">
+                <span>Score: <span id="current-score">{{ session.upi_score if module_name == 'upi' and session.upi_score else session.website_score if module_name == 'website' and session.website_score else 0 }}</span></span>
+            </div>
+            <div id="story-pane" class="story-pane"></div>
+            <div id="module-ui" class="module-ui"></div>
+            <div id="feedback-popup" class="feedback-popup hidden"></div>
+        </div>
+        {% else %}
+        <div id="question-container" class="question-container">
+            <!-- Questions will be dynamically loaded here -->
+        </div>
+        {% endif %}
+
+        {% if mode != 'game' %}
+        <!-- Navigation Buttons -->
+        <div class="button-section">
+            <button id="prev-btn" class="btn btn-secondary" style="display: none;">← Previous</button>
+            <button id="next-btn" class="btn">Next →</button>
+            <button id="submit-btn" class="btn btn-success" style="display: none;">Submit Assessment</button>
+            <a href="{{ url_for('dashboard') }}" class="btn btn-danger">Abort Mission</a>
+        </div>
+        {% endif %}
+    </div>
+
+        {% if mode != 'game' %}
+        <!-- Hidden form to submit answers -->
+        <form id="answer-form" action="{{ url_for('submit') }}" method="POST" style="display: none;">
+            <!-- Answer inputs will be added dynamically -->
+        </form>
+        {% endif %}
+
+    <script>
+        // Store all questions
+        const questions = {{ questions|tojson }} || [];
+        const scenarios = questions;
+        function getScenarioText(scenario) {
+            return scenario.question || scenario.story || scenario.message || scenario.url || scenario.data || 'No question available';
+        }
+        const mode = '{{ mode }}';
+        let currentIndex = 0;
+        {% if module_name == 'website' and session.website_index %}
+        currentIndex = {{ session.website_index }};
+        {% elif module_name == 'link' and session.link_index %}
+        currentIndex = {{ session.link_index }};
+        {% elif module_name == 'upi' and session.upi_index %}
+        currentIndex = {{ session.upi_index }};
+        {% endif %}
+        const answers = {};
+        let gameScore = 0;
+        {% if module_name == 'website' and session.website_score %}
+        gameScore = {{ session.website_score }};
+        {% elif module_name == 'link' and session.link_score %}
+        gameScore = {{ session.link_score }};
+        {% elif module_name == 'upi' and session.upi_score %}
+        gameScore = {{ session.upi_score }};
+        {% endif %}
+
+        // Guard for no scenarios
+        function noScenarios() {
+            const gameContainer = document.getElementById('game-container');
+            const questionContainer = document.getElementById('question-container');
+            const message = '<div class="scenario-card"><p>No questions available. Please return to dashboard.</p></div>';
+            if (gameContainer) gameContainer.innerHTML = message;
+            if (questionContainer) questionContainer.innerHTML = message;
+        }
+
+        // Initialize based on mode
+        function init() {
+            console.log('scenarios', scenarios);
+            if (!scenarios || scenarios.length === 0) {
+                console.log('No data');
+                noScenarios();
+                return;
+            }
+
+            if (mode === 'game') {
+                initGameMode();
+            } else {
+                initQuizMode();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', init);
+
+        // Quiz Mode Functions
+        function initQuizMode() {
+            updateQuestion();
+            updateProgress();
+            updateButtons();
+        }
+
+        // Display current question
+        function updateQuestion() {
+            const rawQuestion = questions[currentIndex] || {};
+            const question = {
+                question: rawQuestion.question || rawQuestion.story || 'No question available',
+                story: rawQuestion.story || rawQuestion.question || '',
+                options: Array.isArray(rawQuestion.options) ? rawQuestion.options : [],
+                answer: rawQuestion.answer || rawQuestion.correct || '',
+                explanation: rawQuestion.explanation || 'Follow safe cybersecurity practices.',
+                type: rawQuestion.type || '',
+                rule: rawQuestion.rule || '',
+                is_safe: rawQuestion.is_safe === true
+            };
+            const container = document.getElementById('question-container');
+            
+            let questionHTML = `
+                <div class="card question-card fade-in">
+                    <div class="question-number">Question ${currentIndex + 1}</div>
+                    <p class="question-text">${question.question}</p>
+            `;
+
+            // Render based on question type
+            if (question.type === 'mcq') {
+                questionHTML += '<div class="options-grid">';
+                (question.options || []).forEach((opt, idx) => {
+                    const value = opt || 'Option';
+                    const isChecked = answers[currentIndex] === value ? 'checked' : '';
+                    questionHTML += `
+                        <label class="custom-radio mcq-option">
+                            <input type="radio" name="q_${currentIndex}" value="${value}" ${isChecked}>
+                            <span>${value}</span>
+                        </label>
+                    `;
+                });
+                questionHTML += '</div>';
+            } 
+            else if (question.type === 'decision' || !question.type) {
+                // Handle decision type or legacy format
+                const options = question.options.length > 0 ? question.options : ['Safe', 'Unsafe'];
+                questionHTML += '<div class="decision-grid">';
+                options.forEach((opt, idx) => {
+                    const value = opt || 'Option';
+                    const isChecked = answers[currentIndex] === value ? 'checked' : '';
+                    questionHTML += `
+                        <label class="decision-button">
+                            <input type="radio" name="q_${currentIndex}" value="${value}" ${isChecked}>
+                            <span>${value}</span>
+                        </label>
+                    `;
+                });
+                questionHTML += '</div>';
+            } 
+            else if (question.type === 'input' || question.type === 'otp' || question.type === 'link') {
+                const value = answers[currentIndex] || '';
+                questionHTML += `
+                    <div class="input-area">
+                        <input type="text" id="q_${currentIndex}" class="cyber-input" 
+                               placeholder="Type your response..." 
+                               value="${value}">
+                    </div>
+                `;
+            }
+
+            questionHTML += '<div id="explanation-container" style="margin-top: 1rem;"></div></div>';
+            container.innerHTML = questionHTML;
+
+            // Add event listeners
+            const radios = container.querySelectorAll('input[type="radio"]');
+            radios.forEach(radio => {
+                radio.addEventListener('change', (e) => {
+                    answers[currentIndex] = e.target.value;
+                    // Show explanation
+                    const selected = e.target.value;
+                    const normalize = (v) => String(v || '').trim().toLowerCase();
+                    const isCorrect = normalize(selected) === normalize(question.answer);
+                    const explanationDiv = document.getElementById('explanation-container');
+                    const safeAnswer = question.answer || '';
+                    const safeExplanation = question.explanation || 'Follow safe cybersecurity practices.';
+
+                    // Clear previous visual state
+                    const optionLabels = container.querySelectorAll('label.custom-radio, label.decision-button');
+                    optionLabels.forEach(label => {
+                        label.style.outline = '';
+                        label.style.boxShadow = '';
+                    });
+
+                    // Highlight selected option
+                    const selectedLabel = e.target.closest('label');
+                    if (selectedLabel) {
+                        selectedLabel.style.outline = isCorrect ? '2px solid #00ff00' : '2px solid #ff0000';
+                        selectedLabel.style.boxShadow = isCorrect ? '0 0 8px rgba(0,255,0,0.5)' : '0 0 8px rgba(255,0,0,0.5)';
+                    }
+
+                    // If wrong, highlight correct option
+                    if (!isCorrect && safeAnswer) {
+                        const correctInput = Array.from(container.querySelectorAll(`input[name="q_${currentIndex}"]`))
+                            .find(input => normalize(input.value) === normalize(safeAnswer));
+                        if (correctInput) {
+                            const correctLabel = correctInput.closest('label');
+                            if (correctLabel) {
+                                correctLabel.style.outline = '2px solid #00ff00';
+                                correctLabel.style.boxShadow = '0 0 8px rgba(0,255,0,0.5)';
+                            }
+                        }
+                    }
+
+                    if (isCorrect) {
+                        explanationDiv.innerHTML = `<div style="color: #00ff00;">✔ Correct! ${safeExplanation}</div>`;
+                    } else {
+                        explanationDiv.innerHTML = `<div style="color: #ff0000;">❌ Wrong! Correct answer is: '${safeAnswer}'. ${safeExplanation}</div>`;
+                    }
+                });
+            });
+
+            const input = container.querySelector('.cyber-input');
+            if (input) {
+                input.addEventListener('input', (e) => {
+                    answers[currentIndex] = e.target.value;
+                });
+                input.focus();
+            }
+        }
+
+        // Update progress bar
+        function updateProgress() {
+            const percent = ((currentIndex + 1) / questions.length) * 100;
+            document.getElementById('progress-fill').style.width = percent + '%';
+            document.getElementById('current-q').textContent = currentIndex + 1;
+            document.getElementById('total-q').textContent = questions.length;
+        }
+
+        // Update button visibility
+        function updateButtons() {
+            document.getElementById('prev-btn').style.display = currentIndex > 0 ? 'inline-block' : 'none';
+            document.getElementById('next-btn').style.display = currentIndex < questions.length - 1 ? 'inline-block' : 'none';
+            document.getElementById('submit-btn').style.display = currentIndex === questions.length - 1 ? 'inline-block' : 'none';
+        }
+
+        // Game Mode Functions
+        const moduleName = '{{ module_name }}';
+        const totalScenarios = questions.length;
+        let moduleMisses = {};
+
+        function initGameMode() {
+            if (moduleName === 'password' && questions.length > 0 && questions[0].type === 'password_build') {
+                // Special handling for password build game
+                setPasswordStoryIntro();
+                renderCurrentScenario();
+                updateScoreDisplay();
+            } else if (moduleName === 'email' && questions.length > 0) {
+                // Special handling for email multi-type game
+                setEmailStoryIntro();
+                renderCurrentScenario();
+                updateScoreDisplay();
+                updateEmailProgress();
+            } else if (moduleName === 'sms' && questions.length > 0) {
+                // Special handling for SMS chat-based game
+                setSmsStoryIntro();
+                renderCurrentScenario();
+                updateScoreDisplay();
+                updateSmsProgress();
+            } else if (moduleName === 'call' && questions.length > 0) {
+                // Special handling for call simulator game
+                setCallStoryIntro();
+                renderCurrentScenario();
+                updateScoreDisplay();
+                updateCallProgress();
+            } else if (moduleName === 'upi' && questions.length > 0) {
+                // Special handling for UPI fraud game
+                setUpiStoryIntro();
+                renderCurrentScenario();
+                updateScoreDisplay();
+                updateUpiProgress();
+            } else {
+                setStoryIntro();
+                renderCurrentScenario();
+            }
+        }
+
+        // Story intros per module
+        function setStoryIntro() {
+            const storyPane = document.getElementById('story-pane');
+            let intro = 'You are Alex, a cybersecurity trainee in a fast-paced digital city.';
+
+            const narrative = {
+                password: 'Password Builder: Protect your identity by crafting strong credentials.',
+                email: 'Email Detective: Spot phishing traps in inbox messages.',
+                sms: 'Chat Simulation: Watch the message stream and decide safety.',
+                call: 'Incoming Call Simulation: Respond quickly to social-engineering calls.',
+                website: 'Site Scanner: Distinguish fake websites from real ones.',
+                link: 'Link Scanner: Judge URL safety in a browser preview.',
+                download: 'Download Defender: Pick safe files from mixed bundles.',
+                wifi: 'Network Guard: Choose secure WiFi in a risky environment.',
+                upi: 'Payment Defense: Approve or reject UPI requests safely.',
+                social: 'Privacy Guardian: Lock down social settings to reduce exposure.',
+                full_cyber_test: 'FINAL CYBER TEST: Mixed real-life scenarios from all modules. 20–30 challenges ahead.'
+            };
+
+            intro = narrative[moduleName] || intro;
+            storyPane.innerHTML = `<div class="scenario-card fade-in"><h3>${intro}</h3><p class="scenario-text">${totalScenarios} issues in this match. Stay sharp.</p></div>`;
+        }
+
+        function setPasswordStoryIntro() {
+            const storyPane = document.getElementById('story-pane');
+            storyPane.innerHTML = `<div class="scenario-card fade-in"><h3>Password Security Challenge</h3><p class="scenario-text">Create strong passwords for different scenarios. Each correct password earns 10 points. Complete all 10 challenges!</p></div>`;
+        }
+
+        function setEmailStoryIntro() {
+            const storyPane = document.getElementById('story-pane');
+            storyPane.innerHTML = `<div class="scenario-card fade-in"><h3>Inbox Chaos: Phishing Hunter</h3><p class="scenario-text">Identify phishing emails and suspicious links. Each correct decision earns 10 points. Complete all 10 emails!</p></div>`;
+        }
+
+        function setSmsStoryIntro() {
+            const storyPane = document.getElementById('story-pane');
+            storyPane.innerHTML = `<div class="scenario-card fade-in"><h3>Chat Chaos: SMS Defender</h3><p class="scenario-text">Watch SMS conversations and decide what to do. Each correct decision earns 10 points. Complete all 10 chats!</p></div>`;
+        }
+
+        function setCallStoryIntro() {
+            const storyPane = document.getElementById('story-pane');
+            storyPane.innerHTML = `<div class="scenario-card fade-in"><h3>Call Simulator: Fraud Detector</h3><p class="scenario-text">Experience realistic phone calls and make safe decisions. Each correct choice earns 10 points. Complete all 10 calls!</p></div>`;
+        }
+
+        function setUpiStoryIntro() {
+            const storyPane = document.getElementById('story-pane');
+            storyPane.innerHTML = `<div class="scenario-card fade-in"><h3>UPI Fraud Simulator</h3><p class="scenario-text">Handle UPI requests, OTP messages, QR codes, and calls. Each correct decision earns 10 points. Complete all 10 scenarios!</p></div>`;
+        }
+
+        function renderCurrentScenario() {
+            if (currentIndex >= totalScenarios) {
+                return endGame();
+            }
+            const rawScenario = questions[currentIndex] || {};
+            const scenario = {
+                question: rawScenario.question || rawScenario.story || rawScenario.message || rawScenario.url || rawScenario.data || 'No question available',
+                story: rawScenario.story || rawScenario.question || rawScenario.message || '',
+                options: Array.isArray(rawScenario.options) ? rawScenario.options : [],
+                answer: rawScenario.answer || 'Not available',
+                explanation: rawScenario.explanation || 'Explanation not available',
+                type: rawScenario.type || '',
+                rule: rawScenario.rule || '',
+                is_safe: rawScenario.is_safe === true,
+                module: rawScenario.module || moduleName
+            };
+            const ui = document.getElementById('module-ui');
+            ui.innerHTML = '';
+
+            const wrapper = document.createElement('div');
+            wrapper.className = 'scenario-card fade-in';
+
+            // Determine module type for test scenario if module is full test
+            const activeModule = moduleName === 'full_cyber_test' ? (scenario.module || 'unknown') : moduleName;
+
+            let renderer = moduleRenderers[activeModule] || moduleRenderers.default;
+            ui.appendChild(wrapper);
+            renderer(wrapper, scenario, activeModule);
+            
+            // Update progress for password game
+            if (moduleName === 'password' && scenario.type === 'password_build') {
+                updatePasswordProgress();
+            }
+            // Update progress for website game
+            if (moduleName === 'website') {
+                updateWebsiteProgress();
+            }
+            // Update progress for link game
+            if (moduleName === 'link') {
+                updateLinkProgress();
+            }
+            // Update progress for UPI game
+            if (moduleName === 'upi') {
+                updateUpiProgress();
+            }
+            updateScoreDisplay();
+        }
+
+        function updatePasswordProgress() {
+            const levelElement = document.getElementById('password-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+        function updateWebsiteProgress() {
+            const levelElement = document.getElementById('website-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+        function updateLinkProgress() {
+            const levelElement = document.getElementById('link-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+        function updateUpiProgress() {
+            const levelElement = document.getElementById('upi-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+        const moduleRenderers = {
+            password: renderPasswordScene,
+            email: renderEmailScene,
+            sms: renderSmsScene,
+            call: renderCallScene,
+            website: renderWebsiteScene,
+            link: renderLinkScene,
+            download: renderDownloadScene,
+            wifi: renderWifiScene,
+            upi: renderUpiScene,
+            social: renderSocialScene,
+            full_cyber_test: renderSafetyDecisionScene,
+            default: renderSafetyDecisionScene
+        };
+
+        function createFeedback(message, success) {
+            const popup = document.getElementById('feedback-popup');
+            popup.className = `feedback-popup ${success ? 'feedback-correct' : 'feedback-wrong'}`;
+            popup.textContent = success ? `✔ ${message}` : `⚠ ${message}`;
+            popup.classList.remove('hidden');
+            setTimeout(() => popup.classList.add('hidden'), 1700);
+        }
+
+        function updateScoreDisplay() {
+            document.getElementById('current-score').textContent = gameScore;
+        }
+
+        function moveToNext(correct, locModule) {
+            if (!moduleMisses[locModule]) moduleMisses[locModule] = { correct: 0, wrong: 0 };
+            moduleMisses[locModule][correct ? 'correct' : 'wrong']++;
+
+            gameScore += correct ? 10 : (locModule === 'website' ? 0 : -5);
+            createFeedback(correct ? 'Good decision! You are safe.' : 'You got scammed! Data compromised.');
+            updateScoreDisplay();
+
+            setTimeout(() => {
+                currentIndex++;
+                if (currentIndex < totalScenarios) {
+                    renderCurrentScenario();
+                } else {
+                    endGame();
+                }
+            }, 1300);
+        }
+
+        function isScenarioSafe(scenario) {
+            return scenario.is_safe === true;
+        }
+
+        // -- renderers for each module --
+        function renderPasswordScene(wrapper, scenario) {
+            if (scenario.type === 'password_build') {
+                // Scenario-based password build game
+                wrapper.innerHTML += `
+                    <div class="password-scenario">
+                        <div class="question-counter">Level ${currentIndex + 1} / ${totalScenarios}</div>
+                        <p class="scenario-story"><strong>Scenario:</strong> ${scenario.story}</p>
+                        <div class="password-rule"><strong>Password Rule:</strong> ${scenario.rule}</div>
+                        <input type="password" id="password-input" class="cyber-input" placeholder="Enter your password..." maxlength="50">
+                        <button id="submit-password" class="btn btn-success">Submit Password</button>
+                    </div>`;
+
+                document.getElementById('submit-password').addEventListener('click', async () => {
+                    const password = document.getElementById('password-input').value;
+                    if (!password) {
+                        createFeedback('Please enter a password!', false);
+                        return;
+                    }
+
+                    // Send to server for validation
+                    try {
+                        const response = await fetch('/validate_password', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ password: password })
+                        });
+                        const result = await response.json();
+                        
+                        if (result.correct) {
+                            if (result.complete) {
+                                // Game completed - all 10 challenges done
+                                createFeedback(`Mission Completed! Score: ${result.score}/100`, true);
+                                setTimeout(() => {
+                                    window.location.href = '/result?score=' + result.score + '&module=password&mode=game';
+                                }, 2000);
+                            } else {
+                                // Correct password, move to next
+                                createFeedback('Correct! Strong password created.', true);
+                                setTimeout(() => {
+                                    currentIndex++;
+                                    if (currentIndex < totalScenarios) {
+                                        renderCurrentScenario();
+                                    } else {
+                                        endGame();
+                                    }
+                                }, 1500);
+                            }
+                        } else {
+                            createFeedback('Password doesn\'t meet the requirements. Try again!', false);
+                            document.getElementById('password-input').value = '';
+                        }
+                    } catch (error) {
+                        createFeedback('Error validating password. Please try again.', false);
+                    }
+                });
+            } else {
+                // Old password builder (fallback for non-build scenarios)
+                const parts = ['Ex', '202', 'Cy', 'b3', 'r$', 'Safe', '99', '@#', 'Xy'];
+                const partsHtml = parts.map(p => `<button class="pill" data-part="${p}">${p}</button>`).join('');
+
+                wrapper.innerHTML += `
+                    <p class="mini-text">Build a strong password using the blocks below</p>
+                    <div id="password-parts" class="pill-grid">${partsHtml}</div>
+                    <div id="password-built" class="password-built">Click blocks to build password</div>
+                    <div class="strength-meter"><div id="password-strength" class="strength-bar"></div></div>
+                    <button id="check-password" class="btn btn-success">Evaluate Password</button>`;
+
+                let password = '';
+                const built = document.getElementById('password-built');
+                const bar = document.getElementById('password-strength');
+
+                document.querySelectorAll('#password-parts .pill').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        password += btn.dataset.part;
+                        built.textContent = password;
+                        const score = Math.min(100, (password.length * 3) + (/[A-Z]/.test(password) ? 20 : 0) + (/[a-z]/.test(password) ? 20 : 0) + (/[0-9]/.test(password) ? 20 : 0) + (/[^A-Za-z0-9]/.test(password) ? 20 : 0));
+                        bar.style.width = `${score}%`;
+                        bar.style.background = score > 70 ? '#39ff14' : score > 40 ? '#ffea00' : '#ff007f';
+                    });
+                });
+
+                document.getElementById('check-password').addEventListener('click', () => {
+                    const strength = password.length >= 12 && /[A-Z]/.test(password) && /[a-z]/.test(password) && /[0-9]/.test(password) && /[^A-Za-z0-9]/.test(password);
+                    const shouldBeSafe = true;
+                    moveToNext(strength === shouldBeSafe, 'password');
+                });
+            }
+        }
+
+        function renderEmailScene(wrapper, scenario) {
+            // For email game - handle different types
+            if (moduleName === 'email' && mode === 'game') {
+                switch(scenario.type) {
+                    case 'decision':
+                        renderEmailDecision(wrapper, scenario);
+                        break;
+                    case 'action':
+                        renderEmailAction(wrapper, scenario);
+                        break;
+                    case 'link':
+                        renderEmailLink(wrapper, scenario);
+                        break;
+                    case 'attachment':
+                        renderEmailAttachment(wrapper, scenario);
+                        break;
+                    default:
+                        renderEmailDecision(wrapper, scenario);
+                }
+            } else {
+                // Quiz mode - use old logic
+                const text = scenario.question || scenario.story;
+                const from = text.match(/from '([^']+)'/)?.[1] || text.match(/from ([^ ]+)/)?.[1] || 'support@x-company.com';
+                const subject = text.match(/asking to (.+)$/)?.[1] || text.match(/subject: ([^.]+\.)/)?.[1] || 'Verify your account';
+                const body = 'Hey, we noticed unusual activity. Click the link to secure your account: http://secure.verify-account.com';
+                const suspicious = /0|rn|verify|urgent/.test(text.toLowerCase()) || scenario.is_safe === false;
+
+                wrapper.innerHTML += `
+                    <h4>Inbox</h4>
+                    <div class="email-card">
+                        <div><strong>From:</strong> <span id="email-from" class="clickable">${from}</span></div>
+                        <div><strong>Subject:</strong> <span id="email-subject" class="clickable">${subject}</span></div>
+                        <div><strong>Body:</strong> <span id="email-body" class="clickable">${body}</span></div>
+                    </div>
+                    <div class="mini-text">Tap items you suspect are phishing.</div>
+                    <button id="submit-email" class="btn btn-game">Submit</button>`;
+
+                let selected = new Set();
+                ['email-from', 'email-subject', 'email-body'].forEach(id => {
+                    document.getElementById(id).addEventListener('click', () => {
+                        if (selected.has(id)) {
+                            selected.delete(id);
+                            document.getElementById(id).classList.remove('selected');
+                        } else {
+                            selected.add(id); document.getElementById(id).classList.add('selected');
+                        }
+                    });
+                });
+
+                document.getElementById('submit-email').addEventListener('click', () => {
+                    const picked = selected.size > 0;
+                    const correct = scenario.is_safe ? !picked : picked;
+                    moveToNext(correct, 'email');
+                });
+            }
+        }
+
+        // Email game render functions
+        function renderEmailDecision(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="email-game-scenario">
+                    <div class="email-story">
+                        <p><strong>Email:</strong> ${scenario.story}</p>
+                    </div>
+                    <div class="email-options">
+                        <button class="btn btn-success email-choice" data-answer="Safe">Safe</button>
+                        <button class="btn btn-danger email-choice" data-answer="Phishing">Phishing</button>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.email-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitEmailAnswer(answer);
+                });
+            });
+        }
+
+        function renderEmailAction(wrapper, scenario) {
+            const attachment = scenario.data?.attachment || 'file.pdf';
+            wrapper.innerHTML += `
+                <div class="email-game-scenario">
+                    <div class="email-story">
+                        <p><strong>Email:</strong> ${scenario.story}</p>
+                        <div class="attachment-box">📎 ${attachment}</div>
+                    </div>
+                    <div class="email-options">
+                        <button class="btn btn-game email-choice" data-answer="Open">Open</button>
+                        <button class="btn btn-danger email-choice" data-answer="Delete">Delete</button>
+                        <button class="btn btn-warning email-choice" data-answer="Report">Report</button>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.email-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitEmailAnswer(answer);
+                });
+            });
+        }
+
+        function renderEmailLink(wrapper, scenario) {
+            const url = scenario.data?.url || 'https://unknown.com';
+            const display = scenario.data?.display || 'Click here';
+            wrapper.innerHTML += `
+                <div class="email-game-scenario">
+                    <div class="email-story">
+                        <p><strong>Email:</strong> ${scenario.story}</p>
+                        <div class="url-display">
+                            <p><strong>URL:</strong></p>
+                            <code>${url}</code>
+                        </div>
+                    </div>
+                    <div class="email-options">
+                        <button class="btn btn-success email-choice" data-answer="Safe">Safe</button>
+                        <button class="btn btn-danger email-choice" data-answer="Unsafe">Unsafe</button>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.email-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitEmailAnswer(answer);
+                });
+            });
+        }
+
+        function renderEmailAttachment(wrapper, scenario) {
+            const attachment = scenario.data?.attachment || 'file.pdf';
+            wrapper.innerHTML += `
+                <div class="email-game-scenario">
+                    <div class="email-story">
+                        <p><strong>Email:</strong> ${scenario.story}</p>
+                        <div class="attachment-box">📎 ${attachment}</div>
+                    </div>
+                    <div class="email-options">
+                        <button class="btn btn-game email-choice" data-answer="Open">Open</button>
+                        <button class="btn btn-danger email-choice" data-answer="Delete">Delete</button>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.email-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitEmailAnswer(answer);
+                });
+            });
+        }
+
+        async function submitEmailAnswer(answer) {
+            try {
+                const response = await fetch('/validate_email', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ answer: answer })
+                });
+                const result = await response.json();
+                
+                if (result.correct) {
+                    if (result.complete) {
+                        // Game completed
+                        createFeedback(`Inbox Secured! Score: ${result.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + result.score + '&module=email&mode=game';
+                        }, 2000);
+                    } else {
+                        // Correct answer, move to next
+                        createFeedback('Correct! Nice catch.', true);
+                        setTimeout(() => {
+                            currentIndex++;
+                            if (currentIndex < totalScenarios) {
+                                renderCurrentScenario();
+                                updateEmailProgress();
+                            } else {
+                                endGame();
+                            }
+                        }, 1500);
+                    }
+                } else {
+                    createFeedback('Incorrect. Try again!', false);
+                }
+            } catch (error) {
+                createFeedback('Error validating answer. Please try again.', false);
+            }
+        }
+
+        function updateEmailProgress() {
+            const levelElement = document.getElementById('email-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+        // SMS game render functions
+        function renderSmsChat(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        function renderSmsDecision(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        function renderSmsMulti(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        function renderSmsLink(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        function renderSmsOtp(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        function renderSmsSpeed(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        function renderSmsConversation(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="sms-game-scenario">
+                    <div class="sms-chat">
+                        ${(scenario.messages || []).map(msg => `<div class="sms-bubble">${msg}</div>`).join('')}
+                    </div>
+                    <div class="question">${getScenarioText(scenario)}</div>
+                    <div class="sms-options">
+                        ${scenario.options.map(opt => `<button class="btn btn-game sms-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.sms-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitSmsAnswer(answer);
+                });
+            });
+        }
+
+        async function submitSmsAnswer(answer) {
+            try {
+                const response = await fetch('/validate_sms', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ answer: answer })
+                });
+                const result = await response.json();
+                
+                if (result.correct) {
+                    if (result.complete) {
+                        // Game completed
+                        createFeedback(`Chat Secured! Score: ${result.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + result.score + '&module=sms&mode=game';
+                        }, 2000);
+                    } else {
+                        // Correct answer, move to next
+                        createFeedback('Correct! Good decision.', true);
+                        setTimeout(() => {
+                            currentIndex++;
+                            if (currentIndex < totalScenarios) {
+                                renderCurrentScenario();
+                                updateSmsProgress();
+                            } else {
+                                endGame();
+                            }
+                        }, 1500);
+                    }
+                } else {
+                    createFeedback('Incorrect. Try again!', false);
+                }
+            } catch (error) {
+                createFeedback('Error validating answer. Please try again.', false);
+            }
+        }
+
+        function updateSmsProgress() {
+            const levelElement = document.getElementById('sms-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+        // Call game render functions
+        function renderCallIncoming(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="call-game-scenario">
+                    <div class="incoming-call">
+                        <div class="caller-display">
+                            <h4>Incoming Call</h4>
+                            <p class="caller-name">${scenario.caller}</p>
+                        </div>
+                        <div class="call-options">
+                            <button class="btn btn-success call-choice" data-answer="Accept">Accept</button>
+                            <button class="btn btn-danger call-choice" data-answer="Reject">Reject</button>
+                        </div>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.call-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitCallAnswer(answer);
+                });
+            });
+        }
+
+        function renderCallConversation(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="call-game-scenario">
+                    <div class="call-conversation">
+                        <div class="caller-display">
+                            <h4>Call from: ${scenario.caller}</h4>
+                        </div>
+                        <div class="conversation-log">
+                            ${scenario.steps.map(step => `<div class="call-message">${step}</div>`).join('')}
+                        </div>
+                        <div class="question">${scenario.question}</div>
+                        <div class="call-options">
+                            ${scenario.options.map(opt => `<button class="btn btn-game call-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                        </div>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.call-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitCallAnswer(answer);
+                });
+            });
+        }
+
+        function renderCallMulti(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="call-game-scenario">
+                    <div class="call-multi">
+                        <div class="question">${scenario.question}</div>
+                        <div class="call-options">
+                            ${scenario.options.map(opt => `<button class="btn btn-game call-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                        </div>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.call-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitCallAnswer(answer);
+                });
+            });
+        }
+
+        function renderCallCompare(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="call-game-scenario">
+                    <div class="call-compare">
+                        <div class="question">${scenario.question}</div>
+                        <div class="call-options">
+                            ${scenario.options.map(opt => `<button class="btn btn-game call-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                        </div>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.call-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitCallAnswer(answer);
+                });
+            });
+        }
+
+        function renderCallMissed(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="call-game-scenario">
+                    <div class="call-missed">
+                        <div class="missed-call">
+                            <h4>Missed Call</h4>
+                            <p class="caller-name">${scenario.caller}</p>
+                            ${scenario.steps.map(step => `<p class="voicemail">${step}</p>`).join('')}
+                        </div>
+                        <div class="question">${scenario.question}</div>
+                        <div class="call-options">
+                            ${scenario.options.map(opt => `<button class="btn btn-game call-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                        </div>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.call-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitCallAnswer(answer);
+                });
+            });
+        }
+
+        function renderCallStep(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <div class="call-game-scenario">
+                    <div class="call-step">
+                        <div class="caller-display">
+                            <h4>Call from: ${scenario.caller}</h4>
+                        </div>
+                        <div class="conversation-log">
+                            ${scenario.steps.map(step => `<div class="call-message">${step}</div>`).join('')}
+                        </div>
+                        <div class="question">${scenario.question}</div>
+                        <div class="call-options">
+                            ${scenario.options.map(opt => `<button class="btn btn-game call-choice" data-answer="${opt}">${opt}</button>`).join('')}
+                        </div>
+                    </div>
+                </div>`;
+            
+            document.querySelectorAll('.call-choice').forEach(btn => {
+                btn.addEventListener('click', async () => {
+                    const answer = btn.getAttribute('data-answer');
+                    await submitCallAnswer(answer);
+                });
+            });
+        }
+
+        async function submitCallAnswer(answer) {
+            try {
+                const response = await fetch('/validate_call', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ answer: answer })
+                });
+                const result = await response.json();
+                
+                if (result.correct) {
+                    if (result.complete) {
+                        // Game completed
+                        createFeedback(`Call Safety Master! Score: ${result.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + result.score + '&module=call&mode=game';
+                        }, 2000);
+                    } else {
+                        // Correct answer, move to next
+                        createFeedback('Correct! Good decision.', true);
+                        setTimeout(() => {
+                            currentIndex++;
+                            if (currentIndex < totalScenarios) {
+                                renderCurrentScenario();
+                                updateCallProgress();
+                            } else {
+                                endGame();
+                            }
+                        }, 1500);
+                    }
+                } else {
+                    createFeedback('Incorrect. Try again!', false);
+                }
+            } catch (error) {
+                createFeedback('Error validating answer. Please try again.', false);
+            }
+        }
+
+        function updateCallProgress() {
+            const levelElement = document.getElementById('call-level');
+            const progressFill = document.getElementById('progress-fill');
+            if (levelElement) {
+                levelElement.textContent = currentIndex + 1;
+                if (progressFill) {
+                    const progress = totalScenarios > 0 ? ((currentIndex + 1) / totalScenarios) * 100 : 0;
+                    progressFill.style.width = progress + '%';
+                }
+            }
+        }
+
+
+        function renderSmsScene(wrapper, scenario) {
+            // For SMS game - handle different types
+            if (moduleName === 'sms' && mode === 'game') {
+                switch(scenario.type) {
+                    case 'chat':
+                        renderSmsChat(wrapper, scenario);
+                        break;
+                    case 'decision':
+                        renderSmsDecision(wrapper, scenario);
+                        break;
+                    case 'multi':
+                        renderSmsMulti(wrapper, scenario);
+                        break;
+                    case 'link':
+                        renderSmsLink(wrapper, scenario);
+                        break;
+                    case 'otp':
+                        renderSmsOtp(wrapper, scenario);
+                        break;
+                    case 'speed':
+                        renderSmsSpeed(wrapper, scenario);
+                        break;
+                    case 'conversation':
+                        renderSmsConversation(wrapper, scenario);
+                        break;
+                    default:
+                        renderSmsDecision(wrapper, scenario);
+                }
+            } else {
+                // Quiz mode - use old logic
+                const script = [
+                    'Rahul: Hey, did you request an otp?',
+                    'Unknown: Yes, use code 123456 now. Click http://bit.ly/fake',
+                    'Rahul: Hmm this seems off.'
+                ];
+                wrapper.innerHTML += `<div id="sms-log" class="sms-log"></div><button id="sms-choice-safe" class="btn btn-success">Legit</button><button id="sms-choice-unsafe" class="btn btn-danger">Scam</button>`;
+
+                let idx = 0;
+                const smsLog = document.getElementById('sms-log');
+                function appendNext() {
+                    if (idx < script.length) {
+                        const bubble = document.createElement('div');
+                        bubble.className = 'bubble fade-in';
+                        bubble.textContent = script[idx++];
+                        smsLog.appendChild(bubble);
+                        setTimeout(appendNext, 400);
+                    }
+                }
+                appendNext();
+
+                document.getElementById('sms-choice-safe').addEventListener('click', () => moveToNext(scenario.is_safe === true, 'sms'));
+                document.getElementById('sms-choice-unsafe').addEventListener('click', () => moveToNext(scenario.is_safe === false, 'sms'));
+            }
+        }
+
+        function renderCallScene(wrapper, scenario) {
+            // For call game - handle different types
+            if (moduleName === 'call' && mode === 'game') {
+                switch(scenario.type) {
+                    case 'incoming':
+                        renderCallIncoming(wrapper, scenario);
+                        break;
+                    case 'conversation':
+                        renderCallConversation(wrapper, scenario);
+                        break;
+                    case 'multi':
+                        renderCallMulti(wrapper, scenario);
+                        break;
+                    case 'compare':
+                        renderCallCompare(wrapper, scenario);
+                        break;
+                    case 'missed':
+                        renderCallMissed(wrapper, scenario);
+                        break;
+                    case 'step':
+                        renderCallStep(wrapper, scenario);
+                        break;
+                    default:
+                        renderCallIncoming(wrapper, scenario);
+                }
+            } else {
+                // Quiz mode - use old logic
+                const text = scenario.question || scenario.story;
+                wrapper.innerHTML += `
+                    <div class="call-screen">
+                        <h4>Incoming Call</h4>
+                        <p class="mini-text">Caller: ${text.match(/from '([^']+)'/)?.[1] || text.match(/from ([^ ]+)/)?.[1] || 'Unknown'}</p>
+                        <div class="call-actions"><button id="accept-call" class="btn btn-success">Accept</button><button id="reject-call" class="btn btn-danger">Reject</button></div>
+                        <div id="call-log" class="call-log"></div>
+                    </div>`;
+
+                document.getElementById('accept-call').addEventListener('click', () => {
+                    document.getElementById('call-log').innerHTML = '<p>Agent: Please confirm your account data to proceed.</p>';
+                    setTimeout(() => moveToNext(scenario.is_safe === true, 'call'), 1200);
+                });
+                document.getElementById('reject-call').addEventListener('click', () => moveToNext(scenario.is_safe === false, 'call'));
+            }
+        }
+
+        function renderWebsiteScene(wrapper, scenario) {
+            let buttonsHtml = '';
+            if (scenario.options && scenario.options.length > 0) {
+                scenario.options.forEach((option, index) => {
+                    buttonsHtml += `<button type="button" onclick="submitWebsiteAnswer(${index})" class="btn btn-primary">${option}</button>`;
+                });
+            }
+            wrapper.innerHTML += `
+                <p>${getScenarioText(scenario)}</p>
+                <div class="url-highlight">${scenario.url}</div>
+                <div class="game-buttons">
+                    ${buttonsHtml}
+                </div>`;
+        }
+
+        function submitWebsiteAnswer(selectedIndex) {
+            fetch('/validate_website', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ answer: selectedIndex })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.correct) {
+                    if (data.complete) {
+                        // Game complete
+                        createFeedback(`Website Safety Expert! Score: ${data.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + data.score + '&module=website&mode=game';
+                        }, 2000);
+                    } else {
+                        // Move to next
+                        moveToNext(true, 'website');
+                    }
+                } else {
+                    moveToNext(false, 'website');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                createFeedback('Error submitting answer', false);
+            });
+        }
+
+        function renderLinkScene(wrapper, scenario) {
+            if (scenario.type === 'spot' || scenario.type === 'choose') {
+                // Spot or Choose type: show buttons
+                let buttonsHtml = '';
+                if (scenario.options && scenario.options.length > 0) {
+                    scenario.options.forEach((option, index) => {
+                        buttonsHtml += `<button type="button" onclick="submitLinkAnswer(${index}, '${scenario.type}')" class="btn btn-primary">${option}</button>`;
+                    });
+                }
+                wrapper.innerHTML += `
+                    <p>${getScenarioText(scenario)}</p>
+                    <div class="url-highlight">${scenario.data || scenario.url || 'Unknown Link'}</div>
+                    <div class="game-buttons">
+                        ${buttonsHtml}
+                    </div>`;
+            } else if (scenario.type === 'input') {
+                // Input type: show input box
+                wrapper.innerHTML += `
+                    <p>${getScenarioText(scenario)}</p>
+                    <div class="url-highlight">${scenario.data || scenario.url || 'Unknown Link'}</div>
+                    <div class="input-section">
+                        <input type="text" id="link-input" class="cyber-input" placeholder="Enter the correct URL..." maxlength="100">
+                        <button onclick="submitLinkInput('input')" class="btn btn-success">Submit</button>
+                    </div>`;
+            }
+        }
+
+        function submitLinkAnswer(selectedIndex, questionType) {
+            fetch('/validate_link', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ 
+                    answer: selectedIndex,
+                    type: questionType
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.correct) {
+                    if (data.complete) {
+                        createFeedback(`Link Detection Master! Score: ${data.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + data.score + '&module=link&mode=game';
+                        }, 2000);
+                    } else {
+                        moveToNext(true, 'link');
+                    }
+                } else {
+                    moveToNext(false, 'link');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                createFeedback('Error submitting answer', false);
+            });
+        }
+
+        function submitLinkInput(questionType) {
+            const userInput = document.getElementById('link-input').value;
+            fetch('/validate_link', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ 
+                    answer: userInput,
+                    type: questionType
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.correct) {
+                    if (data.complete) {
+                        createFeedback(`Link Detection Master! Score: ${data.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + data.score + '&module=link&mode=game';
+                        }, 2000);
+                    } else {
+                        moveToNext(true, 'link');
+                    }
+                } else {
+                    moveToNext(false, 'link');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                createFeedback('Error submitting answer', false);
+            });
+        }
+
+        function submitUpiAnswer(userIndex) {
+            fetch('/validate_upi', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({ 
+                    answer: userIndex
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.correct) {
+                    if (data.complete) {
+                        createFeedback(`UPI Fraud Master! Score: ${data.score}/100`, true);
+                        setTimeout(() => {
+                            window.location.href = '/result?score=' + data.score + '&module=upi&mode=game';
+                        }, 2000);
+                    } else {
+                        moveToNext(true, 'upi');
+                    }
+                } else {
+                    moveToNext(false, 'upi');
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                createFeedback('Error submitting answer', false);
+            });
+        }
+
+        function renderDownloadScene(wrapper, scenario) {
+            const fileList = [
+                { name: 'invoice.pdf', safe: true },
+                { name: 'installer.exe', safe: false },
+                { name: 'readme.txt', safe: true }
+            ];
+            wrapper.innerHTML += `<p>${scenario.question || scenario.story}</p><div class="file-grid" id="file-grid"></div><p class="mini-text">Click the safest download option.</p>`;
+
+            const fileGrid = document.getElementById('file-grid');
+            fileList.forEach(file => {
+                const card = document.createElement('div');
+                card.className = 'file-card clickable';
+                card.textContent = file.name;
+                card.addEventListener('click', () => moveToNext(file.safe === scenario.is_safe, 'download'));
+                fileGrid.appendChild(card);
+            });
+        }
+
+        function renderWifiScene(wrapper, scenario) {
+            const options = [
+                { name: 'Cafe_Free_WiFi', safe: false },
+                { name: 'Office_Secure_802.1x', safe: true },
+                { name: 'Home_Open_Network', safe: false }
+            ];
+            wrapper.innerHTML += `<p>${scenario.question || scenario.story}</p><div class="network-grid" id="network-grid"></div><p class="mini-text">Select the safest network.</p>`;
+
+            const networkGrid = document.getElementById('network-grid');
+            options.forEach(net => {
+                const btn = document.createElement('button');
+                btn.className = 'btn';
+                btn.textContent = net.name;
+                btn.addEventListener('click', () => moveToNext(net.safe === scenario.is_safe, 'wifi'));
+                networkGrid.appendChild(btn);
+            });
+        }
+
+        function renderSocialScene(wrapper, scenario) {
+            wrapper.innerHTML += `
+                <p>${scenario.question || scenario.story}</p>
+                <div class="toggle-group">
+                    <label><input type="checkbox" id="tog-1" ${scenario.is_safe ? 'checked' : ''}> Profile Private</label>
+                    <label><input type="checkbox" id="tog-2" ${scenario.is_safe ? 'checked' : ''}> Tag Review</label>
+                </div>
+                <button id="social-check" class="btn btn-success">Apply Settings</button>`;
+
+            document.getElementById('social-check').addEventListener('click', () => {
+                const t1 = document.getElementById('tog-1').checked;
+                const t2 = document.getElementById('tog-2').checked;
+                const safeConfig = t1 && t2;
+                moveToNext(safeConfig === scenario.is_safe, 'social');
+            });
+        }
+
+        function renderUpiScene(wrapper, scenario) {
+            // Display message prominently
+            wrapper.innerHTML += `
+                <div class="upi-message">
+                    <h4>${scenario.message || getScenarioText(scenario)}</h4>
+                </div>
+                <div class="upi-question">
+                    <p>${getScenarioText(scenario)}</p>
+                </div>
+                <div class="upi-options">
+                    ${scenario.options.map((option, index) => 
+                        `<button class="btn btn-option" data-index="${index}" value="${index}">${option}</button>`
+                    ).join('')}
+                </div>`;
+
+            // Add event listeners for buttons
+            wrapper.querySelectorAll('.btn-option').forEach(button => {
+                button.addEventListener('click', (e) => {
+                    const userIndex = e.target.getAttribute('data-index');
+                    submitUpiAnswer(userIndex);
+                });
+            });
+        }
+
+        function renderSafetyDecisionScene(wrapper, scenario) {
+            const question = scenario.question || scenario.story || 'Scenario action required.';
+            wrapper.innerHTML += `
+                <p>${question}</p>
+                <div class="game-buttons">
+                    <button id="action-safe" class="btn btn-success">SAFE ACTION</button>
+                    <button id="action-unsafe" class="btn btn-danger">SCAM ACTION</button>
+                </div>`;
+
+            document.getElementById('action-safe').addEventListener('click', () => moveToNext(scenario.is_safe === true, scenario.module || moduleName));
+            document.getElementById('action-unsafe').addEventListener('click', () => moveToNext(scenario.is_safe === false, scenario.module || moduleName));
+        }
+
+        function endGame() {
+            const gameContainer = document.getElementById('game-container');
+            const totalCorrect = Object.values(moduleMisses).reduce((sum, m) => sum + m.correct, 0);
+            const totalWrong = Object.values(moduleMisses).reduce((sum, m) => sum + m.wrong, 0);
+
+            gameContainer.innerHTML = `
+                <div class="scenario-card slide-in">
+                    <h2>Mission Complete</h2>
+                    <p>Total Score: <strong>${gameScore}</strong></p>
+                    <p>Correct: ${totalCorrect}, Wrong: ${totalWrong}</p>
+                    <button id="submit-final" class="btn btn-game">View Results</button>
+                    <a href="/dashboard" class="btn btn-secondary">Back to Dashboard</a>
+                </div>`;
+
+            document.getElementById('submit-final').addEventListener('click', () => {
+                const form = document.createElement('form');
+                form.method = 'POST';
+                form.action = '/submit_game_result';
+                form.style.display = 'none';
+                const fields = {
+                    module: moduleName,
+                    score: String(gameScore),
+                    total_questions: String(totalScenarios)
+                };
+                Object.entries(fields).forEach(([k, v]) => {
+                    const input = document.createElement('input');
+                    input.type = 'hidden';
+                    input.name = k;
+                    input.value = v;
+                    form.appendChild(input);
+                });
+                document.body.appendChild(form);
+                form.submit();
+            });
+        }
+
+        // Quiz Mode Event Listeners (unchanged existing block)
+        if (mode !== 'game') {
+            document.getElementById('prev-btn').addEventListener('click', () => {
+                if (currentIndex > 0) {
+                    currentIndex--;
+                    updateQuestion();
+                    updateProgress();
+                    updateButtons();
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            document.getElementById('next-btn').addEventListener('click', () => {
+                if (!answers.hasOwnProperty(currentIndex)) {
+                    alert('Please answer this question before proceeding!');
+                    return;
+                }
+                if (currentIndex < questions.length - 1) {
+                    currentIndex++;
+                    updateQuestion();
+                    updateProgress();
+                    updateButtons();
+                    window.scrollTo(0, 0);
+                }
+            });
+
+            document.getElementById('submit-btn').addEventListener('click', () => {
+                if (!answers.hasOwnProperty(currentIndex)) {
+                    alert('Please answer this question before submitting!');
+                    return;
+                }
+
+                const form = document.getElementById('answer-form');
+                form.innerHTML = '';
+
+                for (let i = 0; i < questions.length; i++) {
+                    if (answers.hasOwnProperty(i)) {
+                        const input = document.createElement('input');
+                        input.type = 'hidden';
+                        input.name = `q_${i}`;
+                        input.value = answers[i];
+                        form.appendChild(input);
+                    }
+                }
+
+                form.submit();
+            });
+        }
+
+        // Initialize on DOM ready (added above)
+    </script>
+</body>
+</html>

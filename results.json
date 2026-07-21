@@ -1,0 +1,247 @@
+{
+    "history": [
+        {
+            "name": "Guest",
+            "module": "Email",
+            "type": "quiz",
+            "score": 80,
+            "total": 10,
+            "percentage": 80,
+            "date": "2026-03-21 19:37:09"
+        },
+        {
+            "name": "Guest",
+            "module": "Link",
+            "type": "quiz",
+            "score": 70,
+            "total": 10,
+            "percentage": 70,
+            "date": "2026-03-27 08:22:07"
+        },
+        {
+            "name": "Guest",
+            "module": "Password",
+            "type": "quiz",
+            "score": 85,
+            "total": 10,
+            "percentage": 85,
+            "date": "2026-04-02 10:25:41"
+        },
+        {
+            "name": "Guest",
+            "module": "Password",
+            "type": "quiz",
+            "score": 80,
+            "total": 10,
+            "percentage": 80,
+            "date": "2026-04-02 10:45:05"
+        },
+        {
+            "name": "Guest",
+            "module": "Email Phishing",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-03 18:47:30"
+        },
+        {
+            "name": "Guest",
+            "module": "SMS Scam",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-03 18:59:11"
+        },
+        {
+            "name": "Guest",
+            "module": "Call Fraud",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-06 13:30:40"
+        },
+        {
+            "name": "Guest",
+            "module": "UPI / OTP Fraud",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-06 19:21:43"
+        },
+        {
+            "name": "Guest",
+            "module": "Email Phishing",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-06 21:00:17"
+        },
+        {
+            "name": "Guest",
+            "module": "Password",
+            "type": "quiz",
+            "score": 60,
+            "total": 10,
+            "percentage": 60,
+            "date": "2026-04-07 20:18:26"
+        },
+        {
+            "name": "Guest",
+            "module": "Password",
+            "type": "quiz",
+            "score": 60,
+            "total": 10,
+            "percentage": 60,
+            "date": "2026-04-07 20:29:45"
+        },
+        {
+            "name": "Guest",
+            "module": "Email Phishing",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-07 20:32:55"
+        },
+        {
+            "name": "Guest",
+            "module": "Wifi",
+            "type": "quiz",
+            "score": 60,
+            "total": 10,
+            "percentage": 60,
+            "date": "2026-04-07 20:44:33"
+        },
+        {
+            "name": "Guest",
+            "module": "SMS Scam",
+            "type": "quiz",
+            "score": 100,
+            "total": 10,
+            "percentage": 100,
+            "date": "2026-04-08 09:43:47"
+        },
+        {
+            "name": "Guest",
+            "module": "Email",
+            "type": "quiz",
+            "score": 46,
+            "total": 10,
+            "percentage": 46,
+            "date": "2026-04-09 22:28:07"
+        },
+        {
+            "name": "vishnu",
+            "module": "Sms",
+            "type": "game",
+            "score": 10,
+            "total": 100,
+            "percentage": 10,
+            "date": "2026-04-09 22:54:33"
+        },
+        {
+            "name": "vishnu",
+            "module": "Sms",
+            "type": "game",
+            "score": 70,
+            "total": 100,
+            "percentage": 70,
+            "date": "2026-04-10 06:22:37"
+        },
+        {
+            "name": "vishnu",
+            "module": "Link",
+            "type": "game",
+            "score": 90,
+            "total": 100,
+            "percentage": 90,
+            "date": "2026-04-13 07:14:15"
+        },
+        {
+            "name": "vishnu",
+            "module": "Link",
+            "type": "game",
+            "score": 90,
+            "total": 100,
+            "percentage": 90,
+            "date": "2026-04-13 07:20:36"
+        },
+        {
+            "name": "vishnu",
+            "module": "Call",
+            "type": "quiz",
+            "score": 9,
+            "total": 15,
+            "percentage": 60,
+            "date": "2026-04-13 11:30:05"
+        },
+        {
+            "name": "vishnu",
+            "module": "Upi",
+            "type": "game",
+            "score": 50,
+            "total": 100,
+            "percentage": 50,
+            "date": "2026-04-13 16:01:05"
+        },
+        {
+            "module": "Password Security",
+            "score": 80,
+            "risk": "Low Risk \u2705",
+            "date": "2026-04-17 22:13:12"
+        },
+        {
+            "module": "Password Security",
+            "score": 70,
+            "risk": "Medium Risk \u26a1",
+            "date": "2026-04-17 22:48:09"
+        },
+        {
+            "module": "Website Safety",
+            "score": 20,
+            "risk": "High Risk \u26a0\ufe0f",
+            "date": "2026-04-17 22:51:09"
+        },
+        {
+            "module": "SMS Scam",
+            "score": 30,
+            "risk": "High Risk \u26a0\ufe0f",
+            "date": "2026-04-17 22:55:04"
+        },
+        {
+            "module": "Email Phishing",
+            "score": 50,
+            "risk": "Medium Risk \u26a1",
+            "date": "2026-04-17 23:07:16"
+        },
+        {
+            "module": "Email Phishing",
+            "score": 80,
+            "risk": "Low Risk \u2705",
+            "date": "2026-04-17 23:12:29"
+        },
+        {
+            "module": "Password Security",
+            "score": 90,
+            "risk": "Low Risk \u2705",
+            "date": "2026-04-19 13:24:38"
+        },
+        {
+            "module": "Email Phishing",
+            "score": 100,
+            "risk": "Low Risk \u2705",
+            "date": "2026-04-19 13:25:58"
+        },
+        {
+            "module": "SMS Scam",
+            "score": 10,
+            "risk": "High Risk \u26a0\ufe0f",
+            "date": "2026-04-19 13:44:53"
+        }
+    ]
+}
